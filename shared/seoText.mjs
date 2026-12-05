@@ -33,18 +33,18 @@ export const NOINDEX_PATHS = new Set([
 ]);
 
 const PRODUCT_TITLES = {
-  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': '22-Gram Fiberglass Arrestor Pads | PFS Filters',
+  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 Paint Booth Filters | 22-Gram',
   '20x20-paint-arrestor-holding-grids-w-tips-each': '20x20 Paint Arrestor Holding Grids | PFS Filters',
   '20x20-paint-pockets-paint-arrestor-30-cs': 'Paint Pockets Arrestor Media | PFS Filters',
   '20x100x2-22-gram-fiberglass-exhaust-roll-1-cs': '22-Gram Paint Booth Filter Roll | PFS Filters',
   'pleated-air-filters-merv-10': 'Pleated MERV 10 Intake Filters | PFS Filters',
-  '20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs': '15-Gram Fiberglass Arrestor Pads | PFS Filters',
+  '20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 Spray Booth Filters | 15-Gram',
   '36x100-15-gram-fiberglass-paint-arrestor-roll-1-cs': '15-Gram Paint Booth Filter Roll | PFS Filters',
   '300-series-tacky-filter-panel': '300 Series Tacky Intake Panels | PFS Filters',
   '5kr1-series-premium-intake': '5KR1 Series Premium Intake | PFS Filters',
   'aerospace-neshap-319-5-pocket-bag-filter-merv-14-15': 'Aerospace NESHAP 319 Filter Bags | PFS Filters',
   'ceiling-diffusion-media': 'Ceiling Diffusion Media | PFS Filters',
-  'swiss-flow-downdraft-ceiling-diffusion-media-600g-ultra-premium': 'Swiss Flow 600G Ceiling Media | PFS Filters',
+  'swiss-flow-downdraft-ceiling-diffusion-media-600g-ultra-premium': 'Swiss Flow Downdraft Ceiling Media | PFS',
   'accordion-style-paint-arrestors': 'Andreae Accordion Paint Arrestors | PFS Filters',
   '23-25-x-47-x-8-6-pocket-bag-filter-4-cs': '6-Pocket Bag Filter 23.25x47x8 | PFS Filters',
   'silver-membership': 'Silver Membership | PFS Filters',
@@ -64,6 +64,9 @@ const PRODUCT_DESCRIPTIONS = {
   '20x100x2-22-gram-fiberglass-exhaust-roll-1-cs': '22-gram paint booth filter roll for exhaust banks. Widths and lengths are on the product page. Confirm the filter wall opening before you order.',
   '36x100-15-gram-fiberglass-paint-arrestor-roll-1-cs': '15-gram paint booth filter roll for exhaust banks. Widths and lengths are on the product page. Confirm the filter wall opening before you order.',
   'koch-spraystop-stk10-61x90-roll': 'Koch SprayStop STK-10 paint booth filter roll, 61 inches by 90 feet. Confirm the exhaust stage and the installed width before ordering from PFS.',
+  'swiss-flow-downdraft-ceiling-diffusion-media-600g-ultra-premium': 'Swiss Flow 600G downdraft ceiling diffusion media. Cut sizes and master rolls are on this page. Measure the ceiling grid before you order from PFS.',
+  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 paint booth filters in 22-gram fiberglass pads, plus the other sizes on this page. Confirm the exhaust opening before you order from PFS.',
+  '20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 spray booth filters in 15-gram fiberglass pads, plus the other sizes on this page. Confirm the exhaust opening before you order from PFS.',
 };
 
 const BLOG_TITLES = {
@@ -142,7 +145,7 @@ export function breadcrumbNodes(path, leafName) {
 export const ROUTE_SEO = {
   '/': {
     title: 'Paint Booth Filters for Every Booth Brand | PFS Filters',
-    description: 'Paint booth filters for exhaust, intake, ceiling, and prefilter stages. PFS Filters in Santa Rosa ships stocked media, typically processed in 1–2 business days.',
+    description: 'Paint booth filters by category: exhaust, intake, ceiling, rolls, and pads. PFS Filters in Santa Rosa ships stocked media, typically in 1–2 business days.',
   },
   '/shop': {
     title: 'Paint Shop Filters & Booth Media | PFS Filters',
@@ -150,7 +153,7 @@ export const ROUTE_SEO = {
   },
   '/paint-booth-filters': {
     title: 'Paint Booth Filters & Filter Walls | PFS Filters',
-    description: 'Paint booth filters and paint booth filter walls: intake, exhaust, ceiling, rolls, and pads. Match the stage and the measured size before you order.',
+    description: 'A paint booth filter, plus paint booth filter walls: intake, exhaust, ceiling, rolls, and pads. Match the stage and the measured size before you order.',
   },
   '/spray-booth-filters': {
     title: 'Spray Booth Filters | PFS Filters',
@@ -161,16 +164,16 @@ export const ROUTE_SEO = {
     description: 'PFS Filters ships spray booth filters to Georgia from 1400 Airport Blvd, Santa Rosa, CA 95403. Same U.S. catalog. No Georgia storefront. Call 855-496-7969.',
   },
   '/andreae-paint-booth-filters': {
-    title: 'Andreae Paint Booth Filters | PFS Filters',
-    description: 'Andreae accordion paint booth filters in the catalog: AF213, AF223, AF413, AF423 pads and AF813, AF923, AF113, AF123 rolls. Confirm the frame size.',
+    title: 'Andreae Filters | Andrea Paint Booth Filters',
+    description: 'Andreae filters and Andrea filters for paint booths: AF213, AF223, AF413, and AF423 pads, plus AF813, AF923, AF113, and AF123 rolls. Confirm the frame.',
   },
   '/exhaust-filters': {
     title: 'Paint Booth Exhaust Filters: Pads & Rolls',
-    description: 'Exhaust filters for paint booths: 15- and 22-gram fiberglass pads and rolls, Paint Pockets, and Andreae accordion sizes. Confirm the frame before ordering.',
+    description: 'Exhaust filters and paint arrestors: 15- and 22-gram pads and rolls, Paint Pockets, and Andreae sizes. A custom arrestor is not listed. Confirm the frame.',
   },
   '/intake-filters': {
-    title: 'Paint Booth Intake Filters | Tacky & Pleats',
-    description: 'Paint booth intake filters for supply air: 300 Series tacky panels, 5KR1 panels, MERV 10 pleats, and a six-pocket bag. Confirm the inlet size first.',
+    title: 'Paint Booth Intake Filters | 300 Series',
+    description: 'Paint booth intake filters include 300 Series tacky intake filters, 5KR1 panels, MERV 10 pleats, and a six-pocket bag. Confirm the inlet size first.',
   },
   '/ceiling-filters': {
     title: 'Ceiling Diffusion Media for Booths | PFS',
@@ -185,8 +188,8 @@ export const ROUTE_SEO = {
     description: 'NESHAP 6H paint booth filter guide for Subpart HHHHHH and Method 319. A filter alone does not make a facility compliant. Review the catalog media.',
   },
   '/garmat-paint-booth-filters': {
-    title: 'Garmat Paint Booth Filters | Intake & Exhaust',
-    description: 'Garmat paint booth filters for replacement intake and exhaust stages. Confirm the model, position, and measured size, then match catalog media.',
+    title: 'Garmat Paint Booth Filters & Parts | PFS',
+    description: 'Garmat paint booth filters for replacement intake and exhaust stages, searched as Garmat paint booth parts. Not booth hardware. Confirm the model and size.',
   },
   '/accudraft-paint-booth-filters': {
     title: 'Accudraft Filter Stage Guide | PFS Filters',
@@ -245,8 +248,8 @@ export const ROUTE_SEO = {
     description: 'Paint booth filter finder by airflow, brand, model, stage, and size. Use it to narrow catalog options, then verify the installed filter before ordering.',
   },
   '/shop-by-size': {
-    title: 'Paint Booth Filters by Size | PFS Filters',
-    description: 'Paint booth filters by size, including 20x20, 20x25, and 24x24 variants plus rolls and blankets. Sizes not listed need a PFS fitment review before ordering.',
+    title: '20x20 Paint Booth Filters by Size | PFS',
+    description: '20x20 paint booth filters and 20x20 spray booth filters, plus 20x25 and 24x24 variants, rolls, and blankets. Unlisted sizes need a call to 855-496-7969.',
   },
   '/shop-by-type': {
     title: 'Shop by Type: Pads, Rolls & Cubes | PFS Filters',
@@ -382,6 +385,10 @@ export const ROUTE_SEO = {
     title: 'Paint Booth Filter Photo Review | PFS Filters',
     description: 'Paint booth filter photo review can narrow catalog candidates. It does not prove fitment. Confirm the stage, label, and actual dimensions before you order.',
   },
+  '/guides/afc-booth-filters': {
+    title: 'AFC Booth Filters Cross Reference | PFS',
+    description: 'AFC booth filters in the PFS catalog: the 20x20x15 blue polyester cube, number C2PPEB202015-6. Other 20x20 media is listed by size only. Call if unsure.',
+  },
   '/filter-part-numbers': {
     title: 'Filter Part Number Cross Reference | PFS Filters',
     description: 'Filter part number cross reference for SKUs and Andreae, Parker, Koch, and AFC numbers in the PFS catalog. fil-epp-2020-w is not in the current catalog.',
@@ -420,12 +427,12 @@ export const ROUTE_SEO = {
 
 const CATEGORY_SEO = {
   'fiberglass-arrestors': {
-    title: 'Paint Arrestor Pads | Fiberglass | PFS Filters',
-    description: 'Paint arrestor pads for exhaust banks: 15-gram and 22-gram fiberglass pads in the sizes listed. Confirm the filter wall opening before ordering.',
+    title: 'Paint Arrestor Pads | Paint Arrestors | PFS',
+    description: 'Paint arrestor pads and paint arrestor filters: 15-gram and 22-gram fiberglass pads in the listed sizes. A customized paint-shop arrestor is not a catalog item.',
   },
   'tacky-panels': {
-    title: 'Tacky Panel Intake Filters | PFS Filters',
-    description: 'Tacky panel intake filters in the catalog include 300 Series and 5KR1 panels. Confirm the inlet opening and link or single-frame style before you order.',
+    title: '300 Series Tacky Intake Filters | PFS',
+    description: '300 Series tacky intake filters and 5KR1 tacky panels in the catalog. Confirm the inlet opening and link or single-frame style before you order.',
   },
   'ceiling-blankets': {
     title: 'Ceiling Diffusion Media Filters | PFS',
