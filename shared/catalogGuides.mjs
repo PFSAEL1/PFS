@@ -24,6 +24,7 @@ export const GUIDE_PAGES = [
   { path: '/guides/shipping-and-freight', h1: 'Shipping and Freight for Paint Booth Filters' },
   { path: '/guides/paint-booth-filter-size', h1: 'How to Determine the Right Paint Booth Filter Size' },
   { path: '/guides/paint-booth-filter-changeout', h1: 'Paint Booth Filter Changeout Guide' },
+  { path: '/guides/afc-booth-filters', h1: 'AFC Booth Filters Cross Reference' },
 ];
 
 const CAVEAT = 'This row is a recorded size in the PFS booth directory. It is not marked as confirmed fitment. Measure the opening and read the label before ordering.';
@@ -118,6 +119,99 @@ export function crossRefSections(page, products) {
     ],
   });
   return sections;
+}
+
+const AFC_HANDLE = 'afc-2-pocket-blue-poly-exhaust-cube-20x20x15-no-header-case-6';
+
+function nominalSize(text) {
+  const value = String(text || '').toLowerCase().replace(/[″”]/g, '"').replace(/[×✕]/g, 'x');
+  const deep = value.match(/20\s*"?\s*x\s*"?\s*20\s*"?\s*x\s*"?\s*(\d+(?:\.\d+)?)/);
+  if (deep) return { face: '20x20', depth: deep[1] };
+  if (/20\s*"?\s*x\s*"?\s*20(?!\s*"?\s*x)/.test(value)) return { face: '20x20', depth: '' };
+  return null;
+}
+
+function catalogSizeRows(products) {
+  const rows = [];
+  for (const product of sellableNodes(products)) {
+    if (product.handle === AFC_HANDLE) continue;
+    const lines = variantLines(product);
+    const candidates = lines.length ? lines : [{ title: product.title, price: money(product.priceRange?.minVariantPrice?.amount), sku: '' }];
+    for (const row of candidates) {
+      const size = nominalSize(`${product.title} ${row.title}`);
+      if (!size || !row.price) continue;
+      rows.push({ product, row, size });
+    }
+  }
+  return rows;
+}
+
+export function afcCrossRefSections(products) {
+  const afc = products.find((product) => product.handle === AFC_HANDLE);
+  const afcLine = afc ? variantLines(afc)[0] : null;
+  const afcPrice = afcLine?.price || (afc ? money(afc.priceRange?.minVariantPrice?.amount) : '');
+  const afcSku = afcLine?.sku || '';
+  const sameDepth = catalogSizeRows(products).filter((item) => item.size.depth === '15');
+  const sameFace = catalogSizeRows(products).filter((item) => item.size.depth !== '15');
+  const depthText = sameDepth.length
+    ? sameDepth.map((item) => `"${item.row.title}" on ${item.product.title} is ${item.row.price} at /product/${item.product.handle}. The product type is ${item.product.productType || 'listed on the product page'}. A shared 20x20x15 size is not an AFC equivalent and is not confirmed fitment.`).join(' ')
+    : 'No other catalog variant title in this snapshot uses a 20x20x15 size string.';
+  const faceText = sameFace.length
+    ? sameFace.map((item) => `"${item.row.title}" on ${item.product.title} is ${item.row.price} at /product/${item.product.handle}${item.size.depth ? `, nominal depth ${item.size.depth}` : ''}.`).join(' ')
+    : 'No other catalog variant title in this snapshot uses a 20x20 face without a third dimension.';
+  return [
+    {
+      heading: 'How to use this cross reference',
+      paragraphs: [
+        'AFC booth filters on this page means the AFC Filters product in the PFS catalog, compared with other catalog records that share a size string. It follows the same rule as the GFS filter cross reference at /guides/gfs-filter-cross-reference and the USI Italia filter cross reference at /guides/usi-italia-filter-cross-reference: a shared size is not confirmed fitment.',
+        'The published booth directory does not include AFC booth models. This page does not add booth rows, ceiling sizes, or roll widths for an AFC-built booth. If the filter in the wall is not the product below, call 855-496-7969 or use /filter-finder. Do not substitute a nearby size.',
+        'PFS Filters is the filter division of PFS Spray Booths at 1400 Airport Blvd, Santa Rosa, CA 95403. The phone number is 855-496-7969. Stocked items are typically processed in one to two business days. The AFC product text says shipping is calculated separately at checkout. Prices below do not include shipping.',
+      ],
+    },
+    {
+      heading: 'AFC catalog record',
+      paragraphs: [
+        afc
+          ? `${afc.title} is sold by ${afc.vendor || 'AFC Filters'}. The product type is ${afc.productType || 'paint booth exhaust filter'}. The product URL is /product/${AFC_HANDLE}. ${afcPrice ? `The catalog price is ${afcPrice}.` : ''} ${afcSku ? `The ordering SKU is ${afcSku}.` : ''}`.replace(/\s+/g, ' ').trim()
+          : 'The AFC exhaust cube is not in this catalog snapshot. Call 855-496-7969.',
+        'The product description states the AFC filter number C2PPEB202015-6, nominal 20 by 20 by 15 inches, a two-pocket blue polyester exhaust cube, no galvanized steel header, and a case of six. It also says MERV 11 per the supplied product specifications. That sentence is the product record. It is not a claim that any other filter on this site has that rating, and it is not a compliance claim.',
+        'Format is a pocket cube. Media is blue polyester. Stage on the product type is exhaust. A pad, a tacky panel, a ceiling blanket, and a bag are different formats even when a face size matches.',
+      ],
+    },
+    {
+      heading: 'Same 20x20x15 size string, different media',
+      paragraphs: [
+        'These catalog variants also carry a 20x20x15 size string. They are listed so the size, format, and media can be compared. None of them is labeled as a replacement for AFC number C2PPEB202015-6.',
+        depthText,
+        'If the installed filter is a 20x20x15 polyester cube and the number on it is not C2PPEB202015-6, the match is not certain. Call 855-496-7969 or use /filter-finder with the label and the measured opening.',
+      ],
+    },
+    {
+      heading: 'Same 20x20 face, different format',
+      paragraphs: [
+        'These catalog variants use a 20 by 20 face and a different depth or no third dimension. A 20x20 paint booth filter and a 20x20 spray booth filter in this list are the named variant, not an AFC booth kit. Media type and stage still have to match the filter you are removing.',
+        faceText,
+        'Paint arrestor pads, tacky intake panels, pleats, bags, and the polyester cube are separate products. The polyester category is /category/polyester-media. Exhaust pads are on /exhaust-filters and /category/fiberglass-arrestors. Intake panels are on /intake-filters. Sizes are indexed at /shop-by-size.',
+      ],
+    },
+  ];
+}
+
+export function afcCrossRefFaqs() {
+  return [
+    {
+      question: 'Which AFC booth filter is in the catalog?',
+      answer: 'One product: the AFC 2-pocket blue polyester exhaust cube, nominal 20 by 20 by 15 inches, case of six, AFC filter number C2PPEB202015-6, ordering SKU PFS-C2PPEB202015-6. The product page is /product/afc-2-pocket-blue-poly-exhaust-cube-20x20x15-no-header-case-6.',
+    },
+    {
+      question: 'Does a 20x20 pad replace the AFC cube?',
+      answer: 'No. A shared 20x20 face is not the same format or the same media. The cube is a 15-inch two-pocket polyester exhaust filter. A pad, panel, or bag with a 20x20 face is a different catalog item.',
+    },
+    {
+      question: 'What if my AFC booth uses a size that is not listed?',
+      answer: 'The published booth directory has no AFC booth models, and this page does not invent them. Call 855-496-7969 or use /filter-finder with a photo, the stage, and the measured opening.',
+    },
+  ];
 }
 
 export function crossRefFaqs(page) {

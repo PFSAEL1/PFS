@@ -8,6 +8,8 @@ import {
   andreaeSections,
   comparisonFaqs,
   comparisonSections,
+  afcCrossRefFaqs,
+  afcCrossRefSections,
   crossRefFaqs,
   crossRefSections,
   changeoutFaqs,
@@ -35,6 +37,15 @@ const STATIC = [
   { path: '/guides/shipping-and-freight', h1: 'Shipping and Freight for Paint Booth Filters', sections: shippingSections(products), faqs: shippingFaqs() },
   { path: '/guides/paint-booth-filter-size', h1: 'How to Determine the Right Paint Booth Filter Size', sections: sizeChoiceSections(), faqs: sizeChoiceFaqs(), steps: sizeChoiceSteps() },
   { path: '/guides/paint-booth-filter-changeout', h1: 'Paint Booth Filter Changeout Guide', sections: changeoutSections(), faqs: changeoutFaqs(), steps: changeoutSteps() },
+  {
+    path: '/guides/afc-booth-filters',
+    h1: 'AFC Booth Filters Cross Reference',
+    title: 'AFC Booth Filters Cross Reference | PFS',
+    description: 'AFC booth filters in the PFS catalog: the 20x20x15 blue polyester cube, number C2PPEB202015-6. Other 20x20 media is listed by size only. Call if unsure.',
+    lede: 'The AFC Filters cube in the catalog, plus other catalog records that share a 20x20 size string. A shared size is not confirmed fitment.',
+    sections: afcCrossRefSections(products),
+    faqs: afcCrossRefFaqs(),
+  },
 ];
 
 export default function CatalogGuide() {
@@ -50,11 +61,11 @@ export default function CatalogGuide() {
   const canonical = `https://www.pfsfilters.com${path}`;
   return (
     <GuideArticle
-      title={`${page.h1} | PFS Filters`}
-      description="Recorded filter rows and catalog prices from PFS Filters. Directory sizes are not confirmed fitment."
+      title={'title' in page && page.title ? page.title : `${page.h1} | PFS Filters`}
+      description={'description' in page && page.description ? page.description : 'Recorded filter rows and catalog prices from PFS Filters. Directory sizes are not confirmed fitment.'}
       canonical={canonical}
       h1={page.h1}
-      lede="Built from the PFS booth directory and the current catalog. Measure the opening before ordering. Rows are not marked as confirmed fitment."
+      lede={'lede' in page && page.lede ? page.lede : 'Built from the PFS booth directory and the current catalog. Measure the opening before ordering. Rows are not marked as confirmed fitment.'}
       crumbs={[{ label: 'Guides', href: '/guides/filter-size-chart' }, { label: page.h1 }]}
       sections={page.sections}
       faqs={page.faqs}

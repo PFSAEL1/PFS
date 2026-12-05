@@ -23,6 +23,8 @@ import {
 } from '../shared/guideCopy.mjs';
 import {
   CROSSREF_PAGES,
+  afcCrossRefFaqs,
+  afcCrossRefSections,
   andreaeFaqs,
   andreaeSections,
   comparisonFaqs,
@@ -565,6 +567,7 @@ ${BOOTH_BRANDS.map((brand) => `- [${brand.name} paint booth filters](${origin}/s
 - [Shipping and freight](${origin}/guides/shipping-and-freight)
 - [Part number cross reference](${origin}/filter-part-numbers)
 ${CROSSREF_PAGES.map((page) => `- [${page.h1}](${origin}${page.path})`).join('\n')}
+- [AFC booth filters cross reference](${origin}/guides/afc-booth-filters)
 - [Agent instructions (no checkout)](${origin}/agents.md)
 
 ## Filters by media brand
@@ -621,6 +624,7 @@ export function renderLlmsFullTxt() {
   ])).join('\n');
   const generatedGuides = [
     ...CROSSREF_PAGES.map((page) => headingBlock(page.h1, [...crossRefSections(page, products).flatMap((section) => section.paragraphs), ...faqParagraphs(crossRefFaqs(page))])),
+    headingBlock('AFC Booth Filters Cross Reference', [...afcCrossRefSections(products).flatMap((section) => section.paragraphs), ...faqParagraphs(afcCrossRefFaqs())]),
     headingBlock('Paint Booth Filter Size Chart', [...sizeChartSections(products).flatMap((section) => section.paragraphs), ...faqParagraphs(sizeChartFaqs())]),
     headingBlock('Andreae AF Number Guide', [...andreaeSections(products).flatMap((section) => section.paragraphs), ...faqParagraphs(andreaeFaqs(products))]),
     headingBlock('How to Measure a Paint Booth Filter', [...measureSections().flatMap((section) => section.paragraphs), ...faqParagraphs(measureFaqs())]),

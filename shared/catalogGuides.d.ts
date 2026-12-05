@@ -5,6 +5,8 @@ declare module '@shared/catalogGuides.mjs' {
   export const GUIDE_PAGES: Array<{ path: string; h1: string }>;
   export function crossRefSections(page: { slug: string; h1: string; also?: string }, products: unknown[]): GuideSection[];
   export function crossRefFaqs(page: { slug: string; also?: string }): GuideFaq[];
+  export function afcCrossRefSections(products: unknown[]): GuideSection[];
+  export function afcCrossRefFaqs(): GuideFaq[];
   export function sizeChartSections(products: unknown[]): GuideSection[];
   export function sizeChartFaqs(): GuideFaq[];
   export function andreaeSections(products: unknown[]): GuideSection[];

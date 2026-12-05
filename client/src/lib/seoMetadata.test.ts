@@ -280,6 +280,7 @@ describe('document SEO limits', () => {
       '/downdraft-booth-filters',
       '/crossdraft-booth-filters',
       '/portable-paint-booth-filters',
+      '/guides/afc-booth-filters',
     ]) {
       expect(sitemap).toContain(`https://www.pfsfilters.com${path}`);
     }
