@@ -73,9 +73,9 @@ const defaultProductImage = '/images/filters/fiberglass-arrestors.png';
 const today = new Date().toISOString().slice(0, 10);
 const mode = process.argv[2] || '--source';
 const shopProductThumbnails = {
-  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-pads.webp', width: 480, alt: '22-gram fiberglass paint arrestor pad, yellow media face with a white edge' },
+  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-pads.webp', width: 480, alt: '22-gram fiberglass paint arrestor pad, yellow and white, 2 in thick, for spray booth exhaust' },
   '20x20-paint-arrestor-holding-grids-w-tips-each': { src: '/images/shop-thumbnails/holding-grid.webp', width: 480 },
-  '20x20-paint-pockets-paint-arrestor-30-cs': { src: '/images/shop-thumbnails/paint-pockets.webp', width: 480, alt: 'Paint Pockets paint arrestor media, white face beside the green airflow side' },
+  '20x20-paint-pockets-paint-arrestor-30-cs': { src: '/images/shop-thumbnails/paint-pockets.webp', width: 480, alt: 'Paint Pockets paint arrestor media, white face beside the green airflow side, for spray booth exhaust' },
   '20x100x2-22-gram-fiberglass-exhaust-roll-1-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-roll.webp', width: 480 },
   'pleated-air-filters-merv-10': { src: '/images/shop-thumbnails/merv-10-pleated-filter.jpg', width: 320 },
   '36x100-15-gram-fiberglass-paint-arrestor-roll-1-cs': { src: '/images/shop-thumbnails/15-gram-fiberglass-roll.webp', width: 480 },
@@ -1436,7 +1436,7 @@ function shopFallback(title, description) {
     const firstVariant = product.variants?.edges?.[0]?.node;
     const price = firstVariant?.price?.amount || product.priceRange?.minVariantPrice?.amount;
     const currency = firstVariant?.price?.currencyCode || product.priceRange?.minVariantPrice?.currencyCode || 'USD';
-    const alt = imageNode?.altText || product.title;
+    const alt = shopProductCardAlt(product);
     return `<article style="position:relative;overflow:hidden;border:1px solid #333;border-radius:12px;background:linear-gradient(135deg,#212121,#1a1a1a)">
         <a href="/product/${escapeHtml(product.handle)}" style="color:inherit;text-decoration:none">
           <div style="aspect-ratio:1/1;background:linear-gradient(135deg,#1f1f1f,#151515);border-bottom:1px solid #292929;display:flex;align-items:center;justify-content:center;overflow:hidden">
@@ -1706,7 +1706,7 @@ function ceilingBlanketsFallback(title, description) {
     const firstVariant = product.variants?.edges?.[0]?.node;
     const price = firstVariant?.price?.amount || product.priceRange?.minVariantPrice?.amount;
     const currency = firstVariant?.price?.currencyCode || product.priceRange?.minVariantPrice?.currencyCode || 'USD';
-    const alt = imageNode?.altText || product.title;
+    const alt = shopProductCardAlt(product);
     return `<article style="overflow:hidden;border:1px solid #333;border-radius:12px;background:linear-gradient(135deg,#212121,#1a1a1a)">
         <a href="/product/${escapeHtml(product.handle)}" style="color:inherit;text-decoration:none">
           <div style="aspect-ratio:1/1;background:linear-gradient(135deg,#1f1f1f,#151515);border-bottom:1px solid #292929;display:flex;align-items:center;justify-content:center;overflow:hidden">
@@ -1754,7 +1754,7 @@ function rollMediaFallback(title, description) {
     const firstVariant = product.variants?.edges?.[0]?.node;
     const price = firstVariant?.price?.amount || product.priceRange?.minVariantPrice?.amount;
     const currency = firstVariant?.price?.currencyCode || product.priceRange?.minVariantPrice?.currencyCode || 'USD';
-    const alt = imageNode?.altText || product.title;
+    const alt = shopProductCardAlt(product);
     return `<article style="overflow:hidden;border:1px solid #333;border-radius:12px;background:linear-gradient(135deg,#212121,#1a1a1a)">
         <a href="/product/${escapeHtml(product.handle)}" style="color:inherit;text-decoration:none">
           <div style="aspect-ratio:1/1;background:linear-gradient(135deg,#1f1f1f,#151515);border-bottom:1px solid #292929;display:flex;align-items:center;justify-content:center;overflow:hidden">
@@ -1802,7 +1802,7 @@ function mervFiltersFallback(title, description) {
     const firstVariant = product.variants?.edges?.[0]?.node;
     const price = firstVariant?.price?.amount || product.priceRange?.minVariantPrice?.amount;
     const currency = firstVariant?.price?.currencyCode || product.priceRange?.minVariantPrice?.currencyCode || 'USD';
-    const alt = imageNode?.altText || product.title;
+    const alt = shopProductCardAlt(product);
     return `<article style="overflow:hidden;border:1px solid #333;border-radius:12px;background:linear-gradient(135deg,#212121,#1a1a1a)">
         <a href="/product/${escapeHtml(product.handle)}" style="color:inherit;text-decoration:none">
           <div style="aspect-ratio:1/1;background:linear-gradient(135deg,#1f1f1f,#151515);border-bottom:1px solid #292929;display:flex;align-items:center;justify-content:center;overflow:hidden">
@@ -2348,7 +2348,7 @@ function aerospaceFallback() {
   const srcset = product ? shopProductCardSrcset(product) : '';
   const price = product?.priceRange?.minVariantPrice?.amount;
   const currency = product?.priceRange?.minVariantPrice?.currencyCode || 'USD';
-  const alt = imageNode?.altText || product?.title || 'Aerospace-grade filtration media';
+  const alt = product ? shopProductCardAlt(product, 'Aerospace-grade filtration media') : 'Aerospace-grade filtration media';
   const card = product ? `<article style="overflow:hidden;border:1px solid #333;border-radius:12px;background:linear-gradient(135deg,#212121,#1a1a1a)">
         <a href="/product/${escapeHtml(product.handle)}" style="color:inherit;text-decoration:none">
           <div style="aspect-ratio:1/1;background:linear-gradient(135deg,#1f1f1f,#151515);border-bottom:1px solid #292929;display:flex;align-items:center;justify-content:center;overflow:hidden">
@@ -2533,7 +2533,7 @@ function genericProductFallback(route) {
   const productDetailsMarkup = kochProductDetailsFallback(handle);
   const imageAlt = isMembershipProduct
     ? `${title} membership badge`
-    : product?.images?.edges?.[0]?.node?.altText || title;
+    : (product ? shopProductCardAlt(product, title) : title);
 
   const priceMarkup = price
     ? `<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px">
