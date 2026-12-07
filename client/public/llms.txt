@@ -116,6 +116,7 @@
 - [Binks and DeVilbiss Filter Cross Reference](https://www.pfsfilters.com/guides/binks-devilbiss-filter-cross-reference)
 - [Col-Met Filter Cross Reference](https://www.pfsfilters.com/guides/col-met-filter-cross-reference)
 - [PFS Spray Booth Filter Cross Reference](https://www.pfsfilters.com/guides/pfs-spray-booth-filter-cross-reference)
+- [AFC booth filters cross reference](https://www.pfsfilters.com/guides/afc-booth-filters)
 - [Agent instructions (no checkout)](https://www.pfsfilters.com/agents.md)
 
 ## Filters by media brand

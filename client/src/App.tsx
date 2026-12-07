@@ -749,7 +749,7 @@ function ProductLoadingFallback({ handle }: { handle: string }) {
                     src={thumbnail.src}
                     srcSet={`${thumbnail.src} ${thumbnail.width}w`}
                     sizes="(min-width: 1024px) 50vw, 100vw"
-                    alt="Product photo"
+                    alt={thumbnail.alt || 'Product photo'}
                     aria-hidden="true"
                     width={thumbnail.width}
                     height={thumbnail.width}

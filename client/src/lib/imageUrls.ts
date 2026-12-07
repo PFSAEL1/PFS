@@ -2,10 +2,10 @@ const SHOPIFY_IMAGE_HOST = 'cdn.shopify.com';
 
 export const DEFAULT_PRODUCT_IMAGE = '/images/filters/fiberglass-arrestors.png';
 
-const SHOP_PRODUCT_THUMBNAILS: Record<string, { src: string; width: number }> = {
-  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-pads.webp', width: 480 },
+const SHOP_PRODUCT_THUMBNAILS: Record<string, { src: string; width: number; alt?: string }> = {
+  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-pads.webp', width: 480, alt: '22-gram fiberglass paint arrestor pad, yellow and white, 2 in thick, for spray booth exhaust' },
   '20x20-paint-arrestor-holding-grids-w-tips-each': { src: '/images/shop-thumbnails/holding-grid.webp', width: 480 },
-  '20x20-paint-pockets-paint-arrestor-30-cs': { src: '/images/shop-thumbnails/paint-pockets.webp', width: 480 },
+  '20x20-paint-pockets-paint-arrestor-30-cs': { src: '/images/shop-thumbnails/paint-pockets.webp', width: 480, alt: 'Paint Pockets paint arrestor media, white face beside the green airflow side, for spray booth exhaust' },
   '20x100x2-22-gram-fiberglass-exhaust-roll-1-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-roll.webp', width: 480 },
   'pleated-air-filters-merv-10': { src: '/images/shop-thumbnails/merv-10-pleated-filter.jpg', width: 320 },
   '36x100-15-gram-fiberglass-paint-arrestor-roll-1-cs': { src: '/images/shop-thumbnails/15-gram-fiberglass-roll.webp', width: 480 },
@@ -22,7 +22,7 @@ const SHOP_PRODUCT_THUMBNAILS: Record<string, { src: string; width: number }> = 
 // Lightweight, snapshot-free lookup — safe to import anywhere (including
 // App.tsx's always-eager bundle) since this map carries no product data,
 // just a handful of handle -> local-asset entries.
-export function getLocalProductThumbnail(handle: string): { src: string; width: number } | undefined {
+export function getLocalProductThumbnail(handle: string): { src: string; width: number; alt?: string } | undefined {
   return SHOP_PRODUCT_THUMBNAILS[handle];
 }
 

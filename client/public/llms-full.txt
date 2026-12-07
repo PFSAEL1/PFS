@@ -116,6 +116,7 @@
 - [Binks and DeVilbiss Filter Cross Reference](https://www.pfsfilters.com/guides/binks-devilbiss-filter-cross-reference)
 - [Col-Met Filter Cross Reference](https://www.pfsfilters.com/guides/col-met-filter-cross-reference)
 - [PFS Spray Booth Filter Cross Reference](https://www.pfsfilters.com/guides/pfs-spray-booth-filter-cross-reference)
+- [AFC booth filters cross reference](https://www.pfsfilters.com/guides/afc-booth-filters)
 - [Agent instructions (no checkout)](https://www.pfsfilters.com/agents.md)
 
 ## Filters by media brand
@@ -1362,6 +1363,44 @@ Which stage is the 36x109 PFS Spray Booths PFS Spray Booth filter listed for?
 Does this cross reference confirm fitment?
 
 No. The rows are the recorded directory. Measure the opening and match the label. A catalog price is shown only when a variant title shares a size string, and that is still not a fitment confirmation.
+
+## AFC Booth Filters Cross Reference
+
+AFC booth filters on this page means the AFC Filters product in the PFS catalog, compared with other catalog records that share a size string. It follows the same rule as the GFS filter cross reference at /guides/gfs-filter-cross-reference and the USI Italia filter cross reference at /guides/usi-italia-filter-cross-reference: a shared size is not confirmed fitment.
+
+The published booth directory does not include AFC booth models. This page does not add booth rows, ceiling sizes, or roll widths for an AFC-built booth. If the filter in the wall is not the product below, call 855-496-7969 or use /filter-finder. Do not substitute a nearby size.
+
+PFS Filters is the filter division of PFS Spray Booths at 1400 Airport Blvd, Santa Rosa, CA 95403. The phone number is 855-496-7969. Stocked items are typically processed in one to two business days. The AFC product text says shipping is calculated separately at checkout. Prices below do not include shipping.
+
+AFC 2-Pocket Blue Poly Exhaust Cube — 20 × 20 × 15 in (Case of 6) is sold by AFC Filters. The product type is Paint Booth Exhaust Filter. The product URL is /product/afc-2-pocket-blue-poly-exhaust-cube-20x20x15-no-header-case-6. The catalog price is $194.92. The ordering SKU is PFS-C2PPEB202015-6.
+
+The product description states the AFC filter number C2PPEB202015-6, nominal 20 by 20 by 15 inches, a two-pocket blue polyester exhaust cube, no galvanized steel header, and a case of six. It also says MERV 11 per the supplied product specifications. That sentence is the product record. It is not a claim that any other filter on this site has that rating, and it is not a compliance claim.
+
+Format is a pocket cube. Media is blue polyester. Stage on the product type is exhaust. A pad, a tacky panel, a ceiling blanket, and a bag are different formats even when a face size matches.
+
+These catalog variants also carry a 20x20x15 size string. They are listed so the size, format, and media can be compared. None of them is labeled as a replacement for AFC number C2PPEB202015-6.
+
+"20"x20"x15" NESHAP 319 Final Stage Bag 2pkt 6/CS" on Aerospace-Grade Filtration Bags & Panels is $206.88 at /product/aerospace-neshap-319-5-pocket-bag-filter-merv-14-15. The product type is listed on the product page. A shared 20x20x15 size is not an AFC equivalent and is not confirmed fitment. "20"x20"x15" CG100 2-Pocket Bag, 8/CS" on Aerospace-Grade Filtration Bags & Panels is $340.87 at /product/aerospace-neshap-319-5-pocket-bag-filter-merv-14-15. The product type is listed on the product page. A shared 20x20x15 size is not an AFC equivalent and is not confirmed fitment. "Default Title" on 20" x 20" x 15" CG100 2-Pocket Bag Filter, 8/CS is $340.87 at /product/20x20x15-cg100-2-pocket-bag-filter-8-cs. The product type is Exhaust Filter. A shared 20x20x15 size is not an AFC equivalent and is not confirmed fitment. "Default Title" on 20" x 20" x 15" NESHAP 319 Final Stage 2-Pocket Bag Filter, 6/CS is $206.88 at /product/20x20x15-neshap-319-final-stage-2-pocket-bag-filter-6-cs. The product type is Exhaust Filter. A shared 20x20x15 size is not an AFC equivalent and is not confirmed fitment.
+
+If the installed filter is a 20x20x15 polyester cube and the number on it is not C2PPEB202015-6, the match is not certain. Call 855-496-7969 or use /filter-finder with the label and the measured opening.
+
+These catalog variants use a 20 by 20 face and a different depth or no third dimension. A 20x20 paint booth filter and a 20x20 spray booth filter in this list are the named variant, not an AFC booth kit. Media type and stage still have to match the filter you are removing.
+
+"20"x20"x2" 100/CS" on 22-Gram Fiberglass Paint Arrestor Pads is $175.82 at /product/20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs, nominal depth 2. "Default Title" on 20"x20" Paint Arrestor Holding Grids w/ Tips, Each is $7.06 at /product/20x20-paint-arrestor-holding-grids-w-tips-each. "20"x20" Paint Pockets Paint Arrestor 30/CS" on Paint Pockets Paint Arrestor Media is $181.84 at /product/20x20-paint-pockets-paint-arrestor-30-cs. "20x20x2 12/cs" on Pleated Air Filters MERV 10 is $154.93 at /product/pleated-air-filters-merv-10, nominal depth 2. "20"x20"x2" 50/CS" on 15-Gram Fiberglass Paint Arrestor Pads is $70.90 at /product/20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs, nominal depth 2. "20"x20"x2" 100/CS" on 15-Gram Fiberglass Paint Arrestor Pads is $131.08 at /product/20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs, nominal depth 2. "20"x20" 300 Series Tacky Filter Panel, 20/CS" on 300 Series Tacky Filter Panel is $139.75 at /product/300-series-tacky-filter-panel. "20"x20" 20/CS" on 5KR1 Series Premium Intake is $239.55 at /product/5kr1-series-premium-intake. "20"x20" 24/CS" on 5KR1 Series Premium Intake is $284.83 at /product/5kr1-series-premium-intake. "20"x20" NESHAP 319 Final Stage Panel 20/CS" on Aerospace-Grade Filtration Bags & Panels is $159.00 at /product/aerospace-neshap-319-5-pocket-bag-filter-merv-14-15. "20"x20"x12" NESHAP 319 Final Stage Bag 5pkt 6/CS" on Aerospace-Grade Filtration Bags & Panels is $413.77 at /product/aerospace-neshap-319-5-pocket-bag-filter-merv-14-15, nominal depth 12. "20"x20" ME/PT Intake Panel, 24/CS" on Aerospace-Grade Filtration Bags & Panels is $218.09 at /product/aerospace-neshap-319-5-pocket-bag-filter-merv-14-15. "20"x20"x12" HEPA-XFP 6-Pocket Bag, 5/CS" on Aerospace-Grade Filtration Bags & Panels is $858.51 at /product/aerospace-neshap-319-5-pocket-bag-filter-merv-14-15, nominal depth 12. "20"x20" AF213 Accordion Paint Arrestor 40/CS" on Andreae Accordion Style Paint Arrestors is $107.90 at /product/accordion-style-paint-arrestors. "20"x20" AF223 High Efficiency Filter 28/CS" on Andreae Accordion Style Paint Arrestors is $141.56 at /product/accordion-style-paint-arrestors. "Default Title" on Parker LoadTECH MERV 14 Rigid Cell Filter — 20 × 20 × 4 in, Single Header (Case of 3) is $280.68 at /product/parker-loadtech-merv14-20x20x4-single-header-case-3, nominal depth 4. "Default Title" on 20" x 20" NESHAP 319 Final Stage Panel Filter, 20/CS is $159.00 at /product/20x20-neshap-319-final-stage-panel-filter-20-cs. "Default Title" on 20" x 20" x 12" NESHAP 319 Final Stage 5-Pocket Bag Filter, 6/CS is $413.77 at /product/20x20x12-neshap-319-final-stage-5-pocket-bag-filter-6-cs, nominal depth 12. "Default Title" on 20" x 20" ME/PT Aerospace Exhaust 2nd Stage Panel Filter, 24/CS is $218.09 at /product/20x20-me-pt-aerospace-exhaust-panel-filter-24-cs. "Default Title" on 20" x 20" x 12" HEPA-XFP 6-Pocket Bag Filter, 5/CS is $858.51 at /product/20x20x12-hepa-xfp-6-pocket-bag-filter-5-cs, nominal depth 12.
+
+Paint arrestor pads, tacky intake panels, pleats, bags, and the polyester cube are separate products. The polyester category is /category/polyester-media. Exhaust pads are on /exhaust-filters and /category/fiberglass-arrestors. Intake panels are on /intake-filters. Sizes are indexed at /shop-by-size.
+
+Which AFC booth filter is in the catalog?
+
+One product: the AFC 2-pocket blue polyester exhaust cube, nominal 20 by 20 by 15 inches, case of six, AFC filter number C2PPEB202015-6, ordering SKU PFS-C2PPEB202015-6. The product page is /product/afc-2-pocket-blue-poly-exhaust-cube-20x20x15-no-header-case-6.
+
+Does a 20x20 pad replace the AFC cube?
+
+No. A shared 20x20 face is not the same format or the same media. The cube is a 15-inch two-pocket polyester exhaust filter. A pad, panel, or bag with a 20x20 face is a different catalog item.
+
+What if my AFC booth uses a size that is not listed?
+
+The published booth directory has no AFC booth models, and this page does not invent them. Call 855-496-7969 or use /filter-finder with a photo, the stage, and the measured opening.
 
 ## Paint Booth Filter Size Chart
 
