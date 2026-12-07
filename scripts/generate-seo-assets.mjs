@@ -73,9 +73,9 @@ const defaultProductImage = '/images/filters/fiberglass-arrestors.png';
 const today = new Date().toISOString().slice(0, 10);
 const mode = process.argv[2] || '--source';
 const shopProductThumbnails = {
-  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-pads.webp', width: 480 },
+  '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-pads.webp', width: 480, alt: '22-gram fiberglass paint arrestor pad, yellow media face with a white edge' },
   '20x20-paint-arrestor-holding-grids-w-tips-each': { src: '/images/shop-thumbnails/holding-grid.webp', width: 480 },
-  '20x20-paint-pockets-paint-arrestor-30-cs': { src: '/images/shop-thumbnails/paint-pockets.webp', width: 480 },
+  '20x20-paint-pockets-paint-arrestor-30-cs': { src: '/images/shop-thumbnails/paint-pockets.webp', width: 480, alt: 'Paint Pockets paint arrestor media, white face beside the green airflow side' },
   '20x100x2-22-gram-fiberglass-exhaust-roll-1-cs': { src: '/images/shop-thumbnails/22-gram-fiberglass-roll.webp', width: 480 },
   'pleated-air-filters-merv-10': { src: '/images/shop-thumbnails/merv-10-pleated-filter.jpg', width: 320 },
   '36x100-15-gram-fiberglass-paint-arrestor-roll-1-cs': { src: '/images/shop-thumbnails/15-gram-fiberglass-roll.webp', width: 480 },
@@ -170,6 +170,10 @@ const shopProductCardImage = (product, width = 480) => {
   const localThumbnail = shopProductThumbnails[product.handle];
   const fallback = product.images?.edges?.[0]?.node?.url;
   return localThumbnail?.src || sizedImageUrl(fallback, width) || defaultProductImage;
+};
+const shopProductCardAlt = (product, fallback = '') => {
+  const localThumbnail = shopProductThumbnails[product?.handle];
+  return localThumbnail?.alt || product?.images?.edges?.[0]?.node?.altText || fallback || product?.title || '';
 };
 const shopProductCardSrcset = (product) => {
   const localThumbnail = shopProductThumbnails[product.handle];
