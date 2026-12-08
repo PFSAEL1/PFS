@@ -156,6 +156,9 @@ describe('document SEO limits', () => {
     expect(byType.canonical).toBe('/shop-by-type');
     expect(byType.noindex).toBe(false);
     expect(byType.title.toLowerCase()).not.toContain('paint booth filters');
+    const byFilterType = resolveRouteSeo('/shop-by-filter-type');
+    expect(byFilterType.title).toBe('Paint Booth Filters by Type | PFS Filters');
+    expect(byFilterType.title.length).toBeLessThanOrEqual(60);
     expect(byType.title.toLowerCase()).toContain('pads');
     expect(byType.description.toLowerCase()).toContain('paint booth filters hub');
     expect(garmat.title).toContain('Garmat Paint Booth Filters');

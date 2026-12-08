@@ -282,7 +282,7 @@ const staticRoutes = [
   { path: '/filter-finder', title: 'Paint Booth Filter Finder by Booth, Stage & Size | PFS Filters', description: 'Narrow paint booth filter options by booth type, brand, model, filter stage, and size. Verify the product record and actual dimensions before ordering.', h1: 'What kind of booth do you have?', priority: '0.9', changefreq: 'monthly' },
   { path: '/shop-by-size', title: 'Shop Paint Booth Filters by Size - 20x20, 20x25, Custom Cuts | PFS Filters', description: 'Browse current paint booth filter variants by size. Confirm actual dimensions and request a review for custom or hard-to-find products before ordering.', h1: '20x20 Paint Booth Filters by Size', priority: '0.8', changefreq: 'weekly' },
   { path: '/shop-by-type', title: 'Shop by Type: Pads, Rolls & Cubes | PFS Filters', description: 'Shop filters by type: pads, rolls, cubes, intake filters, and ceiling media. For the full stage guide, use the paint booth filters hub first.', h1: 'Shop Filters by Type: Pads, Rolls, and Cubes', priority: '0.8', changefreq: 'weekly' },
-  { path: '/shop-by-filter-type', title: 'Shop Paint Booth Filters by Filter Type — Fiberglass, Ceiling, Intake, Exhaust | PFS Filters', description: 'Browse paint booth filters by type: fiberglass paint arrestors, ceiling diffusion media, tacky intake panels, polyester pads, MERV-rated pleated filters, roll media, pre-filters, and aerospace HEPA media.', h1: 'Shop by Filter Type', priority: '0.8', changefreq: 'monthly' },
+  { path: '/shop-by-filter-type', title: 'Paint Booth Filters by Type | PFS Filters', description: 'Browse paint booth filters by type: fiberglass paint arrestors, ceiling diffusion media, tacky intake panels, polyester pads, MERV-rated pleated filters, roll media, pre-filters, and aerospace HEPA media.', h1: 'Shop by Filter Type', priority: '0.8', changefreq: 'monthly' },
   { path: '/shop-by-booth', title: 'Paint Booth Filter Guidance by Booth Brand | PFS Filters', description: 'Review model and filter-stage guidance for major spray booth brands. Confirm the booth model, filter position, product record, and actual dimensions before ordering.', h1: 'Shop by Booth Brand', priority: '0.9', changefreq: 'monthly' },
   { path: '/shop-by-booth-type', title: 'Paint Booth Filter Guidance by Airflow Type | PFS Filters', description: 'Compare typical filter positions for downdraft, crossdraft, semi-downdraft, side-downdraft, open-face, and prep-station booths, then verify the model and dimensions.', h1: 'Choose Your Airflow', priority: '0.8', changefreq: 'monthly' },
   { path: '/brands', title: 'Paint Booth Filter Brands - PFS Filters, Koch, Permatron & More', description: 'Browse paint booth filter and media brands represented in the current PFS Filters catalog. Verify the product record, filter stage, and dimensions before ordering.', h1: 'Filter Brands We Carry', priority: '0.7', changefreq: 'monthly' },
@@ -1608,6 +1608,43 @@ function withQueryBoost(html, route) {
   return html.replace(/<\/main>/i, `${marked}</main>`);
 }
 
+const GUIDE_INDEX_LINKS = [
+  ['/guides/filter-size-chart', 'paint booth filter size chart'],
+  ['/guides/paint-booth-filter-size', 'how to determine the right paint booth filter size'],
+  ['/guides/paint-booth-filter-changeout', 'paint booth filter changeout guide'],
+  ['/guides/how-to-measure-paint-booth-filters', 'how to measure a paint booth filter'],
+  ['/guides/andreae-af-numbers', 'Andreae AF number guide'],
+  ['/guides/andreae-vs-fiberglass-vs-paint-pockets', 'Andreae, fiberglass, and Paint Pockets comparison'],
+  ['/guides/shipping-and-freight', 'shipping and freight for paint booth filters'],
+  ['/guides/afc-booth-filters', 'AFC booth filters cross reference'],
+  ['/guides/accudraft-filter-cross-reference', 'Accudraft filter cross reference'],
+  ['/guides/col-met-filter-cross-reference', 'Col-Met filter cross reference'],
+  ['/guides/garmat-filter-cross-reference', 'Garmat filter cross reference'],
+  ['/guides/gfs-filter-cross-reference', 'GFS filter cross reference'],
+  ['/guides/blowtherm-filter-cross-reference', 'Blowtherm filter cross reference'],
+  ['/guides/usi-italia-filter-cross-reference', 'USI Italia filter cross reference'],
+  ['/guides/nova-verta-filter-cross-reference', 'Nova Verta filter cross reference'],
+  ['/guides/binks-devilbiss-filter-cross-reference', 'Binks and DeVilbiss filter cross reference'],
+  ['/guides/pfs-spray-booth-filter-cross-reference', 'PFS spray booth filter cross reference'],
+  ['/best-paint-booth-filter-suppliers', 'how to choose a paint booth filter supplier'],
+  ['/bulk-paint-booth-filters', 'bulk paint booth filter orders'],
+];
+
+function guideIndexHtml(route) {
+  const path = route?.path || '';
+  const topical = path === '/' || path === '/shop' || path === '/shop-by-type' || path === '/shop-by-filter-type' || path === '/shop-by-size' || path === '/shop-by-booth' || path === '/blog' || path === '/paint-booth-filters' || path === '/exhaust-filters' || path === '/intake-filters' || path === '/ceiling-filters' || path === '/filter-finder' || path.startsWith('/guides/') || path.startsWith('/shop-by-booth/') || path === '/accudraft-paint-booth-filters' || path === '/col-met-paint-booth-filters' || path === '/gfs-paint-booth-filters' || path === '/garmat-paint-booth-filters' || path === '/pfs-spray-booth-filters';
+  if (!topical) return '';
+  const links = GUIDE_INDEX_LINKS.filter(([href]) => href !== path);
+  return `<p data-guide-index style="max-width:880px;margin:16px auto;padding:0 24px;color:#c4c8d0;font-family:Arial,sans-serif;line-height:1.7">Guides and cross references: ${links.map(([href, label]) => `<a href="${href}" style="color:#60a5fa">${escapeHtml(label)}</a>`).join(' · ')}</p>`;
+}
+
+function withGuideIndex(html, route) {
+  const extra = guideIndexHtml(route);
+  if (!extra || html.includes('data-guide-index')) return html;
+  if (!/<\/main>/i.test(html)) return `${html}${extra}`;
+  return html.replace(/<\/main>/i, `${extra}</main>`);
+}
+
 function withNationalLine(html) {
   if (html.includes(NATIONAL_LINE)) return html;
   return html.replace(/<\/main>/i, `<p style="max-width:880px;margin:16px auto;padding:0 24px;color:#c4c8d0;font-family:Arial,sans-serif;line-height:1.7">${escapeHtml(NATIONAL_LINE)}</p></main>`);
@@ -2853,7 +2890,7 @@ function replaceMeta(html, route) {
     : route.path.startsWith('/product/')
     ? genericProductFallback(route)
     : `<main data-seo-fallback style="min-height:100vh;background:#040404;color:#fff;font-family:Arial,sans-serif;padding:48px 24px"><div style="max-width:880px;margin:0 auto"><p style="color:#60a5fa;font-weight:700">PFS FILTERS</p><h1 style="font-size:clamp(2rem,6vw,4rem);line-height:1.05">${heading}</h1><p style="max-width:760px;color:#c4c8d0;font-size:1.1rem;line-height:1.7">${description}</p>${detail}${imageMarkup}${pageCopyHtml(route.path)}${strongPageLinks()}</div></main>`, route);
-  const nationalFallback = withNationalLine(withQueryBoost(fallback, route));
+  const nationalFallback = withNationalLine(withGuideIndex(withQueryBoost(fallback, route), route));
   const pageBody = route.noindex
     ? nationalFallback
     : `${navigationFallback()}${breadcrumbsFallback(route)}${nationalFallback}${footerFallback(route)}`;
