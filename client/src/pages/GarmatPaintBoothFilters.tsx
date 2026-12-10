@@ -45,8 +45,8 @@ export default function GarmatPaintBoothFilters() {
   return (
     <div className="min-h-screen bg-[#040404] text-white">
       <SEO
-        title="Garmat Paint Booth Filters | Intake & Exhaust"
-        description="Garmat paint booth filters for replacement intake and exhaust stages. Confirm the model, position, and measured size, then match catalog media."
+        title="Garmat Paint Booth Parts: Filters | PFS"
+        description="Garmat paint booth parts in this catalog are replacement intake and exhaust filters, not booth hardware. Confirm the model and the measured size."
         canonical="https://www.pfsfilters.com/garmat-paint-booth-filters"
         structuredData={breadcrumbSchema}
       />

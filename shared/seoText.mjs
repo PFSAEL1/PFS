@@ -40,7 +40,7 @@ const PRODUCT_TITLES = {
   'pleated-air-filters-merv-10': 'Pleated MERV 10 Intake Filters | PFS Filters',
   '20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 Spray Booth Filters | 15-Gram',
   '36x100-15-gram-fiberglass-paint-arrestor-roll-1-cs': '15-Gram Paint Booth Filter Roll | PFS Filters',
-  '300-series-tacky-filter-panel': '300 Series Tacky Intake Panels | PFS Filters',
+  '300-series-tacky-filter-panel': '300 Series Tacky Intake Filters | PFS Filters',
   '5kr1-series-premium-intake': '5KR1 Series Premium Intake | PFS Filters',
   'aerospace-neshap-319-5-pocket-bag-filter-merv-14-15': 'Aerospace NESHAP 319 Filter Bags | PFS Filters',
   'ceiling-diffusion-media': 'Ceiling Diffusion Media | PFS Filters',
@@ -58,6 +58,7 @@ const PRODUCT_TITLES = {
   'koch-spraystop-stk10-61x90-roll': 'Koch STK-10 Paint Booth Filter Roll | PFS Filters',
   'parker-loadtech-merv14-20x20x4-single-header-case-3': 'Parker LoadTECH MERV 14 20x20x4 | PFS Filters',
   'afc-2-pocket-blue-poly-exhaust-cube-20x20x15-no-header-case-6': 'AFC Blue Poly Exhaust Cube 20x20 | PFS Filters',
+  '20x20x12-neshap-319-final-stage-5-pocket-bag-filter-6-cs': 'NESHAP 319 20x20x12 5-Pocket Bag | PFS',
 };
 
 const PRODUCT_DESCRIPTIONS = {
@@ -67,6 +68,8 @@ const PRODUCT_DESCRIPTIONS = {
   'swiss-flow-downdraft-ceiling-diffusion-media-600g-ultra-premium': 'Swiss Flow 600G downdraft ceiling diffusion media. Cut sizes and master rolls are on this page. Measure the ceiling grid before you order from PFS.',
   '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 paint booth filters in 22-gram fiberglass pads, plus the other sizes on this page. Confirm the exhaust opening before you order from PFS.',
   '20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 spray booth filters in 15-gram fiberglass pads, plus the other sizes on this page. Confirm the exhaust opening before you order from PFS.',
+  '300-series-tacky-filter-panel': '300 Series tacky intake filters in 20x20, 20x25, and 24x24 panels, plus 20x50 and 20x72 link panels and a 20x48 single frame. Confirm the inlet.',
+  '20x20x12-neshap-319-final-stage-5-pocket-bag-filter-6-cs': 'NESHAP 319 final-stage bag, 20 x 20 x 12 in, 5 pockets, 6 per case. SKU PFSF-N35P202012-6. Confirm the housing size before you order from PFS.',
 };
 
 const BLOG_TITLES = {
@@ -188,8 +191,8 @@ export const ROUTE_SEO = {
     description: 'NESHAP 6H paint booth filter guide for Subpart HHHHHH and Method 319. A filter alone does not make a facility compliant. Review the catalog media.',
   },
   '/garmat-paint-booth-filters': {
-    title: 'Garmat Paint Booth Filters & Parts | PFS',
-    description: 'Garmat paint booth filters for replacement intake and exhaust stages, searched as Garmat paint booth parts. Not booth hardware. Confirm the model and size.',
+    title: 'Garmat Paint Booth Parts: Filters | PFS',
+    description: 'Garmat paint booth parts in this catalog are replacement intake and exhaust filters, not booth hardware. Confirm the model and the measured size.',
   },
   '/accudraft-paint-booth-filters': {
     title: 'Accudraft Filter Stage Guide | PFS Filters',
@@ -248,8 +251,8 @@ export const ROUTE_SEO = {
     description: 'Paint booth filter finder by airflow, brand, model, stage, and size. Use it to narrow catalog options, then verify the installed filter before ordering.',
   },
   '/shop-by-size': {
-    title: '20x20 Paint Booth Filters by Size | PFS',
-    description: '20x20 paint booth filters and 20x20 spray booth filters, plus 20x25 and 24x24 variants, rolls, and blankets. Unlisted sizes need a call to 855-496-7969.',
+    title: '20x20 Paint Booth Filters | PFS Filters',
+    description: '20x20 paint booth filters and 20x20 spray booth filters, with 20x25 and 24x24 options, rolls, and blankets. Unlisted sizes call 855-496-7969.',
   },
   '/shop-by-type': {
     title: 'Shop by Type: Pads, Rolls & Cubes | PFS Filters',
