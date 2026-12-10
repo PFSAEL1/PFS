@@ -7,8 +7,27 @@ import { Breadcrumb } from '@/components/Breadcrumb';
 import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 
-type Section = { heading: string; paragraphs: string[] };
+type Cell = string | { text: string; href?: string };
+type GuideTable = { caption: string; headers: string[]; rows: Cell[][] };
+type Section = { heading: string; paragraphs: string[]; table?: GuideTable };
 type Faq = { question: string; answer: string };
+
+function RichText({ text }: { text: string }) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return (
+    <>
+      {parts.map((part, index) => {
+        const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (!match) return <span key={index}>{part}</span>;
+        return <Link key={index} href={match[2]} className="text-blue-400 hover:underline">{match[1]}</Link>;
+      })}
+    </>
+  );
+}
+
+function cellText(cell: Cell) {
+  return typeof cell === 'object' ? cell.text : cell;
+}
 type Crumb = { label: string; href?: string };
 
 export function GuideArticle({
@@ -22,6 +41,7 @@ export function GuideArticle({
   faqs,
   links,
   structuredData,
+  updated,
 }: {
   title: string;
   description: string;
@@ -33,6 +53,7 @@ export function GuideArticle({
   faqs: Faq[];
   links: { href: string; label: string }[];
   structuredData?: Record<string, unknown>;
+  updated?: string;
 }) {
   return (
     <div className="min-h-screen bg-[#040404] text-white">
@@ -44,6 +65,7 @@ export function GuideArticle({
           <div className="mt-8 max-w-3xl">
             <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl">{h1}</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/65">{lede}</p>
+            {updated && <p className="mt-3 text-sm text-white/50">{updated}</p>}
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/filter-finder">
                 <Button className="gap-2 bg-blue-500 text-white hover:bg-blue-400">
@@ -65,8 +87,39 @@ export function GuideArticle({
             <section key={section.heading}>
               <h2 className="text-2xl font-bold">{section.heading}</h2>
               {section.paragraphs.map((paragraph) => (
-                <p key={paragraph.slice(0, 48)} className="mt-4 leading-relaxed text-white/70">{paragraph}</p>
+                <p key={paragraph.slice(0, 48)} className="mt-4 leading-relaxed text-white/70"><RichText text={paragraph} /></p>
               ))}
+              {section.table && (
+                <div className="mt-4 overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]">
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-sm">
+                      <caption className="px-5 py-3 text-left text-sm font-semibold text-white/80">{section.table.caption}</caption>
+                      <thead>
+                        <tr className="text-left text-xs uppercase tracking-wider text-white/40">
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col" className="px-5 py-3 font-semibold">{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.map(cellText).join('|')} className="border-t border-white/[0.07]">
+                            {row.map((cell) => {
+                              const value = cellText(cell);
+                              const href = typeof cell === 'object' ? cell.href : undefined;
+                              return (
+                                <td key={value.slice(0, 24)} className="px-5 py-3 align-top text-white/80">
+                                  {href ? <Link href={href} className="text-blue-400 hover:underline">{value}</Link> : value}
+                                </td>
+                              );
+                            })}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              )}
             </section>
           ))}
           {links.length > 0 && (

@@ -18,6 +18,25 @@ import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 import { Breadcrumb } from '@/components/Breadcrumb';
 import { Button } from '@/components/ui/button';
+import { bundledShopifyProducts } from '@/lib/productCatalog';
+import { automotiveFaqs, automotiveGuideSections, BRAND_GUIDE_LINKS, itemListNode, SHOP_TYPE_PATH } from '@shared/buyingGuide.mjs';
+
+const products = bundledShopifyProducts.map((product) => product.node);
+const GUIDE_SECTIONS = automotiveGuideSections(products);
+const FAQS = automotiveFaqs();
+
+function RichLine({ text }: { text: string }) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return (
+    <>
+      {parts.map((part, index) => {
+        const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (!match) return <span key={index}>{part}</span>;
+        return <Link key={index} href={match[2]} className="text-blue-400 hover:text-blue-300">{match[1]}</Link>;
+      })}
+    </>
+  );
+}
 
 const PAGE_URL = 'https://www.pfsfilters.com/industries/automotive-paint-booth-filters';
 
@@ -53,29 +72,6 @@ const SELECTION_INPUTS = [
   ['Operating information', 'Follow the booth and filter instructions for pressure readings, inspections, coating load, and change-out decisions. There is no universal replacement interval.'],
 ] as const;
 
-const FAQS = [
-  {
-    question: 'How do I identify the correct automotive paint booth filter?',
-    answer: 'Start with the booth manufacturer and model, the exact filter position, the existing filter or opening dimensions, airflow direction, and any label or part number. A clear photo can help narrow candidates, but appearance alone does not prove fitment.',
-  },
-  {
-    question: 'What is the difference between intake and exhaust filters?',
-    answer: 'Intake filters are used in documented incoming-air stages, while exhaust filters or paint arrestors are used in documented overspray-capture stages. The correct media depends on the installed booth design and product requirements; the two stages are not automatically interchangeable.',
-  },
-  {
-    question: 'How often should automotive booth filters be replaced?',
-    answer: 'There is no universal interval. Use the booth and filter manufacturer instructions, applicable pressure or manometer readings, operating hours, coating load, inspection results, permit conditions, and facility procedures.',
-  },
-  {
-    question: 'Does a replacement filter make a paint booth compliant?',
-    answer: 'No filter by itself establishes facility compliance. Compliance depends on the complete booth, ventilation, coating process, installation, maintenance, permits, and applicable rules. Obtain qualified site-specific guidance when compliance is in question.',
-  },
-  {
-    question: 'Can PFS help with an uncertain or custom filter request?',
-    answer: 'Yes. Send the booth make and model, filter position, actual dimensions, current part number when available, quantity, and clear photos. PFS can review the request against the current catalog and available product information.',
-  },
-] as const;
-
 const structuredData = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -108,16 +104,17 @@ const structuredData = {
         { '@type': 'ListItem', position: 3, name: 'Automotive Paint Booth Filters', item: PAGE_URL },
       ],
     },
-    {
-      '@type': 'FAQPage',
-      mainEntity: FAQS.map((faq) => ({
-        '@type': 'Question',
-        name: faq.question,
-        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
-      })),
-    },
-  ],
-};
+      {
+        '@type': 'FAQPage',
+        mainEntity: FAQS.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+        })),
+      },
+      itemListNode(),
+    ],
+  };
 
 export default function AutomotivePaintBoothFilters() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -146,6 +143,9 @@ export default function AutomotivePaintBoothFilters() {
             </h1>
             <p className="mx-auto max-w-3xl text-lg leading-relaxed text-white/60 md:text-xl">
               Find intake, ceiling, prefilter, and exhaust media for automotive refinishing and production environments. Start with the booth configuration and filter stage, then verify dimensions and product requirements before ordering.
+            </p>
+            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-white/60">
+              {GUIDE_SECTIONS[0].paragraphs[0]}
             </p>
             <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
               <Button asChild className="gap-2 bg-blue-500 px-8 py-6 text-base font-semibold text-white hover:bg-blue-600">
@@ -244,6 +244,64 @@ export default function AutomotivePaintBoothFilters() {
           <p className="mx-auto mt-8 max-w-3xl rounded-xl border border-orange-400/20 bg-orange-400/[0.06] p-5 text-sm leading-relaxed text-white/60">
             A replacement filter does not by itself make a booth or facility compliant. The complete installation, ventilation, coating process, maintenance, permits, and applicable rules require site-specific review.
           </p>
+        </div>
+      </section>
+
+      <section className="section-raised px-4 py-16">
+        <div className="mx-auto max-w-6xl space-y-12">
+          {GUIDE_SECTIONS.slice(1).map((section) => (
+            <div key={section.heading}>
+              <h2 className="mb-3 text-3xl font-bold text-white">{section.heading}</h2>
+              {section.paragraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 40)} className="mb-4 leading-relaxed text-white/60"><RichLine text={paragraph} /></p>
+              ))}
+              {section.table && (
+                <div className="overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]">
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-sm">
+                      <caption className="px-5 py-3 text-left text-sm font-semibold text-white/80">{section.table.caption}</caption>
+                      <thead>
+                        <tr className="text-left text-xs uppercase tracking-wider text-white/40">
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col" className="px-5 py-3 font-semibold">{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, rowIndex) => (
+                          <tr key={rowIndex} className="border-t border-white/[0.07]">
+                            {row.map((cell, cellIndex) => {
+                              const linked = cell !== null && typeof cell === 'object' && 'text' in cell ? cell : null;
+                              const value = linked ? linked.text : String(cell);
+                              const href = linked ? linked.href : undefined;
+                              return (
+                                <td key={cellIndex} className="px-5 py-3 align-top text-white/80">
+                                  {href ? <Link href={href} className="text-blue-400 hover:text-blue-300">{value}</Link> : value}
+                                </td>
+                              );
+                            })}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              )}
+            </div>
+          ))}
+          <div>
+            <h2 className="mb-4 text-2xl font-bold text-white">Brand cross references</h2>
+            <ul className="grid gap-2 sm:grid-cols-2">
+              {BRAND_GUIDE_LINKS.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-blue-400 hover:text-blue-300">{link.label}</Link>
+                </li>
+              ))}
+              <li>
+                <Link href={SHOP_TYPE_PATH} className="text-blue-400 hover:text-blue-300">Paint booth filters by shop type</Link>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 

@@ -4,6 +4,7 @@
  */
 import { getBoothGuide } from './boothFilterGuides.mjs';
 import { measureSections } from './catalogGuides.mjs';
+import { automotiveFaqs, automotiveGuideSections, industrialFaqs, industrialGuideSections, tablePlainText } from './buyingGuide.mjs';
 
 const CAVEAT = 'This is a recorded directory size, not confirmed fitment. Measure the opening before ordering. If the size is not a catalog variant, it is quote-only.';
 
@@ -83,18 +84,9 @@ export function industryPages(products) {
       h1: 'Automotive Paint Booth Filters',
       title: 'Auto Body Paint Booth Filters | PFS Filters',
       description: 'Automotive paint booth filters for auto body, collision, and refinish shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage.',
-      faqs: [
-        {
-          question: 'Which filters do auto body and collision booths usually order?',
-          answer: 'The stocked catalog used for those booths is tacky intake panels, pleated intake filters, ceiling diffusion blankets, fiberglass pads and rolls, Paint Pockets, and Andreae accordion arrestors. The booth brand and the measured opening decide the variant. Garmat, GFS, Accudraft, Blowtherm, and USI Italia each have a guide on this site.',
-        },
-        {
-          question: 'Is there a separate collision-shop filter page?',
-          answer: 'No. Collision repair, auto body, and refinish work use this automotive page. There is not a second thin collision URL.',
-        },
-        ...sharedFaqs,
-      ],
+      faqs: automotiveFaqs(),
       sections: [
+        ...automotiveGuideSections(products),
         {
           heading: 'Automotive, auto body, collision, and refinish',
           paragraphs: [
@@ -121,18 +113,9 @@ export function industryPages(products) {
       h1: 'Industrial Paint Booth Filters',
       title: 'Industrial Paint Booth Filters | PFS Filters',
       description: 'Industrial paint booth filters for manufacturing and open-face booths. Stocked fiberglass, Andreae, Paint Pockets, and polyester media. Measure first.',
-      faqs: [
-        {
-          question: 'How is an open-face booth different from a downdraft booth?',
-          answer: 'An open-face booth in the PFS booth-type notes moves air toward an exhaust wall. It does not use a ceiling diffusion blanket unless the manufacturer added a plenum. A downdraft booth does use ceiling media. Order the stage the booth actually has.',
-        },
-        {
-          question: 'Where do heavy equipment and agricultural booths fit?',
-          answer: 'They use the same large-booth liquid media as industrial and truck booths: wide fiberglass rolls, Andreae rolls, Paint Pockets, and ceiling blankets when the booth has a ceiling. There is no separate farm-equipment SKU in the catalog. Non-stocked sizes are quote-only. Col-Met’s brand guide is the large-equipment directory page.',
-        },
-        ...sharedFaqs,
-      ],
+      faqs: industrialFaqs(),
       sections: [
+        ...industrialGuideSections(products),
         {
           heading: 'Manufacturing and industrial finishing',
           paragraphs: [
@@ -280,7 +263,7 @@ export function industryPages(products) {
 export function industryWordCount(page) {
   const text = [
     page.h1,
-    ...page.sections.flatMap((section) => [section.heading, ...section.paragraphs]),
+    ...page.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...tablePlainText(section.table)]),
     ...page.faqs.flatMap((faq) => [faq.question, faq.answer]),
   ].join(' ');
   return text.split(/\s+/).filter(Boolean).length;

@@ -25,6 +25,7 @@ export const GUIDE_PAGES = [
   { path: '/guides/paint-booth-filter-size', h1: 'How to Determine the Right Paint Booth Filter Size' },
   { path: '/guides/paint-booth-filter-changeout', h1: 'Paint Booth Filter Changeout Guide' },
   { path: '/guides/afc-booth-filters', h1: 'AFC Booth Filters Cross Reference' },
+  { path: '/guides/paint-booth-filters-by-shop-type', h1: 'Paint Booth Filters by Shop Type: Auto Body vs. Industrial' },
 ];
 
 const CAVEAT = 'This row is a recorded size in the PFS booth directory. It is not marked as confirmed fitment. Measure the opening and read the label before ordering.';

@@ -385,6 +385,10 @@ export const ROUTE_SEO = {
     title: 'Paint Booth Filter Photo Review | PFS Filters',
     description: 'Paint booth filter photo review can narrow catalog candidates. It does not prove fitment. Confirm the stage, label, and actual dimensions before you order.',
   },
+  '/guides/paint-booth-filters-by-shop-type': {
+    title: 'Paint Booth Filters by Shop Type | PFS',
+    description: 'Paint booth filters by shop type for auto body, truck and fleet, industrial, woodworking, and aerospace. Match stage and opening. No universal kit.',
+  },
   '/guides/afc-booth-filters': {
     title: 'AFC Booth Filters Cross Reference | PFS',
     description: 'AFC booth filters in the PFS catalog: the 20x20x15 blue polyester cube, number C2PPEB202015-6. Other 20x20 media is listed by size only. Call if unsure.',

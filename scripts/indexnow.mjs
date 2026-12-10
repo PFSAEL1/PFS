@@ -46,6 +46,7 @@ const REQUIRED_URLS = [
   '/crossdraft-booth-filters',
   '/portable-paint-booth-filters',
   '/guides/afc-booth-filters',
+  '/guides/paint-booth-filters-by-shop-type',
 ];
 
 function sitemapUrls() {
