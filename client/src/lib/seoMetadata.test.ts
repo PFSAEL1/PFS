@@ -161,8 +161,24 @@ describe('document SEO limits', () => {
     expect(byFilterType.title.length).toBeLessThanOrEqual(60);
     expect(byType.title.toLowerCase()).toContain('pads');
     expect(byType.description.toLowerCase()).toContain('paint booth filters hub');
-    expect(garmat.title).toContain('Garmat Paint Booth Filters');
+    expect(garmat.title).toBe('Garmat Paint Booth Parts: Filters | PFS');
     expect(garmat.description.toLowerCase()).toContain('replacement intake and exhaust');
+    expect(garmat.description.toLowerCase()).toContain('not booth hardware');
+    const bySize = resolveRouteSeo('/shop-by-size');
+    expect(bySize.title).toBe('20x20 Paint Booth Filters | PFS Filters');
+    expect(bySize.description.toLowerCase().startsWith('20x20 paint booth filters')).toBe(true);
+    const tacky = resolveRouteSeo('/product/300-series-tacky-filter-panel');
+    expect(tacky.title).toBe('300 Series Tacky Intake Filters | PFS Filters');
+    expect(tacky.description.toLowerCase()).toContain('300 series tacky intake filters');
+    const neshapBag = resolveRouteSeo('/product/20x20x12-neshap-319-final-stage-5-pocket-bag-filter-6-cs');
+    expect(neshapBag.title).toBe('NESHAP 319 20x20x12 5-Pocket Bag | PFS');
+    expect(neshapBag.description).toContain('PFSF-N35P202012-6');
+    expect(neshapBag.description).toContain('20 x 20 x 12');
+    for (const record of [bySize, tacky, neshapBag]) {
+      expect(record.title.length).toBeLessThanOrEqual(60);
+      expect(record.description.length).toBeGreaterThanOrEqual(140);
+      expect(record.description.length).toBeLessThanOrEqual(155);
+    }
     expect(intake.title.toLowerCase()).toContain('paint booth intake filters');
     expect(intake.description.toLowerCase().startsWith('paint booth intake filters')).toBe(true);
     expect(pads.title.toLowerCase()).toContain('paint arrestor pads');

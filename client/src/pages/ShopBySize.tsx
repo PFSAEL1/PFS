@@ -134,8 +134,8 @@ export default function ShopBySize() {
   return (
     <div className="min-h-screen bg-[#040404] text-white">
       <SEO
-        title="Shop Paint Booth Filters by Size - 20x20, 20x25, Custom Cuts"
-        description="Browse current paint booth filter variants by size. Confirm actual dimensions and request a review for custom or hard-to-find products before ordering."
+        title="20x20 Paint Booth Filters | PFS Filters"
+        description="20x20 paint booth filters and 20x20 spray booth filters, with 20x25 and 24x24 options, rolls, and blankets. Unlisted sizes call 855-496-7969."
         canonical="https://www.pfsfilters.com/shop-by-size"
         structuredData={breadcrumbSchema}
       />
