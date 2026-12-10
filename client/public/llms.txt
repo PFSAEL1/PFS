@@ -11,6 +11,26 @@
 - Processing: most stocked orders are processed in 1–2 business days; freight, custom, and special-order timing varies
 - Returns: opened packages are not returnable; unopened packages may be returned within five business days for a refund less shipping costs and a 25% restocking fee
 
+## Choose by shop type
+- [Automotive, auto body, and collision paint booth filters](https://www.pfsfilters.com/industries/automotive-paint-booth-filters)
+- [Industrial and open-face paint booth filters](https://www.pfsfilters.com/industries/industrial-paint-booth-filters)
+- [Truck and fleet paint booth filters](https://www.pfsfilters.com/industries/truck-and-fleet-paint-booth-filters)
+- [Aerospace paint booth filters](https://www.pfsfilters.com/industries/aerospace-paint-booth-filters)
+- [Paint booth filters by shop type: auto body vs. industrial](https://www.pfsfilters.com/guides/paint-booth-filters-by-shop-type)
+
+## Quick answers
+Question: Which filter goes where in an auto body booth?
+Answer: Intake media goes on the supply bank, a ceiling blanket goes on a downdraft or semi-downdraft grid, and exhaust media goes on the overspray wall. Confirm the stage and the measured opening. There is no universal kit.
+
+Question: How often should paint booth filters be changed?
+Answer: There is no universal interval. Follow the booth manual and record manometer or pressure readings the way that manual describes. See https://www.pfsfilters.com/blog/how-often-change-paint-booth-filters.
+
+Question: What does an open-face industrial booth use?
+Answer: Compare exhaust-wall media. A ceiling blanket is not automatic unless the booth has a plenum. There is no open-face kit and no industrial-only part number.
+
+Question: How are bulk orders priced?
+Answer: Volume pricing and payment terms are by phone at 855-496-7969. Payment terms are not published. See https://www.pfsfilters.com/bulk-paint-booth-filters and https://www.pfsfilters.com/guides/shipping-and-freight.
+
 ## How to choose a paint booth filter
 - [Paint booth filters by stage (intake, ceiling, prefilter, exhaust)](https://www.pfsfilters.com/paint-booth-filters)
 - [Spray booth filters: intake, ceiling, exhaust, and multi-stage media](https://www.pfsfilters.com/spray-booth-filters)
@@ -29,12 +49,6 @@
 
 ## Filters by booth brand
 - [All booth brand guides with model-by-model filter sizes](https://www.pfsfilters.com/shop-by-booth)
-- [Garmat](https://www.pfsfilters.com/shop-by-booth/garmat-usa)
-- [Accudraft](https://www.pfsfilters.com/shop-by-booth/accudraft)
-- [Global Finishing Solutions (GFS)](https://www.pfsfilters.com/gfs-paint-booth-filters)
-- [Col-Met](https://www.pfsfilters.com/shop-by-booth/col-met)
-- [Blowtherm](https://www.pfsfilters.com/shop-by-booth/blowtherm)
-- [PFS Spray Booths](https://www.pfsfilters.com/shop-by-booth/pfs-spray-booths)
 - [Accudraft paint booth filters](https://www.pfsfilters.com/shop-by-booth/accudraft)
 - [Garmat USA paint booth filters](https://www.pfsfilters.com/shop-by-booth/garmat-usa)
 - [Col-Met paint booth filters](https://www.pfsfilters.com/shop-by-booth/col-met)
@@ -117,6 +131,7 @@
 - [Col-Met Filter Cross Reference](https://www.pfsfilters.com/guides/col-met-filter-cross-reference)
 - [PFS Spray Booth Filter Cross Reference](https://www.pfsfilters.com/guides/pfs-spray-booth-filter-cross-reference)
 - [AFC booth filters cross reference](https://www.pfsfilters.com/guides/afc-booth-filters)
+- [Paint booth filters by shop type](https://www.pfsfilters.com/guides/paint-booth-filters-by-shop-type)
 - [Agent instructions (no checkout)](https://www.pfsfilters.com/agents.md)
 
 ## Filters by media brand

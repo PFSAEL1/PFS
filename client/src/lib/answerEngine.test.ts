@@ -46,7 +46,14 @@ describe('answer engine files', () => {
     expect(llms).toContain('/guides/filter-size-chart');
     expect(llms).toContain('/agents.md');
     const aerospaceLines = llms.split('\n').filter((line) => line.includes('/industries/aerospace-paint-booth-filters'));
-    expect(aerospaceLines).toHaveLength(1);
+    expect(aerospaceLines.length).toBeGreaterThanOrEqual(1);
+    expect(llms).toContain('## Choose by shop type');
+    expect(llms).toContain('## Quick answers');
+    expect(llms).toContain('/guides/paint-booth-filters-by-shop-type');
+    const accudraftLines = llms.split('\n').filter((line) => line.includes('/shop-by-booth/accudraft'));
+    expect(accudraftLines).toHaveLength(1);
+    const garmatLines = llms.split('\n').filter((line) => line.includes('/shop-by-booth/garmat-usa'));
+    expect(garmatLines).toHaveLength(1);
     expect(llms).not.toMatch(/EPD-compliant/i);
     const workflow = readFileSync(new URL('../../../.github/workflows/indexnow.yml', import.meta.url), 'utf8');
     expect(workflow).toContain('Production – abc-filter-splash');

@@ -11,6 +11,26 @@
 - Processing: most stocked orders are processed in 1–2 business days; freight, custom, and special-order timing varies
 - Returns: opened packages are not returnable; unopened packages may be returned within five business days for a refund less shipping costs and a 25% restocking fee
 
+## Choose by shop type
+- [Automotive, auto body, and collision paint booth filters](https://www.pfsfilters.com/industries/automotive-paint-booth-filters)
+- [Industrial and open-face paint booth filters](https://www.pfsfilters.com/industries/industrial-paint-booth-filters)
+- [Truck and fleet paint booth filters](https://www.pfsfilters.com/industries/truck-and-fleet-paint-booth-filters)
+- [Aerospace paint booth filters](https://www.pfsfilters.com/industries/aerospace-paint-booth-filters)
+- [Paint booth filters by shop type: auto body vs. industrial](https://www.pfsfilters.com/guides/paint-booth-filters-by-shop-type)
+
+## Quick answers
+Question: Which filter goes where in an auto body booth?
+Answer: Intake media goes on the supply bank, a ceiling blanket goes on a downdraft or semi-downdraft grid, and exhaust media goes on the overspray wall. Confirm the stage and the measured opening. There is no universal kit.
+
+Question: How often should paint booth filters be changed?
+Answer: There is no universal interval. Follow the booth manual and record manometer or pressure readings the way that manual describes. See https://www.pfsfilters.com/blog/how-often-change-paint-booth-filters.
+
+Question: What does an open-face industrial booth use?
+Answer: Compare exhaust-wall media. A ceiling blanket is not automatic unless the booth has a plenum. There is no open-face kit and no industrial-only part number.
+
+Question: How are bulk orders priced?
+Answer: Volume pricing and payment terms are by phone at 855-496-7969. Payment terms are not published. See https://www.pfsfilters.com/bulk-paint-booth-filters and https://www.pfsfilters.com/guides/shipping-and-freight.
+
 ## How to choose a paint booth filter
 - [Paint booth filters by stage (intake, ceiling, prefilter, exhaust)](https://www.pfsfilters.com/paint-booth-filters)
 - [Spray booth filters: intake, ceiling, exhaust, and multi-stage media](https://www.pfsfilters.com/spray-booth-filters)
@@ -29,12 +49,6 @@
 
 ## Filters by booth brand
 - [All booth brand guides with model-by-model filter sizes](https://www.pfsfilters.com/shop-by-booth)
-- [Garmat](https://www.pfsfilters.com/shop-by-booth/garmat-usa)
-- [Accudraft](https://www.pfsfilters.com/shop-by-booth/accudraft)
-- [Global Finishing Solutions (GFS)](https://www.pfsfilters.com/gfs-paint-booth-filters)
-- [Col-Met](https://www.pfsfilters.com/shop-by-booth/col-met)
-- [Blowtherm](https://www.pfsfilters.com/shop-by-booth/blowtherm)
-- [PFS Spray Booths](https://www.pfsfilters.com/shop-by-booth/pfs-spray-booths)
 - [Accudraft paint booth filters](https://www.pfsfilters.com/shop-by-booth/accudraft)
 - [Garmat USA paint booth filters](https://www.pfsfilters.com/shop-by-booth/garmat-usa)
 - [Col-Met paint booth filters](https://www.pfsfilters.com/shop-by-booth/col-met)
@@ -117,6 +131,7 @@
 - [Col-Met Filter Cross Reference](https://www.pfsfilters.com/guides/col-met-filter-cross-reference)
 - [PFS Spray Booth Filter Cross Reference](https://www.pfsfilters.com/guides/pfs-spray-booth-filter-cross-reference)
 - [AFC booth filters cross reference](https://www.pfsfilters.com/guides/afc-booth-filters)
+- [Paint booth filters by shop type](https://www.pfsfilters.com/guides/paint-booth-filters-by-shop-type)
 - [Agent instructions (no checkout)](https://www.pfsfilters.com/agents.md)
 
 ## Filters by media brand
@@ -252,6 +267,52 @@ PFS Filters is a division of PFS Spray Booths serving automotive, industrial, wo
 
 ## Automotive Paint Booth Filters
 
+In a collision or auto body booth, put intake media on the incoming-air bank, a ceiling blanket only on a downdraft or semi-downdraft grid, and exhaust media on the overspray wall. Stocked intake choices are 300 Series tacky panels, 5KR1 panels, and MERV 10 pleats. Stocked exhaust choices are 15-gram and 22-gram fiberglass, Paint Pockets, and Andreae accordion media. Measure the opening. A booth type is not a kit.
+
+Each cell is stocked catalog media for that stage, not a statement that every booth of that type uses it.
+
+Stocked media to compare by booth airflow. A row is not confirmed fitment.
+
+Booth type | Intake or prefilter | Ceiling | Exhaust | PFS category | Catalog sizes
+
+Crossdraft | Tacky, 5KR1, and MERV 10 pleats when the booth has an intake bank. 20"x20" 300 Series Tacky Filter Panel; 20"x25" 300 Series Tacky Filter Panel; 24"x24" 300 Series Tacky Filter Panel; 20"x50" 300 Series Tacky Filter Panel - Link; plus 2 more listed cuts on the product page | No ceiling blanket unless the booth has a plenum. | Fiberglass pads, Paint Pockets, or Andreae pads for a filter wall. 20"x25"x2"; 20"x20"x2"; 24"x24"x2" | Intake filters and exhaust filters | 20x20, 20x25, and 24x24 faces are on the pad and tacky product pages, plus the other listed cuts.
+
+Semi-downdraft | Tacky, 5KR1, and MERV 10 pleats when the booth has an intake bank. 20"x20" 300 Series Tacky Filter Panel; 20"x25" 300 Series Tacky Filter Panel; 24"x24" 300 Series Tacky Filter Panel; 20"x50" 300 Series Tacky Filter Panel - Link; plus 2 more listed cuts on the product page | L560 and Swiss Flow blankets when the booth has a ceiling grid. 58"x58" L560 Ceiling Diffusion Media; 37"x64" L560 Ceiling Diffusion Media; 36.75"x54" L560 Ceiling Diffusion Media; 48"x66" L560 Ceiling Diffusion Media; plus 10 more listed cuts on the product page | Fiberglass pads, Paint Pockets, or Andreae pads for a filter wall. 20"x25"x2"; 20"x20"x2"; 24"x24"x2" | Ceiling diffusion media | 36"x108" Swiss Flow Ceiling Diffusion Media; 36"x109" Swiss Flow Ceiling Diffusion Media; 24"x66' Swiss Flow Diffusion Media Master Roll; 26"x66' Swiss Flow Diffusion Media Master Roll; plus 15 more listed cuts on the product page
+
+Full downdraft | Tacky, 5KR1, and MERV 10 pleats when the booth has an intake bank. 20"x20" 300 Series Tacky Filter Panel; 20"x25" 300 Series Tacky Filter Panel; 24"x24" 300 Series Tacky Filter Panel; 20"x50" 300 Series Tacky Filter Panel - Link; plus 2 more listed cuts on the product page | L560 and Swiss Flow blankets when the booth has a ceiling grid. 58"x58" L560 Ceiling Diffusion Media; 37"x64" L560 Ceiling Diffusion Media; 36.75"x54" L560 Ceiling Diffusion Media; 48"x66" L560 Ceiling Diffusion Media; plus 10 more listed cuts on the product page | Fiberglass pads, Paint Pockets, or Andreae pads for a filter wall. 20"x25"x2"; 20"x20"x2"; 24"x24"x2" Rolls are a separate product when the bank is a roll, not a pad. | Exhaust filters | 20"x100"x2"; 20"x300"x2"; 25"x100"x2"; 25"x300"x2"; plus 8 more listed cuts on the product page
+
+Prep station | Only if that station has an intake stage. | Only if the directory records a ceiling for that model. | The stocked pad tied to the recorded GFS prep row is Paint Pockets 20x25. | Prep station filters | 20x25 Paint Pockets. Other recorded prep sizes are quote-only. No changeout kit.
+
+Prices and the full variant list stay on the product page. This table uses the product name, the description already published, and the variant titles.
+
+Stocked exhaust media. Specs are the product title, variant titles, and the product-page description.
+
+Media | What the product page says | Catalog sizes | Link
+
+15-gram fiberglass pads | Fiberglass paint arrestor pads. If the size is not listed, call. | 20"x20"x2"; 20"x20"x2"; 20"x25"x2"; 20"x25"x2"; 24"x24"x2"; 24"x24"x2"; plus 1 more listed cuts on the product page | Product page
+
+22-gram fiberglass pads | Fiberglass paint arrestor pads for exhaust overspray capture. | 20"x25"x2"; 20"x20"x2"; 24"x24"x2" | Product page
+
+15-gram fiberglass rolls | 15-gram fiberglass exhaust roll, 2 inches thick, sold as a roll. | 20"x100'; 20"x300'; 22"x300'; 25"x100'; 25"x300'; 28"x300'; plus 4 more listed cuts on the product page | Product page
+
+22-gram fiberglass rolls | 22-gram fiberglass exhaust roll, 2 inches thick, sold as a roll. | 20"x100"x2"; 20"x300"x2"; 25"x100"x2"; 25"x300"x2"; 28"x300"x2"; 30"x100"x2"; plus 6 more listed cuts on the product page | Product page
+
+Paint Pockets | Paint arrestor with a white face and a green airflow side. | 20"x20" Paint Pockets Paint Arrestor; 20"X25" Paint Pockets Paint Arrestor; 24"X24" Paint Pockets Paint Arrestor; 45"x50' Paint Pockets Paint Arrestor | Product page
+
+Andreae accordion | Accordion overspray arrestor. AF213, AF223, AF413, AF423 pads and AF813, AF923, AF113, AF123 rolls are the catalog variants. | 20"x20" AF213 Accordion Paint Arrestor; 20"x25" AF413 Accordion Paint Arrestor; 36"x30' AF813 Roll Accordion Paint Arrestor; 40"x32'10" AF113 Roll Accordion Paint Arrestor; 20"x20" AF223 High Efficiency Filter; 20"x25" AF423 High Efficiency Filter; plus 2 more listed cuts on the product page | Product page
+
+AFC polyester cube | Two-pocket blue polyester cube, no galvanized header. AFC number C2PPEB202015-6. Nominal 20x20x15 in. SKU PFS-C2PPEB202015-6. | AFC 2-Pocket Blue Poly Exhaust Cube — 20 × 20 × 15 in (Case of 6) | Product page
+
+Koch SprayStop roll | STK-10 synthetic roll, 61 inches by 90 feet. Progressive density, coarse on the incoming-air side. | Koch SprayStop STK-10 Roll — 61 in × 90 ft | Product page
+
+Buy the stage that is due, in a variant title that matches the label and the measured opening. Ask whether the bank is intake, ceiling, or exhaust, whether the media is a pad, a roll, a blanket, or the 20x20x15 polyester cube, and whether the size is one of the listed cuts. Filter finder (/filter-finder) and the size chart (/guides/filter-size-chart) are the next tools.
+
+Brand guides for the booths those shops name are linked below. A guide row is recorded, not confirmed fitment. Shop by booth (/shop-by-booth) is the directory if the brand is not in that row.
+
+There is no universal replacement interval. How often to change paint booth filters (/blog/how-often-change-paint-booth-filters) says to follow the booth manual and the filter instructions, inspect each stage separately, and record manometer or pressure readings using the booth manufacturer’s procedure. Intake, ceiling, and exhaust can load at different rates. A calendar is not a substitute for that reading.
+
+Open the guide for the booth make, then measure. Garmat filter cross reference (/guides/garmat-filter-cross-reference). GFS filter cross reference (/guides/gfs-filter-cross-reference). Accudraft filter cross reference (/guides/accudraft-filter-cross-reference). Blowtherm filter cross reference (/guides/blowtherm-filter-cross-reference). USI Italia filter cross reference (/guides/usi-italia-filter-cross-reference). Col-Met filter cross reference (/guides/col-met-filter-cross-reference). The shop-type comparison is at paint booth filters by shop type (/guides/paint-booth-filters-by-shop-type).
+
 Auto body shops, collision repair shops, and refinish booths use the same liquid paint-booth catalog. A crossdraft booth usually has an intake bank and an exhaust filter wall. A downdraft or semi-downdraft booth adds a ceiling blanket. This page lists the stocked intake, ceiling, and exhaust products with the sizes and prices on the current catalog snapshot. It does not add a collision-only kit.
 
 Brand guides already on this site cover the booths those shops name most often: Garmat at /guides/garmat-filter-cross-reference, Global Finishing Solutions at /guides/gfs-filter-cross-reference, Accudraft at /guides/accudraft-filter-cross-reference, Blowtherm at /guides/blowtherm-filter-cross-reference, and USI Italia at /guides/usi-italia-filter-cross-reference. Nova Verta and Binks/DeVilbiss guides are linked from the size chart. A guide row is a recorded size. Measure the opening before you treat it as the part to order.
@@ -286,23 +347,91 @@ The brand guides for those shops are Garmat at /guides/garmat-filter-cross-refer
 
 The filter rotation program can put several booths on one schedule. It is not Subscribe and Save, and it does not publish a discount. Account setup and volume pricing are by phone at 855-496-7969. Bulk ordering notes are at /bulk-paint-booth-filters. Payment terms are not published on this site.
 
-Which filters do auto body and collision booths usually order?
+Which filter goes where in a collision or auto body booth?
 
-The stocked catalog used for those booths is tacky intake panels, pleated intake filters, ceiling diffusion blankets, fiberglass pads and rolls, Paint Pockets, and Andreae accordion arrestors. The booth brand and the measured opening decide the variant. Garmat, GFS, Accudraft, Blowtherm, and USI Italia each have a guide on this site.
+Match the stage the booth already has. Intake banks use tacky panels, 5KR1 panels, or MERV 10 pleats. A downdraft or semi-downdraft ceiling uses a diffusion blanket. The exhaust wall uses fiberglass pads or rolls, Paint Pockets, or Andreae accordion media. Confirm the label and the measured opening before ordering.
 
-Is there a separate collision-shop filter page?
+What is the difference between crossdraft and downdraft filter sets?
 
-No. Collision repair, auto body, and refinish work use this automotive page. There is not a second thin collision URL.
+A crossdraft booth usually has an intake bank and an exhaust filter wall. A downdraft or semi-downdraft booth adds a ceiling blanket. This site does not publish one kit that fits every airflow type. Use the stage the booth has.
 
-Does buying a filter make the booth compliant?
+Do prep stations use the same filters as the spray booth?
+
+Not as a kit. The stocked item tied to a recorded GFS prep row is the Paint Pockets 20x25 pad. Other recorded prep sizes are quote-only. There is no Accudraft, Garmat, DeVilbiss, or Spraybake prep changeout kit in the catalog.
+
+Which exhaust media is actually stocked?
+
+The exhaust catalog lists 15-gram and 22-gram fiberglass pads, 15-gram and 22-gram fiberglass rolls, Paint Pockets pads and a 45x50 foot roll, Andreae accordion pads and rolls, one AFC 20x20x15 polyester cube, and one Koch SprayStop STK-10 roll. Sizes are the variant titles on those product pages.
+
+How often should automotive booth filters be replaced?
+
+There is no universal interval. The guide at /blog/how-often-change-paint-booth-filters says to follow the booth manual and filter instructions, and to record manometer or pressure readings with the booth manufacturer’s procedure. Intake, ceiling, and exhaust stages can load at different rates.
+
+Does a replacement filter make a paint booth compliant?
 
 No. A filter purchase does not make a facility compliant with any permit or rule. Match the stage and the measured opening, then confirm the product page.
 
-What if the size is not in the catalog?
+How do I identify the filter to order?
 
-Call 855-496-7969 with the booth model, stage, and measured opening. Recorded directory sizes that are not catalog variants are quote-only. Do not invent a kit.
+Start with the booth make and model, the filter position, the measured opening, airflow direction, and any label or part number. A photo can narrow candidates. Appearance alone does not prove fitment.
+
+What should I ask before ordering?
+
+Ask which stage is due, whether the opening matches a listed variant, and whether the media is fiberglass, Paint Pockets, accordion, polyester cube, or a ceiling blanket. Unlisted sizes are a quote at 855-496-7969, not a custom kit on this page.
+
+Where are the booth-brand cross references?
+
+Garmat, GFS, Accudraft, Blowtherm, USI Italia, and Col-Met each have a filter cross-reference guide. A directory row is a recorded size, not confirmed fitment. Measure the opening before you order.
+
+Is there a separate collision-shop filter page?
+
+No. Collision repair, auto body, and refinish work use this automotive page. There is not a second collision URL and there is not a collision kit.
 
 ## Industrial Paint Booth Filters
+
+An open-face industrial booth is compared with exhaust-wall media, not a ceiling blanket, unless the manufacturer added a plenum. An enclosed booth adds ceiling diffusion media when it has a ceiling grid. Large-equipment and truck booths use the same wide rolls and blankets, and recorded sizes that are not catalog variants stay a quote. There is no industrial-only part number.
+
+Open-face, enclosed, large equipment, and truck and fleet share the liquid catalog. The table is a comparison, not fitment.
+
+Industrial booth types and the stocked media to compare. Not a fitment chart.
+
+Booth type | Intake or prefilter | Ceiling | Exhaust | PFS category | Catalog sizes
+
+Open-face | Only when that booth has an intake stage. | Not unless the manufacturer added a plenum. | Exhaust wall: fiberglass pads, Paint Pockets, or rolls. | Exhaust filters | 20"x20"x2"; 20"x20"x2"; 20"x25"x2"; 20"x25"x2"; plus 3 more listed cuts on the product page
+
+Enclosed | MERV 10 pleats and the other intake products when the booth has an intake bank. 16x20x2; 16x25x2; 20x20x2; plus 4 more listed cuts on the product page | L560 or Swiss Flow when the booth has a ceiling grid. | Same stocked arrestors and polyester media. | Industrial paint booth filters | 58"x58" L560 Ceiling Diffusion Media; 37"x64" L560 Ceiling Diffusion Media; 36.75"x54" L560 Ceiling Diffusion Media; plus 11 more listed cuts on the product page
+
+Large equipment | Same intake products if the booth has an intake bank. | Ceiling blankets when the booth has a plenum. Col-Met’s guide is the large-equipment brand page. | Wide fiberglass rolls, Andreae rolls, and Paint Pockets. | Col-Met filter cross reference | 20"x100'; 20"x300'; 22"x300'; 25"x100'; plus 6 more listed cuts on the product page
+
+Truck and fleet | Same catalog. No truck kit is published. | Recorded Blowtherm ceiling sizes are quote-only unless they match a listed blanket. | Stocked large rolls and blankets. | Truck and fleet paint booth filters | 64x108, 64x144, and 81x108 are recorded directory sizes, not a priced kit.
+
+The same stocked exhaust products are on the automotive page. Specs below are copied from the product records.
+
+Stocked exhaust media. Specs are the product title, variant titles, and the product-page description.
+
+Media | What the product page says | Catalog sizes | Link
+
+15-gram fiberglass pads | Fiberglass paint arrestor pads. If the size is not listed, call. | 20"x20"x2"; 20"x20"x2"; 20"x25"x2"; 20"x25"x2"; 24"x24"x2"; 24"x24"x2"; plus 1 more listed cuts on the product page | Product page
+
+22-gram fiberglass pads | Fiberglass paint arrestor pads for exhaust overspray capture. | 20"x25"x2"; 20"x20"x2"; 24"x24"x2" | Product page
+
+15-gram fiberglass rolls | 15-gram fiberglass exhaust roll, 2 inches thick, sold as a roll. | 20"x100'; 20"x300'; 22"x300'; 25"x100'; 25"x300'; 28"x300'; plus 4 more listed cuts on the product page | Product page
+
+22-gram fiberglass rolls | 22-gram fiberglass exhaust roll, 2 inches thick, sold as a roll. | 20"x100"x2"; 20"x300"x2"; 25"x100"x2"; 25"x300"x2"; 28"x300"x2"; 30"x100"x2"; plus 6 more listed cuts on the product page | Product page
+
+Paint Pockets | Paint arrestor with a white face and a green airflow side. | 20"x20" Paint Pockets Paint Arrestor; 20"X25" Paint Pockets Paint Arrestor; 24"X24" Paint Pockets Paint Arrestor; 45"x50' Paint Pockets Paint Arrestor | Product page
+
+Andreae accordion | Accordion overspray arrestor. AF213, AF223, AF413, AF423 pads and AF813, AF923, AF113, AF123 rolls are the catalog variants. | 20"x20" AF213 Accordion Paint Arrestor; 20"x25" AF413 Accordion Paint Arrestor; 36"x30' AF813 Roll Accordion Paint Arrestor; 40"x32'10" AF113 Roll Accordion Paint Arrestor; 20"x20" AF223 High Efficiency Filter; 20"x25" AF423 High Efficiency Filter; plus 2 more listed cuts on the product page | Product page
+
+AFC polyester cube | Two-pocket blue polyester cube, no galvanized header. AFC number C2PPEB202015-6. Nominal 20x20x15 in. SKU PFS-C2PPEB202015-6. | AFC 2-Pocket Blue Poly Exhaust Cube — 20 × 20 × 15 in (Case of 6) | Product page
+
+Koch SprayStop roll | STK-10 synthetic roll, 61 inches by 90 feet. Progressive density, coarse on the incoming-air side. | Koch SprayStop STK-10 Roll — 61 in × 90 ft | Product page
+
+Name the stage, measure the opening, and match the media family on the label. Fiberglass pads, fiberglass rolls, Paint Pockets, Andreae accordion media, the AFC cube, and the Koch roll are different products. Exhaust filters (/exhaust-filters), intake filters (/intake-filters), and ceiling filters (/ceiling-filters) are the category pages.
+
+There is no universal interval. How often to change paint booth filters (/blog/how-often-change-paint-booth-filters) tells you to use the booth manual and to record the manometer or pressure reading the way that manual describes. Do not copy a day count from another shop.
+
+Volume pricing and payment terms are by phone at 855-496-7969. No Net terms and no purchase-order terms are stated on this site. Bulk paint booth filter orders (/bulk-paint-booth-filters) explains case and roll orders. Shipping and freight (/guides/shipping-and-freight) notes that roll media is typically LTL and that stocked orders are processed in one to two business days. The filter rotation program (/filter-rotation-program) can put several booths on one schedule. It does not publish a discount. Brand guides: Garmat filter cross reference (/guides/garmat-filter-cross-reference). GFS filter cross reference (/guides/gfs-filter-cross-reference). Accudraft filter cross reference (/guides/accudraft-filter-cross-reference). Blowtherm filter cross reference (/guides/blowtherm-filter-cross-reference). USI Italia filter cross reference (/guides/usi-italia-filter-cross-reference). Col-Met filter cross reference (/guides/col-met-filter-cross-reference). Compare shops at paint booth filters by shop type (/guides/paint-booth-filters-by-shop-type).
 
 Industrial and manufacturing booths on this site are liquid finishing booths, not a separate filter chemistry. The stocked arrestors are the fiberglass pads and rolls, Paint Pockets, Andreae accordion media, the AFC polyester cube, and the Koch SprayStop roll. Col-Met and GFS brand guides already describe industrial and large-equipment use. Diamond and Protectaire have shop-by-booth pages in the same directory.
 
@@ -340,13 +469,37 @@ A production line or more than one facility orders the same stocked arrestors, p
 
 The filter rotation program can keep every stage for several booths on one schedule. The price is quoted for the media you use. Volume pricing, payment terms, and account setup are not published. Call 855-496-7969. The bulk order page is /bulk-paint-booth-filters.
 
-How is an open-face booth different from a downdraft booth?
+Which filters does an open-face industrial booth use?
 
-An open-face booth in the PFS booth-type notes moves air toward an exhaust wall. It does not use a ceiling diffusion blanket unless the manufacturer added a plenum. A downdraft booth does use ceiling media. Order the stage the booth actually has.
+Open-face notes on this site describe air moving toward an exhaust wall. A ceiling blanket is not automatic unless the manufacturer added a plenum. Compare the stocked fiberglass pads, Paint Pockets, and rolls with the measured opening. There is no open-face kit.
 
-Where do heavy equipment and agricultural booths fit?
+What changes for an enclosed industrial booth?
 
-They use the same large-booth liquid media as industrial and truck booths: wide fiberglass rolls, Andreae rolls, Paint Pockets, and ceiling blankets when the booth has a ceiling. There is no separate farm-equipment SKU in the catalog. Non-stocked sizes are quote-only. Col-Met’s brand guide is the large-equipment directory page.
+An enclosed booth still uses the stage it was built with. If it has a ceiling plenum, the ceiling products are the L560 and Swiss Flow blankets. Exhaust is still the stocked arrestors and polyester media. There is no enclosed-booth-only part number.
+
+How do large-equipment and truck booths fit on this page?
+
+They use the same large-booth liquid media: wide fiberglass rolls, Andreae rolls, Paint Pockets, and ceiling blankets when the booth has a ceiling. Recorded Blowtherm truck sizes are on the truck and fleet page. They are not a confirmed kit. Col-Met’s cross reference is the large-equipment brand guide.
+
+Is there an industrial-only SKU?
+
+No. Manufacturing, open-face, heavy equipment, and agricultural repaint booths share this catalog. Non-stocked sizes are quote-only. Do not invent a kit from a nearby nominal size.
+
+How do bulk and recurring orders work?
+
+Volume pricing and payment terms are by phone at 855-496-7969. The bulk page is /bulk-paint-booth-filters and freight notes are at /guides/shipping-and-freight. The filter rotation program can schedule shipments. It is not Subscribe and Save and it does not publish a discount.
+
+Do you publish Net or PO terms?
+
+No. Payment terms are not published on this site. Call 855-496-7969. Do not assume Net terms or a purchase-order account from this page.
+
+How often should industrial booth filters be changed?
+
+There is no universal interval. Follow the booth manual and record manometer or pressure readings the way that manual describes. The write-up is at /blog/how-often-change-paint-booth-filters. Exhaust and intake can be on different clocks.
+
+When is the polyester cube or Koch roll the product to open?
+
+Open the AFC cube when the installed filter is the 20x20x15 blue polyester cube, number C2PPEB202015-6. Open the Koch SprayStop STK-10 when the roll is 61 inches by 90 feet. A fiberglass pad is a different product.
 
 Does buying a filter make the booth compliant?
 
@@ -354,7 +507,7 @@ No. A filter purchase does not make a facility compliant with any permit or rule
 
 What if the size is not in the catalog?
 
-Call 855-496-7969 with the booth model, stage, and measured opening. Recorded directory sizes that are not catalog variants are quote-only. Do not invent a kit.
+Call 855-496-7969 with the booth model, stage, and measured opening. Recorded directory sizes that are not catalog variants are quote-only.
 
 ## Truck and Fleet Paint Booth Filters
 
@@ -545,6 +698,92 @@ No. A filter purchase does not make a facility compliant with any permit or rule
 What if the size is not in the catalog?
 
 Call 855-496-7969 with the booth model, stage, and measured opening. Recorded directory sizes that are not catalog variants are quote-only. Do not invent a kit.
+
+# Shop type guide
+
+## Paint Booth Filters by Shop Type
+
+Paint booth filters by shop type
+
+Last updated December 10, 2026. This guide sorts the current PFS catalog by the kind of shop, not by a ranking. Auto body, truck and fleet, industrial, woodworking, and aerospace work are already described on their own pages. A listed size is not confirmed fitment.
+
+Start with automotive paint booth filters (/industries/automotive-paint-booth-filters), industrial paint booth filters (/industries/industrial-paint-booth-filters), truck and fleet paint booth filters (/industries/truck-and-fleet-paint-booth-filters), woodworking paint booth filters (/industries/woodworking-paint-booth-filters), or aerospace paint booth filters (/industries/aerospace-paint-booth-filters).
+
+Auto body and collision
+
+Good fit for: tacky or pleated intake on the supply bank, an L560 or Swiss Flow blanket when the booth has a ceiling grid, and fiberglass, Paint Pockets, or Andreae media on the exhaust wall. Sizes include the 20x20, 20x25, and 24x24 faces on those pad pages, plus the other cuts listed there.
+
+When to choose a different option: the label is a roll, the 20x20x15 polyester cube, or an aerospace bag. A crossdraft booth does not get a ceiling blanket unless it has a plenum. Prep stations are not given a changeout kit. The stocked prep match on the recorded GFS row is Paint Pockets 20x25.
+
+Truck and fleet
+
+Good fit for: the stocked wide fiberglass rolls, Andreae rolls, Paint Pockets, and ceiling blankets whose cut is on the product page. The truck page records Blowtherm ceiling sizes and a bag size so a shop can ask for a quote.
+
+When to choose a different option: the recorded sizes 64x108, 64x144, 81x108, and 19.5x36.75x10 are not a priced kit. Do not order a 20x20 pad because a truck booth is “a paint booth.” Measure the bank.
+
+Industrial and manufacturing
+
+Good fit for: the same liquid exhaust media, including the AFC cube and the Koch STK-10 roll when the label matches those products. Open-face booths are compared with the exhaust wall. Enclosed booths add a ceiling blanket only when they have a grid.
+
+When to choose a different option: there is no industrial-only SKU and no open-face kit. Agricultural and heavy-equipment repaint booths stay on this catalog. Unlisted openings are a quote at 855-496-7969.
+
+Woodworking
+
+Good fit for: fiberglass, Andreae, Paint Pockets, tacky intake, and ceiling media, matched to the stage. Furniture and cabinet booths are not given different part numbers.
+
+When to choose a different option: this catalog has no wood-dust collector SKU. Polyester exhaust media is the AFC cube or the Koch roll, and only when the booth calls for that synthetic media.
+
+Aerospace
+
+Good fit for: the separate aerospace catalog, including 319 panels and bags, HEPA-XFP bags, and CG100 bags, when the installed stage is that media. Confirm the tested configuration on the product page.
+
+When to choose a different option: a prep-station pad or a standard fiberglass arrestor is not a substitute for that media, and that media is not a substitute for a collision-shop exhaust pad. A filter purchase is not a compliance claim.
+
+15-gram and 22-gram fiberglass pads
+
+Good fit for: an exhaust bank whose opening matches a listed pad. 15-gram sizes include 20"x20"x2"; 20"x20"x2"; 20"x25"x2"; 20"x25"x2"; 24"x24"x2"; plus 2 more listed cuts on the product page. 22-gram sizes include 20"x25"x2"; 20"x20"x2"; 24"x24"x2".
+
+When to choose a different option: the label is Paint Pockets, Andreae, a roll, or the polyester cube. Gram weight is part of the product name. Do not swap 15-gram and 22-gram because the face size matches.
+
+Paint Pockets
+
+Good fit for: exhaust media when the installed filter is Paint Pockets. The product page shows a white face and a green airflow side. Listed cuts include 20"x20" Paint Pockets Paint Arrestor; 20"X25" Paint Pockets Paint Arrestor; 24"X24" Paint Pockets Paint Arrestor; 45"x50' Paint Pockets Paint Arrestor.
+
+When to choose a different option: the label is fiberglass or accordion. The 20x25 pad is the stocked item tied to the recorded GFS prep row. It is not a prep kit.
+
+Andreae accordion
+
+Good fit for: the accordion arrestor whose AF number is on the variant title. Pads include AF213, AF223, AF413, and AF423. Rolls include AF813, AF923, AF113, and AF123. Listed sizes include 20"x20" AF213 Accordion Paint Arrestor; 20"x25" AF413 Accordion Paint Arrestor; 36"x30' AF813 Roll Accordion Paint Arrestor; 40"x32'10" AF113 Roll Accordion Paint Arrestor; plus 4 more listed cuts on the product page.
+
+When to choose a different option: the label is a fiberglass pad or Paint Pockets. An AF number that is not on a variant title is not in this catalog.
+
+AFC polyester cube and Koch SprayStop roll
+
+Good fit for: the AFC product when the filter is the 20x20x15 blue polyester cube, number C2PPEB202015-6, SKU PFS-C2PPEB202015-6. The Koch product when the roll is SprayStop STK-10, 61 inches by 90 feet.
+
+When to choose a different option: you need a fiberglass pad size, a ceiling blanket, or a different cube. These two products do not have a list of other sizes on their pages.
+
+Tacky intake and ceiling blankets
+
+Good fit for: intake panels when the supply bank uses tacky or pleated media. 300 Series cuts include 20"x20" 300 Series Tacky Filter Panel; 20"x25" 300 Series Tacky Filter Panel; 24"x24" 300 Series Tacky Filter Panel; 20"x50" 300 Series Tacky Filter Panel - Link; plus 2 more listed cuts on the product page. Ceiling blankets when the booth has a downdraft grid. L560 cuts include 58"x58" L560 Ceiling Diffusion Media; 37"x64" L560 Ceiling Diffusion Media; 36.75"x54" L560 Ceiling Diffusion Media; plus 11 more listed cuts on the product page.
+
+When to choose a different option: the booth is crossdraft or open-face and has no ceiling plenum. Ceiling media is not an exhaust pad.
+
+Which shop type uses which filter?
+
+Auto body, industrial, woodworking, and truck booths share the liquid paint-booth catalog. The stage and the measured opening decide the variant. Aerospace media is a separate catalog. None of these pages is a universal kit.
+
+When should a shop choose a different exhaust media?
+
+Choose the product whose name matches the label you are removing. A 15-gram pad, a 22-gram pad, Paint Pockets, an Andreae accordion, the AFC cube, and the Koch roll are different products. A shared face size is not a reason to switch.
+
+Do woodworking booths have a different part number?
+
+No. Furniture and cabinet booths use the same fiberglass, Andreae, Paint Pockets, tacky intake, and ceiling media. There is no wood-dust collector SKU in this catalog.
+
+Where do truck and fleet sizes belong?
+
+Recorded Blowtherm truck ceiling sizes and the 19.5x36.75x10 bag are on the truck and fleet page. They are not confirmed fitment, and the bag is not a priced catalog product. Stocked large rolls and blankets are the products you can order online.
 
 # Spray booth filters
 

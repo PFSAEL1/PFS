@@ -25,6 +25,7 @@ import {
 import { getBoothGuide } from '../shared/boothFilterGuides.mjs';
 import { georgiaFaqs, sprayBoothFaqs } from '../shared/guideCopy.mjs';
 import { industryPages } from '../shared/industryPages.mjs';
+import { itemListNode, shopTypeFaqs, shopTypeSections, SHOP_TYPE_PATH, SHOP_TYPE_UPDATED } from '../shared/buyingGuide.mjs';
 import { airflowPages, filterFinderCrawlerSections, NATIONAL_LINE } from '../shared/airflowPages.mjs';
 import {
   CROSSREF_PAGES,
@@ -306,28 +307,7 @@ const staticRoutes = [
   { path: '/filter-part-numbers', title: 'Filter Part Number Cross Reference | PFS Filters', description: 'Cross-reference SKUs and manufacturer part numbers that appear in the current PFS catalog.', h1: 'Filter Part Number Cross Reference', priority: '0.7', changefreq: 'weekly', lastmod: '2026-10-29' },
 ];
 
-const automotiveFilterFaqs = [
-  {
-    question: 'How do I identify the correct automotive paint booth filter?',
-    answer: 'Start with the booth manufacturer and model, the exact filter position, the existing filter or opening dimensions, airflow direction, and any label or part number. A clear photo can help narrow candidates, but appearance alone does not prove fitment.',
-  },
-  {
-    question: 'What is the difference between intake and exhaust filters?',
-    answer: 'Intake filters are used in documented incoming-air stages, while exhaust filters or paint arrestors are used in documented overspray-capture stages. The correct media depends on the installed booth design and product requirements; the two stages are not automatically interchangeable.',
-  },
-  {
-    question: 'How often should automotive booth filters be replaced?',
-    answer: 'There is no universal interval. Use the booth and filter manufacturer instructions, applicable pressure or manometer readings, operating hours, coating load, inspection results, permit conditions, and facility procedures.',
-  },
-  {
-    question: 'Does a replacement filter make a paint booth compliant?',
-    answer: 'No filter by itself establishes facility compliance. Compliance depends on the complete booth, ventilation, coating process, installation, maintenance, permits, and applicable rules. Obtain qualified site-specific guidance when compliance is in question.',
-  },
-  {
-    question: 'Can PFS help with an uncertain or custom filter request?',
-    answer: 'Yes. Send the booth make and model, filter position, actual dimensions, current part number when available, quantity, and clear photos. PFS can review the request against the current catalog and available product information.',
-  },
-];
+const automotiveFilterFaqs = industryPages(products).find((page) => page.path === '/industries/automotive-paint-booth-filters').faqs;
 
 const categoryRoutes = categories.map((category) => ({
   path: `/category/${category.slug}`,
@@ -554,6 +534,7 @@ if (automotiveRoute) {
           acceptedAnswer: { '@type': 'Answer', text: faq.answer },
         })),
       },
+      itemListNode(origin),
     ],
   };
 }
@@ -723,6 +704,7 @@ const extraGuideRoutes = [
   { path: '/guides/afc-booth-filters', h1: 'AFC Booth Filters Cross Reference', title: 'AFC Booth Filters Cross Reference | PFS', sections: afcCrossRefSections(products), faqs: afcCrossRefFaqs(), description: 'AFC booth filters in the PFS catalog: the 20x20x15 blue polyester cube, number C2PPEB202015-6. Other 20x20 media is listed by size only. Call if unsure.' },
   { path: '/guides/paint-booth-filter-size', h1: 'How to Determine the Right Paint Booth Filter Size', title: 'Right Paint Booth Filter Size | PFS Filters', sections: sizeChoiceSections(), faqs: sizeChoiceFaqs(), steps: sizeChoiceSteps(), description: 'How to determine the right paint booth filter size: match the stage and the measured opening to a catalog variant. A nominal size is not a substitute.' },
   { path: '/guides/paint-booth-filter-changeout', h1: 'Paint Booth Filter Changeout Guide', title: 'Paint Booth Filter Changeout Guide | PFS', sections: changeoutSections(), faqs: changeoutFaqs(), steps: changeoutSteps(), description: 'Paint booth filter changeout: when to change intake, ceiling, and exhaust media, using pressure readings and the installed label. No universal interval.' },
+  { path: SHOP_TYPE_PATH, h1: 'Paint Booth Filters by Shop Type: Auto Body vs. Industrial', title: 'Paint Booth Filters by Shop Type | PFS', sections: shopTypeSections(products), faqs: shopTypeFaqs(), article: true, description: 'Paint booth filters by shop type for auto body, truck and fleet, industrial, woodworking, and aerospace. Match stage and opening. No universal kit.' },
 ];
 for (const page of extraGuideRoutes) rememberGuide(page.path, page.sections, page.faqs);
 
@@ -740,6 +722,14 @@ const builtGuideRoutes = extraGuideRoutes.map((page) => ({
     '@context': 'https://schema.org',
     '@graph': [
       faqSchema(page.faqs),
+      ...(page.article ? [{
+        '@type': 'Article',
+        headline: page.h1,
+        dateModified: SHOP_TYPE_UPDATED,
+        datePublished: SHOP_TYPE_UPDATED,
+        author: GUIDE_AUTHOR,
+        mainEntityOfPage: absoluteUrl(page.path),
+      }, itemListNode(origin)] : []),
       ...(page.steps ? [{
         '@type': 'HowTo',
         name: page.h1,
@@ -781,7 +771,29 @@ const industryRouteList = [...industryContent.values()]
     h1: page.h1,
     priority: '0.8',
     changefreq: 'monthly',
-    schema: { '@context': 'https://schema.org', '@graph': [faqSchema(page.faqs)] },
+    schema: page.path === '/industries/industrial-paint-booth-filters'
+      ? {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'CollectionPage',
+            name: page.h1,
+            description: page.description,
+            url: absoluteUrl(page.path),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
+              { '@type': 'ListItem', position: 2, name: 'Paint Booth Filters', item: `${origin}/paint-booth-filters` },
+              { '@type': 'ListItem', position: 3, name: page.h1, item: absoluteUrl(page.path) },
+            ],
+          },
+          faqSchema(page.faqs),
+          itemListNode(origin),
+        ],
+      }
+      : { '@context': 'https://schema.org', '@graph': [faqSchema(page.faqs)] },
   }));
 
 const routes = [...staticRoutes, ...categoryRoutes, ...brandRoutes, ...blogRoutes, ...productRoutes, ...crossrefRoutes, ...builtGuideRoutes, supplierRoute, ...airflowPages().map((page) => ({
@@ -1312,11 +1324,33 @@ function footerFallback(route) {
   </footer>`;
 }
 
+function richHtml(value) {
+  return String(value || '').split(/(\[[^\]]+\]\([^)]+\))/g).map((part) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!match) return escapeHtml(part);
+    return `<a href="${escapeHtml(match[2])}" style="color:#60a5fa">${escapeHtml(match[1])}</a>`;
+  }).join('');
+}
+
+function tableHtml(table) {
+  if (!table) return '';
+  const cell = (value) => {
+    if (value && typeof value === 'object') {
+      const text = escapeHtml(value.text || '');
+      return value.href ? `<a href="${escapeHtml(value.href)}" style="color:#60a5fa">${text}</a>` : text;
+    }
+    return richHtml(value);
+  };
+  const head = table.headers.map((header) => `<th style="text-align:left;padding:8px 10px;color:rgba(255,255,255,.55)">${escapeHtml(header)}</th>`).join('');
+  const body = table.rows.map((row) => `<tr>${row.map((value) => `<td style="padding:8px 10px;border-top:1px solid rgba(255,255,255,.08);color:#c4c8d0;vertical-align:top">${cell(value)}</td>`).join('')}</tr>`).join('');
+  return `<table style="width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px"><caption style="text-align:left;font-weight:700;color:#fff;margin:0 0 8px">${escapeHtml(table.caption)}</caption><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
+}
+
 function sectionsHtml(sections, faqs = []) {
   const body = sections.map((section) => {
     const heading = section.heading ? `<h2 style="margin:28px 0 8px;font-size:1.35rem;color:#fff">${escapeHtml(section.heading)}</h2>` : '';
-    const paragraphs = section.paragraphs.map((paragraph) => `<p style="margin:0 0 14px;color:#c4c8d0;line-height:1.7">${escapeHtml(paragraph)}</p>`).join('');
-    return `${heading}${paragraphs}`;
+    const paragraphs = section.paragraphs.map((paragraph) => `<p style="margin:0 0 14px;color:#c4c8d0;line-height:1.7">${richHtml(paragraph)}</p>`).join('');
+    return `${heading}${paragraphs}${tableHtml(section.table)}`;
   }).join('');
   const questions = faqs.map((faq) => `<h3 style="margin:18px 0 6px;color:#fff">${escapeHtml(faq.question)}</h3><p style="margin:0 0 14px;color:#c4c8d0;line-height:1.7">${escapeHtml(faq.answer)}</p>`).join('');
   return `${body}${questions ? `<h2 style="margin:28px 0 8px;font-size:1.35rem;color:#fff">Questions</h2>${questions}` : ''}`;
@@ -1617,6 +1651,7 @@ const GUIDE_INDEX_LINKS = [
   ['/guides/andreae-vs-fiberglass-vs-paint-pockets', 'Andreae, fiberglass, and Paint Pockets comparison'],
   ['/guides/shipping-and-freight', 'shipping and freight for paint booth filters'],
   ['/guides/afc-booth-filters', 'AFC booth filters cross reference'],
+  [SHOP_TYPE_PATH, 'paint booth filters by shop type'],
   ['/guides/accudraft-filter-cross-reference', 'Accudraft filter cross reference'],
   ['/guides/col-met-filter-cross-reference', 'Col-Met filter cross reference'],
   ['/guides/garmat-filter-cross-reference', 'Garmat filter cross reference'],
@@ -2361,8 +2396,8 @@ function industryHtml(pathname) {
   const page = industryContent.get(pathname);
   if (!page) return '';
   const sections = page.sections.map((section) => {
-    const paragraphs = section.paragraphs.filter(Boolean).map((paragraph) => `<p style="margin:0 0 14px;color:#c4c8d0;line-height:1.7">${escapeHtml(paragraph)}</p>`).join('');
-    return `<h2 style="margin:28px 0 8px;font-size:1.35rem;color:#fff">${escapeHtml(section.heading)}</h2>${paragraphs}`;
+    const paragraphs = section.paragraphs.filter(Boolean).map((paragraph) => `<p style="margin:0 0 14px;color:#c4c8d0;line-height:1.7">${richHtml(paragraph)}</p>`).join('');
+    return `<h2 style="margin:28px 0 8px;font-size:1.35rem;color:#fff">${escapeHtml(section.heading)}</h2>${paragraphs}${tableHtml(section.table)}`;
   }).join('');
   const faqs = page.faqs.map((faq) => `<h3 style="margin:18px 0 6px;color:#fff">${escapeHtml(faq.question)}</h3><p style="margin:0 0 14px;color:#c4c8d0;line-height:1.7">${escapeHtml(faq.answer)}</p>`).join('');
   return `${sections}<h2 style="margin:28px 0 8px;font-size:1.35rem;color:#fff">Questions</h2>${faqs}<p><a href="/bulk-paint-booth-filters" style="color:#60a5fa">Bulk paint booth filter orders</a> · <a href="/filter-rotation-program" style="color:#60a5fa">Filter rotation program</a></p>${strongPageLinks()}`;
