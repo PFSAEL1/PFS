@@ -3,6 +3,7 @@ import { GuideArticle } from '@/components/GuideArticle';
 import { bundledShopifyProducts } from '@/lib/productCatalog';
 import { createBreadcrumbSchema, createFAQSchema } from '@/lib/structuredData';
 import { industryPages } from '@shared/industryPages.mjs';
+import { BRAND_GUIDE_LINKS, itemListNode, SHOP_TYPE_PATH } from '@shared/buyingGuide.mjs';
 import NotFound from '@/pages/NotFound';
 
 const products = bundledShopifyProducts.map((product) => product.node);
@@ -30,6 +31,9 @@ export default function IndustryLanding() {
         { href: '/guides/filter-size-chart', label: 'Filter size chart' },
         { href: '/bulk-paint-booth-filters', label: 'Bulk paint booth filter orders' },
         { href: '/filter-rotation-program', label: 'Filter rotation program' },
+        { href: SHOP_TYPE_PATH, label: 'Paint booth filters by shop type' },
+        { href: '/guides/shipping-and-freight', label: 'Shipping and freight' },
+        ...BRAND_GUIDE_LINKS,
       ]}
       structuredData={{
         '@context': 'https://schema.org',
@@ -40,6 +44,12 @@ export default function IndustryLanding() {
             { name: page.h1, url: canonical },
           ]),
           createFAQSchema(page.faqs),
+          ...(page.path === '/industries/industrial-paint-booth-filters' ? [{
+            '@type': 'CollectionPage',
+            name: page.h1,
+            description: page.description,
+            url: canonical,
+          }, itemListNode()] : []),
         ],
       }}
     />

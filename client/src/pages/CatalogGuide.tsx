@@ -2,6 +2,7 @@ import { useParams } from 'wouter';
 import { GuideArticle } from '@/components/GuideArticle';
 import { bundledShopifyProducts } from '@/lib/productCatalog';
 import { createBreadcrumbSchema, createFAQSchema } from '@/lib/structuredData';
+import { itemListNode, shopTypeFaqs, shopTypeSections, SHOP_TYPE_PATH, SHOP_TYPE_UPDATED, SHOP_TYPE_UPDATED_LABEL } from '@shared/buyingGuide.mjs';
 import {
   CROSSREF_PAGES,
   andreaeFaqs,
@@ -46,6 +47,16 @@ const STATIC = [
     sections: afcCrossRefSections(products),
     faqs: afcCrossRefFaqs(),
   },
+  {
+    path: SHOP_TYPE_PATH,
+    h1: 'Paint Booth Filters by Shop Type: Auto Body vs. Industrial',
+    title: 'Paint Booth Filters by Shop Type | PFS',
+    description: 'Paint booth filters by shop type for auto body, truck and fleet, industrial, woodworking, and aerospace. Match stage and opening. No universal kit.',
+    lede: 'Which stocked filter fits an auto body, truck, industrial, woodworking, or aerospace shop. Sizes come from the catalog. A listed size is not confirmed fitment.',
+    updated: SHOP_TYPE_UPDATED_LABEL,
+    sections: shopTypeSections(products),
+    faqs: shopTypeFaqs(),
+  },
 ];
 
 export default function CatalogGuide() {
@@ -66,6 +77,7 @@ export default function CatalogGuide() {
       canonical={canonical}
       h1={page.h1}
       lede={'lede' in page && page.lede ? page.lede : 'Built from the PFS booth directory and the current catalog. Measure the opening before ordering. Rows are not marked as confirmed fitment.'}
+      updated={'updated' in page ? page.updated : undefined}
       crumbs={[{ label: 'Guides', href: '/guides/filter-size-chart' }, { label: page.h1 }]}
       sections={page.sections}
       faqs={page.faqs}
@@ -84,6 +96,14 @@ export default function CatalogGuide() {
             { name: page.h1, url: canonical },
           ]),
           createFAQSchema(page.faqs),
+          ...('path' in page && page.path === SHOP_TYPE_PATH ? [{
+            '@type': 'Article',
+            headline: page.h1,
+            dateModified: SHOP_TYPE_UPDATED,
+            datePublished: SHOP_TYPE_UPDATED,
+            author: { '@type': 'Organization', name: 'Platinum Finishing Systems', url: 'https://www.pfsfilters.com/' },
+            mainEntityOfPage: canonical,
+          }, itemListNode()] : []),
           ...(steps ? [{
             '@type': 'HowTo',
             name: page.h1,

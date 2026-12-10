@@ -12,6 +12,7 @@ import * as esbuild from 'esbuild';
 import { listBoothGuides } from '../shared/boothFilterGuides.mjs';
 import { filterRotationFaqs, filterRotationSteps } from '../shared/seoText.mjs';
 import { industryPages } from '../shared/industryPages.mjs';
+import { shopTypeFaqs, shopTypeSections, tablePlainText } from '../shared/buyingGuide.mjs';
 import {
   georgiaFaqs,
   bulkFaqs,
@@ -514,6 +515,26 @@ export function renderLlmsTxt() {
 - Processing: most stocked orders are processed in 1–2 business days; freight, custom, and special-order timing varies
 - Returns: opened packages are not returnable; unopened packages may be returned within five business days for a refund less shipping costs and a 25% restocking fee
 
+## Choose by shop type
+- [Automotive, auto body, and collision paint booth filters](${origin}/industries/automotive-paint-booth-filters)
+- [Industrial and open-face paint booth filters](${origin}/industries/industrial-paint-booth-filters)
+- [Truck and fleet paint booth filters](${origin}/industries/truck-and-fleet-paint-booth-filters)
+- [Aerospace paint booth filters](${origin}/industries/aerospace-paint-booth-filters)
+- [Paint booth filters by shop type: auto body vs. industrial](${origin}/guides/paint-booth-filters-by-shop-type)
+
+## Quick answers
+Question: Which filter goes where in an auto body booth?
+Answer: Intake media goes on the supply bank, a ceiling blanket goes on a downdraft or semi-downdraft grid, and exhaust media goes on the overspray wall. Confirm the stage and the measured opening. There is no universal kit.
+
+Question: How often should paint booth filters be changed?
+Answer: There is no universal interval. Follow the booth manual and record manometer or pressure readings the way that manual describes. See ${origin}/blog/how-often-change-paint-booth-filters.
+
+Question: What does an open-face industrial booth use?
+Answer: Compare exhaust-wall media. A ceiling blanket is not automatic unless the booth has a plenum. There is no open-face kit and no industrial-only part number.
+
+Question: How are bulk orders priced?
+Answer: Volume pricing and payment terms are by phone at 855-496-7969. Payment terms are not published. See ${origin}/bulk-paint-booth-filters and ${origin}/guides/shipping-and-freight.
+
 ## How to choose a paint booth filter
 - [Paint booth filters by stage (intake, ceiling, prefilter, exhaust)](${origin}/paint-booth-filters)
 - [Spray booth filters: intake, ceiling, exhaust, and multi-stage media](${origin}/spray-booth-filters)
@@ -532,12 +553,6 @@ export function renderLlmsTxt() {
 
 ## Filters by booth brand
 - [All booth brand guides with model-by-model filter sizes](${origin}/shop-by-booth)
-- [Garmat](${origin}/shop-by-booth/garmat-usa)
-- [Accudraft](${origin}/shop-by-booth/accudraft)
-- [Global Finishing Solutions (GFS)](${origin}/gfs-paint-booth-filters)
-- [Col-Met](${origin}/shop-by-booth/col-met)
-- [Blowtherm](${origin}/shop-by-booth/blowtherm)
-- [PFS Spray Booths](${origin}/shop-by-booth/pfs-spray-booths)
 ${BOOTH_BRANDS.map((brand) => `- [${brand.name} paint booth filters](${origin}/shop-by-booth/${brand.slug})`).join('\n')}
 
 ## Where orders ship
@@ -568,6 +583,7 @@ ${BOOTH_BRANDS.map((brand) => `- [${brand.name} paint booth filters](${origin}/s
 - [Part number cross reference](${origin}/filter-part-numbers)
 ${CROSSREF_PAGES.map((page) => `- [${page.h1}](${origin}${page.path})`).join('\n')}
 - [AFC booth filters cross reference](${origin}/guides/afc-booth-filters)
+- [Paint booth filters by shop type](${origin}/guides/paint-booth-filters-by-shop-type)
 - [Agent instructions (no checkout)](${origin}/agents.md)
 
 ## Filters by media brand
@@ -619,9 +635,13 @@ export function renderLlmsFullTxt() {
   const sprayGuide = [...sprayBoothSections.map((section) => headingBlock(section.heading, section.paragraphs)), headingBlock('Spray booth filter questions', faqParagraphs(sprayBoothFaqs))].join('\n');
   const georgiaGuide = [...georgiaSections.map((section) => headingBlock(section.heading, section.paragraphs)), headingBlock('Georgia shipping questions', faqParagraphs(georgiaFaqs))].join('\n');
   const industryText = industryPages(products).map((page) => headingBlock(page.h1, [
-    ...page.sections.flatMap((section) => section.paragraphs),
+    ...page.sections.flatMap((section) => [...section.paragraphs, ...tablePlainText(section.table)]),
     ...faqParagraphs(page.faqs),
   ])).join('\n');
+  const shopTypeText = headingBlock('Paint Booth Filters by Shop Type', [
+    ...shopTypeSections(products).flatMap((section) => [section.heading, ...section.paragraphs]),
+    ...faqParagraphs(shopTypeFaqs()),
+  ]);
   const generatedGuides = [
     ...CROSSREF_PAGES.map((page) => headingBlock(page.h1, [...crossRefSections(page, products).flatMap((section) => section.paragraphs), ...faqParagraphs(crossRefFaqs(page))])),
     headingBlock('AFC Booth Filters Cross Reference', [...afcCrossRefSections(products).flatMap((section) => section.paragraphs), ...faqParagraphs(afcCrossRefFaqs())]),
@@ -636,5 +656,5 @@ export function renderLlmsFullTxt() {
     const lines = productParagraphs(product);
     return `### ${product.title}\n\n- URL: ${origin}/product/${product.handle}\n\n${lines.join('\n\n')}\n`;
   }).join('\n');
-  return `${renderLlmsTxt()}\n# Frequently asked questions\n\n${faq}\n\n# Industries\n\n${industryText}\n# Spray booth filters\n\n${sprayGuide}\n# Georgia shipping\n\n${georgiaGuide}\n# Generated guides\n\n${generatedGuides}\n# Published guides\n\n${guides}\n# Booth brand guides\n\n${brands}\n# Booth brand reference\n\n${brandReference}\n# Product catalog\n\n${catalog}`;
+  return `${renderLlmsTxt()}\n# Frequently asked questions\n\n${faq}\n\n# Industries\n\n${industryText}\n# Shop type guide\n\n${shopTypeText}\n# Spray booth filters\n\n${sprayGuide}\n# Georgia shipping\n\n${georgiaGuide}\n# Generated guides\n\n${generatedGuides}\n# Published guides\n\n${guides}\n# Booth brand guides\n\n${brands}\n# Booth brand reference\n\n${brandReference}\n# Product catalog\n\n${catalog}`;
 }

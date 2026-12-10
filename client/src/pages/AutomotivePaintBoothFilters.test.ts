@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { automotiveFaqs } from '@shared/buyingGuide.mjs';
 
 const pageSource = readFileSync(new URL('./AutomotivePaintBoothFilters.tsx', import.meta.url), 'utf8');
 const appSource = readFileSync(new URL('../App.tsx', import.meta.url), 'utf8');
@@ -27,6 +28,9 @@ describe('automotive paint booth SEO landing page', () => {
     expect(pageSource).toContain("provider: { '@id': 'https://www.pfsfilters.com/#store' }");
     expect(pageSource).toContain("'@type': 'BreadcrumbList'");
     expect(pageSource).toContain("'@type': 'FAQPage'");
+    expect(pageSource).toContain('itemListNode');
+    expect(automotiveFaqs().length).toBeGreaterThanOrEqual(10);
+    expect(automotiveFaqs().some((faq) => faq.answer.includes('There is no universal interval'))).toBe(true);
     expect(generatorSource).toContain('automotiveIndustryFallback');
     expect(generatorSource).toContain('const faqItems = automotiveFilterFaqs.map');
     expect(generatorSource).toContain('${faqItems}');
@@ -41,8 +45,8 @@ describe('automotive paint booth SEO landing page', () => {
   });
 
   it('preserves evidence and compliance boundaries', () => {
-    expect(pageSource).toContain('There is no universal replacement interval');
     expect(pageSource).toContain('does not by itself make a booth or facility compliant');
+    expect(automotiveFaqs().some((faq) => /universal interval/i.test(faq.answer))).toBe(true);
     expect(pageSource).not.toMatch(/guaranteed fit|guaranteed compliance|certified compliant|fits every booth|best filter company/i);
   });
 });
