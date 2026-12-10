@@ -256,7 +256,7 @@ export const ROUTE_SEO = {
     description: 'Shop filters by type: pads, rolls, cubes, intake filters, and ceiling media. For the full stage guide, use the paint booth filters hub first.',
   },
   '/shop-by-filter-type': {
-    title: 'Shop Paint Booth Filters by Type | PFS Filters',
+    title: 'Paint Booth Filters by Type | PFS Filters',
     description: 'Shop paint booth filters by type: fiberglass arrestors, ceiling media, tacky panels, pleated filters, and rolls. Confirm the stage and size before ordering.',
   },
   '/shop-by-booth': {

@@ -148,7 +148,7 @@ export default function ShopByFilterType() {
   return (
     <div className="min-h-screen bg-[#040404] text-white">
       <SEO
-        title="Shop Paint Booth Filters by Filter Type — Fiberglass, Ceiling, Intake, Exhaust | PFS Filters"
+        title="Paint Booth Filters by Type | PFS Filters"
         description="Browse paint booth filters by type: fiberglass paint arrestors, ceiling diffusion media, tacky intake panels, polyester pads, MERV-rated pleated filters, roll media, pre-filters, and aerospace HEPA media."
         canonical="https://www.pfsfilters.com/shop-by-filter-type"
         structuredData={breadcrumbSchema}
