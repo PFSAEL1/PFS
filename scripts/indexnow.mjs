@@ -47,6 +47,12 @@ const REQUIRED_URLS = [
   '/portable-paint-booth-filters',
   '/guides/afc-booth-filters',
   '/guides/paint-booth-filters-by-shop-type',
+  '/intake-filters',
+  '/industries/automotive-paint-booth-filters',
+  '/paint-booth-filters',
+  '/shop-by-filter-type',
+  '/shop-by-size',
+  '/guides/filter-size-chart',
 ];
 
 function sitemapUrls() {

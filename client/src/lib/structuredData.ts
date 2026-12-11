@@ -130,6 +130,7 @@ export const createItemListSchema = (items: Array<{
   currency: string;
   sku?: string;
   handle?: string;
+  description?: string;
   mpn?: string;
   category?: string;
   additionalProperty?: Array<{ '@type': string; name: string; value: string }>;
@@ -146,6 +147,7 @@ export const createItemListSchema = (items: Array<{
     const product: Record<string, unknown> = {
       '@type': 'Product',
       name: item.name,
+      description: item.description || item.name,
       url,
       image: absoluteSiteUrl(item.image),
       brand: { '@type': 'Brand', name: item.brand || 'PFS Filters' },

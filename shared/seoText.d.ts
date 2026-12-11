@@ -81,6 +81,16 @@ declare module '@shared/seoText.mjs' {
 
   export function isGuidePath(pathname?: string): boolean;
 
+  export function listingDescription(product: {
+    node?: unknown;
+    title?: string;
+    description?: string;
+    productType?: string;
+    variants?: { edges?: Array<{ node?: { title?: string; price?: { amount?: string } } }> };
+  } | null | undefined): string;
+
+  export function handlesUsingListingFallback(products: Array<{ node?: { handle?: string; title?: string; description?: string }; handle?: string; title?: string; description?: string }>): string[];
+
   export function productSchemaExtras(product: {
     node?: unknown;
     title?: string;

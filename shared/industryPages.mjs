@@ -81,9 +81,9 @@ export function industryPages(products) {
   return [
     {
       path: '/industries/automotive-paint-booth-filters',
-      h1: 'Automotive Paint Booth Filters',
-      title: 'Auto Body Paint Booth Filters | PFS Filters',
-      description: 'Automotive paint booth filters for auto body, collision, and refinish shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage.',
+      h1: 'Automotive Paint Booth Filters & Spray Booth Filters',
+      title: 'Automotive Paint Booth Filters & Spray Booth Filters | PFS',
+      description: 'Automotive paint booth filters and spray booth filters for auto body shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage.',
       faqs: automotiveFaqs(),
       sections: [
         ...automotiveGuideSections(products),

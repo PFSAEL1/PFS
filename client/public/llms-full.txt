@@ -265,7 +265,7 @@ PFS Filters is a division of PFS Spray Booths serving automotive, industrial, wo
 
 # Industries
 
-## Automotive Paint Booth Filters
+## Automotive Paint Booth Filters & Spray Booth Filters
 
 In a collision or auto body booth, put intake media on the incoming-air bank, a ceiling blanket only on a downdraft or semi-downdraft grid, and exhaust media on the overspray wall. Stocked intake choices are 300 Series tacky panels, 5KR1 panels, and MERV 10 pleats. Stocked exhaust choices are 15-gram and 22-gram fiberglass, Paint Pockets, and Andreae accordion media. Measure the opening. A booth type is not a kit.
 
@@ -283,27 +283,25 @@ Full downdraft | Tacky, 5KR1, and MERV 10 pleats when the booth has an intake ba
 
 Prep station | Only if that station has an intake stage. | Only if the directory records a ceiling for that model. | The stocked pad tied to the recorded GFS prep row is Paint Pockets 20x25. | Prep station filters | 20x25 Paint Pockets. Other recorded prep sizes are quote-only. No changeout kit.
 
-Prices and the full variant list stay on the product page. This table uses the product name, the description already published, and the variant titles.
+Prices below are the listed 20x20 variants, or the 20-inch-wide roll when the product is a roll. The format comparison is Andreae, fiberglass, and Paint Pockets (/guides/andreae-vs-fiberglass-vs-paint-pockets). Intake panels are 20x20 paint booth intake filters (/intake-filters#20x20-intake-options). Ceiling blankets are ceiling diffusion media (/ceiling-filters).
 
-Stocked exhaust media. Specs are the product title, variant titles, and the product-page description.
+Exhaust formats for an auto body booth. Prices are the listed 20x20 or 20-inch catalog variants. No holding-capacity number is added.
 
-Media | What the product page says | Catalog sizes | Link
+Format | How it captures overspray | Typical use | 20x20 case and piece price | Link
 
-15-gram fiberglass pads | Fiberglass paint arrestor pads. If the size is not listed, call. | 20"x20"x2"; 20"x20"x2"; 20"x25"x2"; 20"x25"x2"; 24"x24"x2"; 24"x24"x2"; plus 1 more listed cuts on the product page | Product page
+15-gram fiberglass pads | Fiberglass paint arrestor pad. The product page does not state a holding capacity or efficiency number. | Exhaust bank when the label is a 15-gram pad. | 20"x20"x2", 50 per case $70.90 ($1.42 each); 20"x20"x2", 100 per case $131.08 ($1.31 each) | Product page
 
-22-gram fiberglass pads | Fiberglass paint arrestor pads for exhaust overspray capture. | 20"x25"x2"; 20"x20"x2"; 24"x24"x2" | Product page
+22-gram fiberglass pads | The product text says these pads are for overspray capture. No holding-capacity number is published. | Exhaust bank when the label is a 22-gram pad. The 20x20 size is the 100-count case. | 20"x20"x2", 100 per case $175.82 ($1.76 each) | Product page
 
-15-gram fiberglass rolls | 15-gram fiberglass exhaust roll, 2 inches thick, sold as a roll. | 20"x100'; 20"x300'; 22"x300'; 25"x100'; 25"x300'; 28"x300'; plus 4 more listed cuts on the product page | Product page
+15-gram fiberglass rolls | The product text says the roll is 2 inches thick and is for overspray capture. No holding-capacity number is published. | Exhaust roll, not a 20x20 pad. The 20-inch-wide rolls are the listed prices. | 20"x100' $72.88; 20"x300' $180.55 | Product page
 
-22-gram fiberglass rolls | 22-gram fiberglass exhaust roll, 2 inches thick, sold as a roll. | 20"x100"x2"; 20"x300"x2"; 25"x100"x2"; 25"x300"x2"; 28"x300"x2"; 30"x100"x2"; plus 6 more listed cuts on the product page | Product page
+22-gram fiberglass rolls | The product text says the roll is 2 inches thick and is for overspray capture. No holding-capacity number is published. | Exhaust roll, not a 20x20 pad. The 20-inch-wide rolls are the listed prices. | 20"x100"x2" $92.39; 20"x300"x2" $220.87 | Product page
 
-Paint Pockets | Paint arrestor with a white face and a green airflow side. | 20"x20" Paint Pockets Paint Arrestor; 20"X25" Paint Pockets Paint Arrestor; 24"X24" Paint Pockets Paint Arrestor; 45"x50' Paint Pockets Paint Arrestor | Product page
+Paint Pockets | Progressive-density fibers. The product page shows a white face and a green airflow side. No holding-capacity number is published. | Exhaust bank when the installed filter is Paint Pockets. | 20"x20" Paint Pockets Paint Arrestor, 30 per case $181.84 ($6.06 each) | Product page
 
-Andreae accordion | Accordion overspray arrestor. AF213, AF223, AF413, AF423 pads and AF813, AF923, AF113, AF123 rolls are the catalog variants. | 20"x20" AF213 Accordion Paint Arrestor; 20"x25" AF413 Accordion Paint Arrestor; 36"x30' AF813 Roll Accordion Paint Arrestor; 40"x32'10" AF113 Roll Accordion Paint Arrestor; 20"x20" AF223 High Efficiency Filter; 20"x25" AF423 High Efficiency Filter; plus 2 more listed cuts on the product page | Product page
+Andreae accordion | The product text says the accordion arrestor captures paint particles. AF213 and AF223 are the 20x20 pads. No holding-capacity number is published. | Exhaust bank when the label is an Andreae accordion pad or roll. Compare formats at the Andreae, fiberglass, and Paint Pockets guide. | 20"x20" AF213 Accordion Paint Arrestor, 40 per case $107.90 ($2.70 each); 20"x20" AF223 High Efficiency Filter, 28 per case $141.56 ($5.06 each) | Product page
 
-AFC polyester cube | Two-pocket blue polyester cube, no galvanized header. AFC number C2PPEB202015-6. Nominal 20x20x15 in. SKU PFS-C2PPEB202015-6. | AFC 2-Pocket Blue Poly Exhaust Cube — 20 × 20 × 15 in (Case of 6) | Product page
-
-Koch SprayStop roll | STK-10 synthetic roll, 61 inches by 90 feet. Progressive density, coarse on the incoming-air side. | Koch SprayStop STK-10 Roll — 61 in × 90 ft | Product page
+Intake and ceiling | These stages clean supply air. They are not the exhaust overspray bank. | Intake bank, or a ceiling grid on a downdraft booth. | Prices stay on the product pages. | 20x20 paint booth intake filters
 
 Buy the stage that is due, in a variant title that matches the label and the measured opening. Ask whether the bank is intake, ceiling, or exhaust, whether the media is a pad, a roll, a blanket, or the 20x20x15 polyester cube, and whether the size is one of the listed cuts. Filter finder (/filter-finder) and the size chart (/guides/filter-size-chart) are the next tools.
 
@@ -386,6 +384,18 @@ Garmat, GFS, Accudraft, Blowtherm, USI Italia, and Col-Met each have a filter cr
 Is there a separate collision-shop filter page?
 
 No. Collision repair, auto body, and refinish work use this automotive page. There is not a second collision URL and there is not a collision kit.
+
+Pads, Paint Pockets, or Andreae for an auto body booth?
+
+Use the media named on the filter you are removing. 15-gram and 22-gram fiberglass are pads, Paint Pockets is a separate pad with a green airflow side, and Andreae is the accordion arrestor. A shared 20x20 face does not make them interchangeable. The comparison is at /guides/andreae-vs-fiberglass-vs-paint-pockets.
+
+What is the difference between intake and exhaust filters?
+
+Intake filters clean air entering the booth. Exhaust filters capture overspray at the filter wall. Ceiling diffusion media is the supply blanket on a downdraft grid. Order the stage the booth uses, then the measured size.
+
+How do I find the filter size?
+
+Measure the opening and compare it with the variant title. The size chart is at /guides/filter-size-chart. The filter finder is at /filter-finder. A directory row is not confirmed fitment. Call 855-496-7969 for a size that is not listed.
 
 ## Industrial Paint Booth Filters
 
@@ -1647,7 +1657,7 @@ This chart lists 42 booth brands that have published rows in the PFS directory. 
 
 The chart is not a guarantee that the filter in the booth matches the row. The build step that created the directory omitted rows flagged for owner verification. Published rows still say to measure the opening. Nothing on this page is labeled confirmed fitment.
 
-Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured.
+Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured. The 20x20 intake panels are 20x20 paint booth intake filters (/intake-filters#20x20-intake-options).
 
 Accudraft has 8 published rows. The shop-by-booth URL is /shop-by-booth/accudraft. Accudraft: Accudraft / Superkleen (old style) 37x45 Ceiling diffusion. Accudraft 2000/2001 (new style) 37x45. Accudraft 2000 Maxidraft 41.5x44.
 

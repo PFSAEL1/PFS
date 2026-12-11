@@ -156,7 +156,7 @@ export const ROUTE_SEO = {
   },
   '/paint-booth-filters': {
     title: 'Paint Booth Filters & Filter Walls | PFS Filters',
-    description: 'A paint booth filter, plus paint booth filter walls: intake, exhaust, ceiling, rolls, and pads. Match the stage and the measured size before you order.',
+    description: 'Paint booth filter walls and spray booth filters: intake, exhaust, ceiling, rolls, and pads. Match the stage and the measured size before you order.',
   },
   '/spray-booth-filters': {
     title: 'Spray Booth Filters | PFS Filters',
@@ -175,8 +175,8 @@ export const ROUTE_SEO = {
     description: 'Exhaust filters and paint arrestors: 15- and 22-gram pads and rolls, Paint Pockets, and Andreae sizes. A custom arrestor is not listed. Confirm the frame.',
   },
   '/intake-filters': {
-    title: 'Paint Booth Intake Filters | 300 Series',
-    description: 'Paint booth intake filters include 300 Series tacky intake filters, 5KR1 panels, MERV 10 pleats, and a six-pocket bag. Confirm the inlet size first.',
+    title: '20x20 Paint Booth Intake Filters | PFS Filters',
+    description: '20x20 paint booth intake filters: 300 Series tacky panels, 5KR1 panels, and MERV 10 20x20x2 pleats. Confirm the opening. Unlisted sizes call 855-496-7969.',
   },
   '/ceiling-filters': {
     title: 'Ceiling Diffusion Media for Booths | PFS',
@@ -260,7 +260,7 @@ export const ROUTE_SEO = {
   },
   '/shop-by-filter-type': {
     title: 'Paint Booth Filters by Type | PFS Filters',
-    description: 'Shop paint booth filters by type: fiberglass arrestors, ceiling media, tacky panels, pleated filters, and rolls. Confirm the stage and size before ordering.',
+    description: 'Shop paint booth filters and spray booth filters by type: fiberglass, ceiling media, tacky panels, pleats, and rolls. Confirm the stage and size.',
   },
   '/shop-by-booth': {
     title: 'Paint Booth Filters by Brand | PFS Filters',
@@ -361,8 +361,8 @@ export const ROUTE_SEO = {
     description: 'Aerospace MRO paint booth filters and multi-stage exhaust notes. Method 319 evidence applies only to the tested media and installation, not every facility.',
   },
   '/industries/automotive-paint-booth-filters': {
-    title: 'Auto Body Paint Booth Filters | PFS Filters',
-    description: 'Automotive paint booth filters for auto body, collision, and refinish shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage.',
+    title: 'Automotive Paint Booth Filters & Spray Booth Filters | PFS',
+    description: 'Automotive paint booth filters and spray booth filters for auto body shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage.',
   },
   '/industries/industrial-paint-booth-filters': {
     title: 'Industrial Paint Booth Filters | PFS Filters',
@@ -962,6 +962,43 @@ export function productSchemaExtras(product, details) {
     category,
     additionalProperty: additionalProperty.length ? additionalProperty : undefined,
   };
+}
+
+function substantiveCatalogDescription(title, description) {
+  const raw = stripMarkdown(description);
+  const withoutCall = raw
+    .replace(/if your size is not listed[\s\S]*$/i, '')
+    .replace(/855-496-7969/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return Boolean(withoutCall && withoutCall.toLowerCase() !== String(title || '').trim().toLowerCase() && withoutCall.length >= 50);
+}
+
+export function listingDescription(product) {
+  const node = product?.node || product || {};
+  const title = String(node.title || '').trim();
+  const raw = stripMarkdown(node.description || '');
+  if (substantiveCatalogDescription(title, raw)) return raw;
+  const variants = (node.variants?.edges || [])
+    .map((edge) => edge?.node)
+    .filter((variant) => variant?.title && variant.title.toLowerCase() !== 'default title');
+  const sizes = variants.slice(0, 4).map((variant) => {
+    const pack = String(variant.title).match(/(\d+)\s*\/\s*(?:cs|bag)/i);
+    const size = String(variant.title).replace(/,?\s*\d+\s*\/\s*(?:cs|bag)/i, '').trim();
+    return pack ? `${size}, ${pack[1]} per case` : size;
+  });
+  const type = String(node.productType || '').trim();
+  const sizeText = sizes.length ? sizes.join('; ') : 'listed sizes are on this product page';
+  const more = variants.length > 4 ? ` Plus ${variants.length - 4} more listed sizes.` : '';
+  const typeText = type ? ` ${type}.` : '';
+  return `${title}.${typeText} ${sizeText}.${more}`.replace(/\s+/g, ' ').trim();
+}
+
+export function handlesUsingListingFallback(products) {
+  return products
+    .map((product) => product?.node || product)
+    .filter((node) => node?.handle && !substantiveCatalogDescription(node.title, node.description || ''))
+    .map((node) => node.handle);
 }
 
 export function assertSeoRecord(record) {

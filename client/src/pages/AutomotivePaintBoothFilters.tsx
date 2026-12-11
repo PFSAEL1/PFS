@@ -122,8 +122,8 @@ export default function AutomotivePaintBoothFilters() {
   return (
     <div className="min-h-screen bg-[#040404] text-white">
       <SEO
-        title="Auto Body Paint Booth Filters | PFS Filters"
-        description="Automotive paint booth filters for auto body, collision, and refinish shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage."
+        title="Automotive Paint Booth Filters & Spray Booth Filters | PFS"
+        description="Automotive paint booth filters and spray booth filters for auto body shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage."
         canonical={PAGE_URL}
         structuredData={structuredData}
       />
@@ -139,7 +139,7 @@ export default function AutomotivePaintBoothFilters() {
               <span className="text-xs font-semibold uppercase tracking-wider text-blue-300">Automotive Finishing</span>
             </div>
             <h1 className="mb-5 text-4xl font-extrabold leading-tight text-white md:text-6xl">
-              Automotive Paint Booth Filters
+              Automotive Paint Booth Filters &amp; Spray Booth Filters
             </h1>
             <p className="mx-auto max-w-3xl text-lg leading-relaxed text-white/60 md:text-xl">
               Find intake, ceiling, prefilter, and exhaust media for automotive refinishing and production environments. Start with the booth configuration and filter stage, then verify dimensions and product requirements before ordering.
