@@ -43,8 +43,8 @@
   "/consumables/pfs-vitra": "2026-09-16",
   "/consumables/pfs-vanguard": "2026-09-22",
   "/aerospace": "2026-09-15",
-  "/industries/aerospace-paint-booth-filters": "2026-11-18",
-  "/industries/automotive-paint-booth-filters": "2026-11-18",
+  "/industries/aerospace-paint-booth-filters": "2026-12-10",
+  "/industries/automotive-paint-booth-filters": "2026-12-10",
   "/filter-scanner": "2026-09-15",
   "/filter-part-numbers": "2026-12-07",
   "/category/fiberglass-arrestors": "2026-12-07",
@@ -163,9 +163,9 @@
   "/downdraft-booth-filters": "2026-12-10",
   "/crossdraft-booth-filters": "2026-12-10",
   "/portable-paint-booth-filters": "2026-12-10",
-  "/industries/industrial-paint-booth-filters": "2026-11-18",
-  "/industries/truck-and-fleet-paint-booth-filters": "2026-11-18",
-  "/industries/woodworking-paint-booth-filters": "2026-11-18",
-  "/industries/prep-station-filters": "2026-11-18",
-  "/industries/marine-paint-booth-filters": "2026-11-18"
+  "/industries/industrial-paint-booth-filters": "2026-12-10",
+  "/industries/truck-and-fleet-paint-booth-filters": "2026-12-10",
+  "/industries/woodworking-paint-booth-filters": "2026-12-10",
+  "/industries/prep-station-filters": "2026-12-10",
+  "/industries/marine-paint-booth-filters": "2026-12-10"
 }

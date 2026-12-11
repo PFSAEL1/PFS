@@ -236,7 +236,7 @@ export function sizeChartSections(products) {
     paragraphs: [
       `This chart lists ${guides.length} booth brands that have published rows in the PFS directory. Each line is model, position, filter type, recorded size, and quantity from that directory. Brands that were left out of the directory file are not given sizes here.`,
       'The chart is not a guarantee that the filter in the booth matches the row. The build step that created the directory omitted rows flagged for owner verification. Published rows still say to measure the opening. Nothing on this page is labeled confirmed fitment.',
-      'Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured.',
+      'Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured. The 20x20 intake panels are [20x20 paint booth intake filters](/intake-filters#20x20-intake-options).',
     ],
   }];
   for (const guide of guides) {

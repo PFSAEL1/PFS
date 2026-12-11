@@ -17,7 +17,7 @@ import { getBundledProductByHandle } from '@/lib/productCatalog';
 import { AEROSPACE_NESHAP_CATEGORY, AEROSPACE_NESHAP_PARENT_HANDLE, aerospaceNeshapProducts } from '@/lib/aerospaceCollection';
 import { useCartStore } from '@/stores/cartStore';
 import { createProductSchema, createBreadcrumbSchema } from '@/lib/structuredData';
-import { productSchemaExtras } from '@shared/seoText.mjs';
+import { listingDescription, productSchemaExtras } from '@shared/seoText.mjs';
 import { ShoppingCart, Loader2, Package, Truck, CircleHelp, ArrowLeft, Plus, Minus, RefreshCw } from 'lucide-react';
 import { toast } from 'sonner';
 import { ProductSpecs } from '@/components/ProductSpecs';
@@ -218,7 +218,7 @@ export default function ProductDetail() {
   const schemaExtras = productSchemaExtras(product, kochDetails);
   const productSchema = createProductSchema({
     name: product.title,
-    description: product.description,
+    description: listingDescription(product),
     image: mainImageSeoUrl,
     price: basePrice.toFixed(2),
     currency,

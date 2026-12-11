@@ -154,6 +154,9 @@ export default function ShopBySize() {
             <p className="text-xl text-white/50 max-w-2xl mx-auto">
               Select your filter dimensions to see all matching products. Can't find your size? We cut custom filters to spec.
             </p>
+            <p className="mt-4 text-base">
+              <Link href="/intake-filters#20x20-intake-options" className="text-blue-400 hover:text-blue-300">20x20 paint booth intake filters</Link>
+            </p>
           </div>
         </div>
       </section>

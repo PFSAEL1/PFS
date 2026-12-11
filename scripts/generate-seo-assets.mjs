@@ -17,6 +17,7 @@ import {
   schemaSkuFromVariant,
   filterRotationFaqs,
   productSchemaExtras,
+  listingDescription,
   catalogSpecRows,
   filterRotationSteps,
   isFreightProduct,
@@ -25,7 +26,7 @@ import {
 import { getBoothGuide } from '../shared/boothFilterGuides.mjs';
 import { georgiaFaqs, sprayBoothFaqs } from '../shared/guideCopy.mjs';
 import { industryPages } from '../shared/industryPages.mjs';
-import { itemListNode, shopTypeFaqs, shopTypeSections, SHOP_TYPE_PATH, SHOP_TYPE_UPDATED } from '../shared/buyingGuide.mjs';
+import { intake20x20Faqs, intake20x20Table, itemListNode, shopTypeFaqs, shopTypeSections, SHOP_TYPE_PATH, SHOP_TYPE_UPDATED } from '../shared/buyingGuide.mjs';
 import { airflowPages, filterFinderCrawlerSections, NATIONAL_LINE } from '../shared/airflowPages.mjs';
 import {
   CROSSREF_PAGES,
@@ -262,7 +263,7 @@ const staticRoutes = [
   { path: '/georgia/spray-booth-filters', title: 'Georgia Spray Booth Filter Shipping | PFS', description: 'PFS Filters ships spray booth filters to Georgia from 1400 Airport Blvd, Santa Rosa, CA 95403. Same U.S. catalog. No Georgia storefront. Call 855-496-7969.', h1: 'Spray Booth Filters for Georgia Shops', priority: '0.7', changefreq: 'monthly' },
   { path: '/andreae-paint-booth-filters', title: 'Andreae Paint Booth Filters — AF Pad & Roll Variants | PFS Filters', description: 'Review current Andreae-style accordion paint arrestor variants, including AF213, AF223, AF413, AF423, AF813, AF923, AF113, and AF123.', h1: 'Andreae Filters and Andrea Paint Booth Filters', priority: '0.9', changefreq: 'monthly' },
   { path: '/exhaust-filters', title: 'Paint Booth Exhaust Filters: Pads & Rolls', description: 'Compare fiberglass paint arrestor pads and rolls, Paint Pockets, and Andreae-style accordion media. Check current options and availability on each product page.', h1: 'Paint Booth Exhaust Filters: Pads & Rolls', priority: '0.9', changefreq: 'weekly' },
-  { path: '/intake-filters', title: 'Paint Booth Intake Filters | Tacky & Pleats', description: 'Paint booth intake filters for supply air: 300 Series tacky panels, 5KR1 panels, MERV 10 pleats, and pocket bags. Confirm the inlet size first.', h1: 'Paint Booth Intake Filters: 300 Series Tacky', priority: '0.9', changefreq: 'weekly' },
+  { path: '/intake-filters', title: '20x20 Paint Booth Intake Filters | PFS Filters', description: '20x20 paint booth intake filters: 300 Series tacky panels, 5KR1 panels, and MERV 10 20x20x2 pleats. Confirm the opening. Unlisted sizes call 855-496-7969.', h1: 'Paint Booth Intake Filters: 300 Series Tacky', priority: '0.9', changefreq: 'weekly' },
   { path: '/ceiling-filters', title: 'Ceiling Diffusion Media for Booths | PFS', description: 'Compare paint booth ceiling diffusion media and current size variants for applicable downdraft and semi-downdraft systems. Verify the grid before ordering.', h1: 'Ceiling Diffusion Media', priority: '0.9', changefreq: 'weekly' },
   { path: '/prefilters', title: 'Paint Booth Prefilters & First-Stage Filter Guidance | PFS Filters', description: 'Learn where paint booth prefilters and first-stage media may be used, what details to verify, and when a multi-stage arrangement needs review.', h1: 'Paint Booth Prefilters & First-Stage Filter Guidance', priority: '0.7', changefreq: 'monthly' },
   { path: '/neshap-compliant-paint-booth-filters', title: 'NESHAP Paint Booth Filter Guide — Subpart 6H & Method 319 | PFS Filters', description: 'Learn how EPA Subpart 6H and Method 319 relate to paint booth exhaust filtration, product evidence, and facility responsibilities.', h1: 'NESHAP Paint Booth Filter Guide — Standard & Aerospace Systems', priority: '0.8', changefreq: 'monthly' },
@@ -302,7 +303,7 @@ const staticRoutes = [
   { path: '/consumables/pfs-vanguard', title: 'PFS VANGUARD™ Complete Booth Protection Kit | PFS Filters', description: 'PFS VANGUARD™ Complete Booth Protection Kit includes premium Booth Coating and Glass Shield Coating. Protect booth surfaces and viewing glass from overspray buildup.', h1: 'PFS VANGUARD™', priority: '0.5', changefreq: 'monthly' },
   { path: '/aerospace', title: 'Aerospace Paint Booth Filters | HEPA-XFP, NESHAP 319 Bags & MRO Media | PFS Filters', description: 'Shop aerospace-grade paint booth filtration: HEPA-XFP multi-pocket bags, NESHAP 319 final-stage filters, CG100 2-pocket bags, ME/PT intake panels, SFR blankets & CPA roll media. Built for MRO and aircraft finishing.', h1: 'Aerospace Paint Booth Filters', priority: '0.8', changefreq: 'monthly' },
   { path: '/industries/aerospace-paint-booth-filters', title: 'Aerospace Paint Booth Filters & MRO Filtration | PFS Filters', description: 'Premium aerospace paint booth filtration solutions. Shop ceiling diffusion media and request custom multi-stage exhaust systems for MRO and aircraft finishing.', h1: 'Aerospace & Aircraft Paint Booth Filtration', priority: '0.9', changefreq: 'monthly' },
-  { path: '/industries/automotive-paint-booth-filters', title: 'Auto Body Paint Booth Filters | PFS Filters', description: 'Automotive paint booth filters for auto body, collision, and refinish shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage.', h1: 'Automotive Paint Booth Filters', priority: '0.9', changefreq: 'monthly' },
+  { path: '/industries/automotive-paint-booth-filters', title: 'Automotive Paint Booth Filters & Spray Booth Filters | PFS', description: 'Automotive paint booth filters and spray booth filters for auto body shops. Stocked tacky panels, ceiling blankets, and exhaust pads. Confirm the stage.', h1: 'Automotive Paint Booth Filters & Spray Booth Filters', priority: '0.9', changefreq: 'monthly' },
   { path: '/filter-scanner', title: 'Photo-Assisted Paint Booth Filter Review | PFS Filters', description: 'Use a filter photo to narrow catalog candidates, then verify the booth position, label, and actual dimensions before ordering.', h1: 'Filter Scanner', priority: '0.5', changefreq: 'monthly' },
   { path: '/filter-part-numbers', title: 'Filter Part Number Cross Reference | PFS Filters', description: 'Cross-reference SKUs and manufacturer part numbers that appear in the current PFS catalog.', h1: 'Filter Part Number Cross Reference', priority: '0.7', changefreq: 'weekly', lastmod: '2026-10-29' },
 ];
@@ -413,7 +414,7 @@ const productRoutes = products.map((product) => {
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: product.title,
-      description: stripMarkdown(product.description) || product.title,
+      description: listingDescription(product),
       image: [image],
       url: absoluteUrl(pathname),
       sku,
@@ -426,7 +427,7 @@ const productRoutes = products.map((product) => {
         currency,
         availability,
         url: absoluteUrl(pathname),
-        description: stripMarkdown(product.description) || product.title,
+        description: listingDescription(product),
         includeShipping: !isFreightProduct(product),
       }),
     },
@@ -512,7 +513,7 @@ if (automotiveRoute) {
       {
         '@type': 'CollectionPage',
         '@id': `${origin}/industries/automotive-paint-booth-filters#webpage`,
-        name: 'Automotive Paint Booth Filters',
+        name: 'Automotive Paint Booth Filters & Spray Booth Filters',
         description: automotiveRoute.description,
         url: absoluteUrl(automotiveRoute.path),
         isPartOf: { '@id': `${origin}/#website` },
@@ -602,11 +603,16 @@ const intakeRoute = staticRoutes.find((route) => route.path === '/intake-filters
 if (intakeRoute) {
   intakeRoute.schema = {
     '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
-      { '@type': 'ListItem', position: 2, name: 'Paint Booth Filters', item: `${origin}/paint-booth-filters` },
-      { '@type': 'ListItem', position: 3, name: 'Paint Booth Intake Filters', item: absoluteUrl('/intake-filters') },
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
+          { '@type': 'ListItem', position: 2, name: 'Paint Booth Filters', item: `${origin}/paint-booth-filters` },
+          { '@type': 'ListItem', position: 3, name: 'Paint Booth Intake Filters', item: absoluteUrl('/intake-filters') },
+        ],
+      },
+      faqSchema(intake20x20Faqs()),
     ],
   };
 }
@@ -1067,7 +1073,7 @@ function listedProductNode(product) {
       : 'https://schema.org/OutOfStock';
   const extras = productSchemaExtras(product, kochProductDetails[product.handle]);
   const sku = schemaSkuFromVariant(offerVariant, product.handle);
-  const description = stripMarkdown(product.description) || `${product.title}. Listed in the PFS Filters catalog.`;
+  const description = listingDescription(product);
   const normalizedPrice = normalizeOfferPrice(price);
   if (!normalizedPrice) return null;
   const node = {
@@ -1189,6 +1195,21 @@ for (const route of routes) {
   }
   const offerList = guideOfferList(route);
   if (offerList) nodes.push(offerList);
+  if (route.path === '/intake-filters') {
+    const handles = new Set(['300-series-tacky-filter-panel', '5kr1-series-premium-intake', 'pleated-air-filters-merv-10']);
+    const listed = products.filter((product) => handles.has(product.handle)).map((product) => listedProductNode(product)).filter(Boolean);
+    if (listed.length) {
+      nodes.push({
+        '@type': 'ItemList',
+        name: '20x20 paint booth intake filters',
+        itemListElement: listed.map((item, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          item,
+        })),
+      });
+    }
+  }
   if (route.guideKey || route.path === '/spray-booth-filters' || route.path === '/paint-booth-filters') {
     const priced = products.filter((product) => !/membership/i.test(product.title || '')).slice(0, 12);
     if (priced.length && !nodes.some((node) => node['@type'] === 'ItemList' && node.itemListElement?.[0]?.item?.offers)) {
@@ -1619,7 +1640,7 @@ function queryBoostHtml(route) {
   const blocks = {
     '/andreae-paint-booth-filters': 'Andreae filters and Andrea filters on this page are the accordion paint arrestors in the catalog: AF213, AF223, AF413, and AF423 pads, plus AF813, AF923, AF113, and AF123 rolls. The AF number guide is <a href="/guides/andreae-af-numbers" style="color:#60a5fa">Andreae AF numbers</a>. A code that is not on the product page is not assigned a substitute here. Call 855-496-7969.',
     '/garmat-paint-booth-filters': 'Garmat paint booth parts in this catalog means replacement intake and exhaust filter media, not booth hardware. The recorded rows are on the <a href="/guides/garmat-filter-cross-reference" style="color:#60a5fa">Garmat filter cross reference</a> and <a href="/shop-by-booth/garmat-usa" style="color:#60a5fa">Garmat booth guide</a>. A directory row is not confirmed fitment. Measure the opening.',
-    '/shop-by-size': '20x20 paint booth filters and 20x20 spray booth filters are the 20 by 20 variants on the product pages, including fiberglass pads, tacky panels, and the AFC 20x20x15 cube. A nominal 20x20 is still a measurement check. Unlisted sizes are not a custom product. Call 855-496-7969 or use <a href="/filter-finder" style="color:#60a5fa">the filter finder</a>.',
+    '/shop-by-size': '20x20 paint booth filters and 20x20 spray booth filters are the 20 by 20 variants on the product pages, including fiberglass pads, tacky panels, and the AFC 20x20x15 cube. Intake panels at that face are <a href="/intake-filters#20x20-intake-options" style="color:#60a5fa">20x20 paint booth intake filters</a>. A nominal 20x20 is still a measurement check. Unlisted sizes are not a custom product. Call 855-496-7969 or use <a href="/filter-finder" style="color:#60a5fa">the filter finder</a>.',
     '/intake-filters': '300 Series tacky intake filters are the tacky panels at <a href="/product/300-series-tacky-filter-panel" style="color:#60a5fa">300 Series tacky filter panel</a>, including 20x20 and 20x25 cases. The category page is <a href="/category/tacky-panels" style="color:#60a5fa">300 Series tacky intake filters</a>. Link panels and single-frame panels are different.',
     '/category/tacky-panels': '300 Series tacky intake filters on this category are the 300 Series panels, plus 5KR1 when that product is tagged here. Open <a href="/product/300-series-tacky-filter-panel" style="color:#60a5fa">the 300 Series product</a> and <a href="/intake-filters" style="color:#60a5fa">paint booth intake filters</a> before ordering. Confirm link or single-frame style.',
     '/category/fiberglass-arrestors': 'Paint arrestors, paint arrestor pads, and a paint arrestor filter on this page are the fiberglass pad variants. A customized paint-shop arrestor is not a catalog item. If the size is not listed, call 855-496-7969. Rolls are a different product at <a href="/category/roll-media" style="color:#60a5fa">exhaust filter rolls</a>.',
@@ -1764,6 +1785,9 @@ function intakeFallback(title, description) {
           <h1 style="margin:0 0 16px;font-size:clamp(2.6rem,10vw,4.5rem);line-height:.95;font-weight:800;letter-spacing:0;color:#fff">${escapeHtml(title)}</h1>
           <p style="margin:0;color:rgba(255,255,255,.62);font-size:18px;line-height:1.6;max-width:720px">${escapeHtml(description)}</p>
           <p style="margin:16px 0 0;color:rgba(255,255,255,.62);font-size:18px;line-height:1.6;max-width:720px">Paint booth intake filters sit where air enters the booth, including door banks, inlet walls, and the supply side of a downdraft. Match the panel, pleat, or bag to the opening you are replacing.</p>
+          <div id="20x20-intake-options">${tableHtml(intake20x20Table(products))}</div>
+          <h2 style="margin:28px 0 8px;color:#fff;font-size:1.5rem">20x20 intake questions</h2>
+          ${intake20x20Faqs().map((faq) => `<h3 style="margin:18px 0 6px;color:#fff">${escapeHtml(faq.question)}</h3><p style="margin:0 0 14px;color:#c4c8d0;line-height:1.7">${escapeHtml(faq.answer)}</p>`).join('')}
           <p style="margin:24px 0 0;color:rgba(255,255,255,.55);font-size:15px;line-height:1.6"><a href="/shop" style="color:#60a5fa;font-weight:700">Browse intake products</a> · <a href="/filter-finder" style="color:#60a5fa;font-weight:700">Find my filter</a> · <a href="/contact" style="color:#60a5fa;font-weight:700">Contact PFS</a></p>
           ${boothTypeLinkParagraph()}
         </div>
@@ -2352,7 +2376,7 @@ function automotiveIndustryFallback() {
     <section style="padding:64px 16px;background:radial-gradient(circle at 50% 20%,rgba(59,130,246,.14),transparent 55%),#050505">
       <div style="max-width:960px;margin:0 auto;text-align:center">
         <p style="margin:0 0 16px;color:#60a5fa;font-family:Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Automotive Finishing</p>
-        <h1 style="margin:0 0 18px;font-size:clamp(3rem,10vw,4.5rem);line-height:.98;font-weight:800;color:#fff">Automotive Paint Booth Filters</h1>
+        <h1 style="margin:0 0 18px;font-size:clamp(3rem,10vw,4.5rem);line-height:.98;font-weight:800;color:#fff">Automotive Paint Booth Filters &amp; Spray Booth Filters</h1>
         <p style="max-width:800px;margin:0 auto;color:rgba(255,255,255,.65);font-family:Arial,sans-serif;font-size:19px;line-height:1.65">Compare intake, ceiling, prefilter, and exhaust media for automotive paint booths. Start with the booth configuration and filter stage, then verify dimensions and product requirements before ordering.</p>
         <p style="margin:28px 0 0;font-family:Arial,sans-serif"><a href="/shop" style="display:inline-flex;min-height:44px;align-items:center;border-radius:8px;background:#3b82f6;padding:0 20px;color:#fff;font-weight:700;text-decoration:none">Shop Current Filters</a> <a href="/contact" style="display:inline-flex;min-height:44px;align-items:center;margin-left:10px;border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:0 20px;color:#fff;font-weight:700;text-decoration:none">Request Fitment Review</a></p>
       </div>

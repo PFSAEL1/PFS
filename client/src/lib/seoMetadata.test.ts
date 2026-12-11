@@ -180,7 +180,7 @@ describe('document SEO limits', () => {
       expect(record.description.length).toBeLessThanOrEqual(155);
     }
     expect(intake.title.toLowerCase()).toContain('paint booth intake filters');
-    expect(intake.description.toLowerCase().startsWith('paint booth intake filters')).toBe(true);
+    expect(intake.description.toLowerCase().startsWith('20x20 paint booth intake filters')).toBe(true);
     expect(pads.title.toLowerCase()).toContain('paint arrestor pads');
     expect(pads.description.toLowerCase()).toContain('paint arrestor pads');
     for (const record of [byType, garmat, intake, pads]) {

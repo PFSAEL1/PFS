@@ -110,6 +110,18 @@ export function automotiveFaqs() {
       question: 'Is there a separate collision-shop filter page?',
       answer: 'No. Collision repair, auto body, and refinish work use this automotive page. There is not a second collision URL and there is not a collision kit.',
     },
+    {
+      question: 'Pads, Paint Pockets, or Andreae for an auto body booth?',
+      answer: 'Use the media named on the filter you are removing. 15-gram and 22-gram fiberglass are pads, Paint Pockets is a separate pad with a green airflow side, and Andreae is the accordion arrestor. A shared 20x20 face does not make them interchangeable. The comparison is at /guides/andreae-vs-fiberglass-vs-paint-pockets.',
+    },
+    {
+      question: 'What is the difference between intake and exhaust filters?',
+      answer: 'Intake filters clean air entering the booth. Exhaust filters capture overspray at the filter wall. Ceiling diffusion media is the supply blanket on a downdraft grid. Order the stage the booth uses, then the measured size.',
+    },
+    {
+      question: 'How do I find the filter size?',
+      answer: 'Measure the opening and compare it with the variant title. The size chart is at /guides/filter-size-chart. The filter finder is at /filter-finder. A directory row is not confirmed fitment. Call 855-496-7969 for a size that is not listed.',
+    },
   ];
 }
 
@@ -195,6 +207,157 @@ function boothTable(products) {
   };
 }
 
+function productByHandle(products, handle) {
+  return products.find((item) => item.handle === handle) || null;
+}
+
+function isFace20x20(title) {
+  const text = String(title || '').toLowerCase().replace(/[″”"]/g, '').replace(/×/g, 'x').replace(/\s+/g, '');
+  return text.startsWith('20x20');
+}
+
+function packCount(title) {
+  const match = String(title || '').match(/(\d+)\s*\/\s*(?:cs|bag)/i);
+  return match ? Number(match[1]) : 0;
+}
+
+function money(amount) {
+  const numeric = Number(amount);
+  return Number.isFinite(numeric) ? `$${numeric.toFixed(2)}` : '';
+}
+
+function eachPrice(amount, pack) {
+  if (!pack) return '';
+  const value = Math.round((Number(amount) / pack) * 100) / 100;
+  return Number.isFinite(value) ? `$${value.toFixed(2)}` : '';
+}
+
+function priceCell(product, predicate) {
+  const variants = (product?.variants?.edges || [])
+    .map((edge) => edge.node)
+    .filter((node) => node?.title && predicate(node.title) && node.price?.amount);
+  if (!variants.length) return 'No 20x20 variant is listed.';
+  return variants.map((node) => {
+    const pack = packCount(node.title);
+    const each = pack ? ` (${eachPrice(node.price.amount, pack)} each)` : '';
+    const packLabel = pack ? `, ${pack} per case` : '';
+    return `${node.title.replace(/,?\s*\d+\s*\/\s*(?:cs|bag)/i, '')}${packLabel} ${money(node.price.amount)}${each}`;
+  }).join('; ');
+}
+
+function automotiveExhaustTable(products) {
+  const row = (media, capture, use, handle) => {
+    const product = productByHandle(products, handle);
+    const price = /roll/i.test(media)
+      ? priceCell(product, (title) => /^20/.test(title.replace(/[″”"]/g, '').replace(/\s+/g, '')))
+      : priceCell(product, isFace20x20);
+    return [media, capture, use, price, linkCell('Product page', `/product/${handle}`)];
+  };
+  return {
+    caption: 'Exhaust formats for an auto body booth. Prices are the listed 20x20 or 20-inch catalog variants. No holding-capacity number is added.',
+    headers: ['Format', 'How it captures overspray', 'Typical use', '20x20 case and piece price', 'Link'],
+    rows: [
+      row('15-gram fiberglass pads', 'Fiberglass paint arrestor pad. The product page does not state a holding capacity or efficiency number.', 'Exhaust bank when the label is a 15-gram pad.', '20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs'),
+      row('22-gram fiberglass pads', 'The product text says these pads are for overspray capture. No holding-capacity number is published.', 'Exhaust bank when the label is a 22-gram pad. The 20x20 size is the 100-count case.', '20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs'),
+      row('15-gram fiberglass rolls', 'The product text says the roll is 2 inches thick and is for overspray capture. No holding-capacity number is published.', 'Exhaust roll, not a 20x20 pad. The 20-inch-wide rolls are the listed prices.', '36x100-15-gram-fiberglass-paint-arrestor-roll-1-cs'),
+      row('22-gram fiberglass rolls', 'The product text says the roll is 2 inches thick and is for overspray capture. No holding-capacity number is published.', 'Exhaust roll, not a 20x20 pad. The 20-inch-wide rolls are the listed prices.', '20x100x2-22-gram-fiberglass-exhaust-roll-1-cs'),
+      row('Paint Pockets', 'Progressive-density fibers. The product page shows a white face and a green airflow side. No holding-capacity number is published.', 'Exhaust bank when the installed filter is Paint Pockets.', '20x20-paint-pockets-paint-arrestor-30-cs'),
+      row('Andreae accordion', 'The product text says the accordion arrestor captures paint particles. AF213 and AF223 are the 20x20 pads. No holding-capacity number is published.', 'Exhaust bank when the label is an Andreae accordion pad or roll. Compare formats at the Andreae, fiberglass, and Paint Pockets guide.', 'accordion-style-paint-arrestors'),
+      ['Intake and ceiling', 'These stages clean supply air. They are not the exhaust overspray bank.', 'Intake bank, or a ceiling grid on a downdraft booth.', 'Prices stay on the product pages.', linkCell('20x20 paint booth intake filters', '/intake-filters#20x20-intake-options')],
+    ],
+  };
+}
+
+export function intake20x20Rows(products) {
+  const handles = ['300-series-tacky-filter-panel', '5kr1-series-premium-intake', 'pleated-air-filters-merv-10'];
+  const rows = [];
+  for (const handle of handles) {
+    const product = productByHandle(products, handle);
+    if (!product) continue;
+    for (const edge of product.variants?.edges || []) {
+      const node = edge.node;
+      if (!node?.title || !isFace20x20(node.title) || !node.price?.amount) continue;
+      const pack = packCount(node.title);
+      const merv = `${product.title} ${node.title}`.match(/merv\s*(\d+)/i);
+      const format = /pleat/i.test(product.title)
+        ? 'Pleated panel, 2 in'
+        : /tacky/i.test(product.title)
+          ? 'Tacky panel. Depth is not in the variant title.'
+          : 'Intake panel. Depth is not in the variant title.';
+      rows.push({
+        handle,
+        product: product.title,
+        variant: node.title,
+        sku: node.sku || '',
+        format,
+        spec: merv ? `MERV ${merv[1]}` : 'Not stated',
+        pack: pack ? String(pack) : '1',
+        casePrice: money(node.price.amount),
+        piecePrice: pack ? eachPrice(node.price.amount, pack) : money(node.price.amount),
+        href: `/product/${handle}`,
+      });
+    }
+  }
+  return rows;
+}
+
+export function intake20x20Table(products) {
+  return {
+    caption: '20x20 intake filter options in the current catalog. A size match is not confirmed fitment.',
+    headers: ['Product', 'Format / depth', 'MERV or spec', 'Pack', 'Price per case', 'Price per piece', 'Link'],
+    rows: intake20x20Rows(products).map((row) => [
+      row.sku ? `${row.product} (${row.sku})` : row.product,
+      row.format,
+      row.spec,
+      row.pack,
+      row.casePrice,
+      row.piecePrice,
+      linkCell('Product page', row.href),
+    ]),
+  };
+}
+
+export function intake20x20Faqs() {
+  return [
+    {
+      question: 'Which 20x20 intake filter fits my booth?',
+      answer: 'Measure the intake opening and read the label on the filter you are replacing. The catalog lists 20x20 300 Series tacky panels, 20x20 5KR1 panels, and a MERV 10 pleat at 20x20x2. A matching face size is not confirmed fitment. Call 855-496-7969 if the opening is not one of those variants.',
+    },
+    {
+      question: 'How do tacky panels, 5KR1 panels, and MERV 10 pleats differ?',
+      answer: 'The 300 Series product is a tacky panel. The 5KR1 product is a separate intake panel, with 20x20 cases of 20 and 24. The MERV 10 product is a pleated panel, and MERV 10 is stated in that product title. The catalog does not state a MERV rating for the tacky panel or the 5KR1 panel.',
+    },
+    {
+      question: 'How are these different from exhaust pads?',
+      answer: 'These three products are intake media for air entering the booth. Fiberglass pads, Paint Pockets, and Andreae accordion media are exhaust products. Do not swap an intake panel for an exhaust pad because both say 20x20.',
+    },
+    {
+      question: 'What if my intake size is not listed?',
+      answer: 'Call 855-496-7969 with the measured opening. Unlisted sizes are not given a part number on this page. The filter finder can narrow candidates after you have the stage and the measurement.',
+    },
+  ];
+}
+
+export function intake20x20ItemList(origin = 'https://www.pfsfilters.com') {
+  const seen = new Set();
+  return {
+    '@type': 'ItemList',
+    name: '20x20 paint booth intake filters',
+    itemListElement: ['300-series-tacky-filter-panel', '5kr1-series-premium-intake', 'pleated-air-filters-merv-10']
+      .filter((handle) => {
+        if (seen.has(handle)) return false;
+        seen.add(handle);
+        return true;
+      })
+      .map((handle, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: handle,
+        url: `${origin}/product/${handle}`,
+      })),
+  };
+}
+
 function exhaustTable(products) {
   const row = (media, fact, handle) => [media, fact, sizeSummary(products, handle, 6), linkCell('Product page', `/product/${handle}`)];
   return {
@@ -248,8 +411,10 @@ export function automotiveGuideSections(products) {
     },
     {
       heading: 'Stocked exhaust media compared',
-      paragraphs: ['Prices and the full variant list stay on the product page. This table uses the product name, the description already published, and the variant titles.'],
-      table: exhaustTable(products),
+      paragraphs: [
+        'Prices below are the listed 20x20 variants, or the 20-inch-wide roll when the product is a roll. The format comparison is [Andreae, fiberglass, and Paint Pockets](/guides/andreae-vs-fiberglass-vs-paint-pockets). Intake panels are [20x20 paint booth intake filters](/intake-filters#20x20-intake-options). Ceiling blankets are [ceiling diffusion media](/ceiling-filters).',
+      ],
+      table: automotiveExhaustTable(products),
     },
     {
       heading: 'Auto body shop booth filters: what to buy and what to ask',

@@ -17,7 +17,8 @@ import type { ShopifyProduct } from '@/lib/shopify';
 import { useCurrentShopifyProducts } from '@/hooks/useCurrentShopifyProducts';
 import { shopProductCardImageSrcSet, shopProductCardImageUrl, shopifyImageAltText } from '@/lib/imageUrls';
 import { createBreadcrumbSchema, createItemListSchema } from '@/lib/structuredData';
-import { productSchemaExtras } from '@shared/seoText.mjs';
+import { listingDescription, productSchemaExtras } from '@shared/seoText.mjs';
+import { intake20x20Faqs, intake20x20Table } from '@shared/buyingGuide.mjs';
 import { HubGuide } from '@/components/HubGuide';
 
 const SITE = 'https://www.pfsfilters.com';
@@ -54,6 +55,7 @@ const getIntakeProducts = (products: ShopifyProduct[]) => products
       currency: node.priceRange?.minVariantPrice?.currencyCode ?? 'USD',
       sizes: variantNodes.length,
       sku: variantNodes.map((variant) => variant.sku?.trim()).find(Boolean) || node.handle,
+      description: listingDescription(node),
       ...productSchemaExtras(node),
       availability: variantNodes.some((variant) => variant.availableForSale)
         ? 'https://schema.org/InStock'
@@ -70,27 +72,56 @@ const breadcrumbSchema = createBreadcrumbSchema([
 export default function IntakeFilters() {
   const products = useCurrentShopifyProducts();
   const intakeProducts = useMemo(() => getIntakeProducts(products), [products]);
+  const nodes = useMemo(() => products.map((product) => product.node), [products]);
+  const intakeTable = useMemo(() => intake20x20Table(nodes), [nodes]);
   const structuredData = useMemo(() => ({
     '@context': 'https://schema.org',
-    '@graph': [breadcrumbSchema, createItemListSchema(
-      intakeProducts.map((product) => ({
-        name: product.title,
-        url: `${SITE}/product/${product.handle}`,
-        image: product.image,
-        price: product.minPrice?.toFixed(2) ?? '',
-        currency: product.currency,
-        sku: product.sku,
-        handle: product.handle,
-        availability: product.availability,
-      })),
-    )],
+    '@graph': [
+      breadcrumbSchema,
+      createItemListSchema(
+        intakeProducts.map((product) => ({
+          name: product.title,
+          url: `${SITE}/product/${product.handle}`,
+          image: product.image,
+          price: product.minPrice?.toFixed(2) ?? '',
+          currency: product.currency,
+          sku: product.sku,
+          handle: product.handle,
+          description: product.description,
+          availability: product.availability,
+        })),
+      ),
+      createItemListSchema(
+        intakeProducts
+          .filter((product) => ['300-series-tacky-filter-panel', '5kr1-series-premium-intake', 'pleated-air-filters-merv-10'].includes(product.handle))
+          .map((product) => ({
+            name: product.title,
+            url: `${SITE}/product/${product.handle}`,
+            image: product.image,
+            price: product.minPrice?.toFixed(2) ?? '',
+            currency: product.currency,
+            sku: product.sku,
+            handle: product.handle,
+            description: product.description,
+            availability: product.availability,
+          })),
+      ),
+      {
+        '@type': 'FAQPage',
+        mainEntity: intake20x20Faqs().map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+        })),
+      },
+    ],
   }), [intakeProducts]);
 
   return (
     <div className="min-h-screen bg-[#040404] text-white">
       <SEO
-        title="Paint Booth Intake Filters | Tacky & Pleats"
-        description="Paint booth intake filters for supply air: 300 Series tacky panels, 5KR1 panels, MERV 10 pleats, and pocket bags. Confirm the inlet size first."
+        title="20x20 Paint Booth Intake Filters | PFS Filters"
+        description="20x20 paint booth intake filters: 300 Series tacky panels, 5KR1 panels, and MERV 10 20x20x2 pleats. Confirm the opening. Unlisted sizes call 855-496-7969."
         canonical="https://www.pfsfilters.com/intake-filters"
         structuredData={structuredData}
       />
@@ -120,6 +151,36 @@ export default function IntakeFilters() {
             <p className="text-lg text-white/60 max-w-2xl mt-3">
               Paint booth intake filters sit where air enters the booth, including door banks, inlet walls, and the supply side of a downdraft. Match the panel, pleat, or bag to the opening you are replacing.
             </p>
+            <div id="20x20-intake-options" className="mt-8 overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]">
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm">
+                  <caption className="px-5 py-3 text-left text-sm font-semibold text-white/80">{intakeTable.caption}</caption>
+                  <thead>
+                    <tr className="text-left text-xs uppercase tracking-wider text-white/40">
+                      {intakeTable.headers.map((header) => (
+                        <th key={header} scope="col" className="px-5 py-3 font-semibold">{header}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {intakeTable.rows.map((row, rowIndex) => (
+                      <tr key={rowIndex} className="border-t border-white/[0.07]">
+                        {row.map((cell, cellIndex) => {
+                          const linked = cell !== null && typeof cell === 'object' && 'text' in cell ? cell : null;
+                          const value = linked ? linked.text : String(cell);
+                          const href = linked?.href;
+                          return (
+                            <td key={cellIndex} className="px-5 py-3 align-top text-white/80">
+                              {href ? <Link href={href} className="text-blue-400 hover:text-blue-300">{value}</Link> : value}
+                            </td>
+                          );
+                        })}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
             <div className="flex flex-wrap gap-x-6 gap-y-2 mt-6 text-sm text-white/45">
               <span className="inline-flex items-center gap-1.5">
                 <Wind className="h-3.5 w-3.5 text-blue-400" /> Availability shown by product and variant
@@ -207,6 +268,15 @@ export default function IntakeFilters() {
       {/* SEO copy block — BELOW the product grid */}
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold text-white mb-5">20x20 intake questions</h2>
+          <div className="space-y-4 text-white/60 leading-relaxed mb-10">
+            {intake20x20Faqs().map((faq) => (
+              <div key={faq.question}>
+                <h3 className="text-lg font-semibold text-white">{faq.question}</h3>
+                <p className="mt-2">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-5">About paint booth intake filters</h2>
           <div className="space-y-4 text-white/60 leading-relaxed">
             <p>
