@@ -237,7 +237,8 @@ export default function ExhaustFilters() {
           <h2 className="text-xl md:text-2xl font-bold text-white mb-6">Related filter types</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { href: '/paint-booth-filters', label: 'All paint booth filters', sub: 'Intake, ceiling, prefilter & exhaust' },
+              { href: '/paint-booth-filters', label: 'paint booth filters', sub: 'Intake, ceiling, prefilter and exhaust' },
+              { href: '/guides/paint-booth-filter-size', label: 'How to determine the size filter for a paint booth', sub: 'Stage, then the measured opening' },
               { href: '/intake-filters', label: 'Paint booth intake filters', sub: 'Tacky panels & ceiling media' },
               { href: '/andreae-paint-booth-filters', label: 'Andreae accordion filters', sub: 'AF223, AF423, AF813, AF923 and more' },
               { href: '/category/fiberglass-arrestors', label: 'Fiberglass paint arrestors', sub: 'Pads and rolls, 15g and 22g' },

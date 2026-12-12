@@ -148,8 +148,8 @@ export default function ShopByFilterType() {
   return (
     <div className="min-h-screen bg-[#040404] text-white">
       <SEO
-        title="Paint Booth Filters by Type | PFS Filters"
-        description="Browse paint booth filters by type: fiberglass paint arrestors, ceiling diffusion media, tacky intake panels, polyester pads, MERV-rated pleated filters, roll media, pre-filters, and aerospace HEPA media."
+        title="Shop Filters by Type | PFS Filters"
+        description="Shop filters by type: fiberglass arrestors, ceiling media, tacky panels, pleated filters, and rolls. Confirm the stage and the size before you order."
         canonical="https://www.pfsfilters.com/shop-by-filter-type"
         structuredData={breadcrumbSchema}
       />
@@ -165,7 +165,7 @@ export default function ShopByFilterType() {
               Shop by Filter Type
             </h1>
             <p className="text-lg text-white/70 max-w-2xl">
-              Each position in your spray booth requires a specific filter type. Select a category below to browse available sizes and options.
+              Each position in your spray booth requires a specific filter type. Select a category below to browse available sizes and options. The stage index is <Link href="/paint-booth-filters" className="text-blue-400 hover:text-blue-300">paint booth filters</Link>.
             </p>
           </div>
         </div>

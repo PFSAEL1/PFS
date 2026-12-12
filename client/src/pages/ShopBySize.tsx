@@ -156,6 +156,8 @@ export default function ShopBySize() {
             </p>
             <p className="mt-4 text-base">
               <Link href="/intake-filters#20x20-intake-options" className="text-blue-400 hover:text-blue-300">20x20 paint booth intake filters</Link>
+              {' · '}
+              <Link href="/guides/paint-booth-filter-size" className="text-blue-400 hover:text-blue-300">how to determine the size filter for a paint booth</Link>
             </p>
           </div>
         </div>

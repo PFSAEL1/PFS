@@ -71,7 +71,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[#040404]">
       <SEO
-        title="Paint Booth Filters for Every Booth Brand | PFS Filters"
+        title="Filters for Every Booth Brand | PFS Filters"
         description="Paint booth filters for every booth brand — exhaust, intake, ceiling, prefilter, and Andreae. Backed by 30+ years of PFS Spray Booths. In stock, ships fast."
         canonical="https://www.pfsfilters.com/"
         structuredData={combinedSchema}
@@ -229,7 +229,7 @@ export default function Home() {
       <section className="section-darker tex-dots py-14 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-white/25 text-xs tracking-widest font-medium uppercase">Compatible With</p>
-          <p className="text-white/60 text-sm mt-2 mb-8">Replacement guidance for many major booth brands</p>
+          <p className="text-white/60 text-sm mt-2 mb-8">Replacement guidance for many major booth brands. The stage index is <Link href="/paint-booth-filters" className="text-blue-400 hover:text-blue-300">paint booth filters</Link>.</p>
 
           <div className="flex flex-wrap justify-center gap-3">
             {['Accudraft', 'Garmat', 'GFS', 'Blowtherm', 'Col-Met', 'Spray Systems'].map((brand) => (

@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { useParams, Link } from 'wouter';
+import { useParams, Link, useLocation } from 'wouter';
 import { SEO } from '@/components/SEO';
 import { Navigation } from '@/components/Navigation';
 import { Breadcrumb } from '@/components/Breadcrumb';
@@ -46,6 +46,12 @@ function DeferredFooter() {
 
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
+  const [, setLocation] = useLocation();
+  useEffect(() => {
+    if (slug === 'booth-filter-replacement-intervals') {
+      setLocation('/blog/how-often-change-paint-booth-filters', { replace: true });
+    }
+  }, [slug, setLocation]);
   const post = blogPosts.find((p) => p.slug === slug);
 
   if (!post) {

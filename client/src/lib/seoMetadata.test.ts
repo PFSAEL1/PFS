@@ -77,8 +77,7 @@ describe('document SEO limits', () => {
     const rollProduct = resolveRouteSeo('/product/20x100x2-22-gram-fiberglass-exhaust-roll-1-cs', {
       productTitle: '22-Gram Fiberglass Paint Arrestor Roll, 1/CS',
     });
-    expect(filters.title).toContain('Paint Booth Filters');
-    expect(filters.title.toLowerCase()).toContain('filter walls');
+    expect(filters.title).toBe('Paint Booth Filters: Intake, Ceiling & Exhaust | PFS Filters');
     expect(filters.description.toLowerCase()).toContain('paint booth filter walls');
     expect(shop.title.toLowerCase()).toContain('paint shop filters');
     expect(shop.description.toLowerCase()).toContain('paint shop filters');
@@ -157,7 +156,7 @@ describe('document SEO limits', () => {
     expect(byType.noindex).toBe(false);
     expect(byType.title.toLowerCase()).not.toContain('paint booth filters');
     const byFilterType = resolveRouteSeo('/shop-by-filter-type');
-    expect(byFilterType.title).toBe('Paint Booth Filters by Type | PFS Filters');
+    expect(byFilterType.title).toBe('Shop Filters by Type | PFS Filters');
     expect(byFilterType.title.length).toBeLessThanOrEqual(60);
     expect(byType.title.toLowerCase()).toContain('pads');
     expect(byType.description.toLowerCase()).toContain('paint booth filters hub');
@@ -247,6 +246,10 @@ describe('document SEO limits', () => {
     expect(redirects.get('/\\$/?$')).toBe('/');
     expect(redirects.get('^/category/pre-filters/?$')).toBe('/prefilters');
     expect(redirects.get('^/guides/how-to-choose-booth-filters/?$')).toBe('/blog/how-to-choose-booth-filters');
+    expect(redirects.get('^/blog/booth-filter-replacement-intervals/?$')).toBe('/blog/how-often-change-paint-booth-filters');
+    const hostRedirects = config.redirects.filter((rule: { has?: { value?: string }[] }) => rule.has?.some((check) => check.value === 'abcfilters.net' || check.value === 'www.abcfilters.net'));
+    expect(hostRedirects).toHaveLength(2);
+    expect(hostRedirects.every((rule: { permanent?: boolean; destination?: string }) => rule.permanent === true && rule.destination === 'https://www.pfsfilters.com/:path*')).toBe(true);
   });
 
   it('omits the parcel rate when product text says freight, we will contact you', () => {

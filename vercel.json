@@ -7,6 +7,20 @@
   "framework": null,
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "abcfilters.net" }],
+      "destination": "https://www.pfsfilters.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.abcfilters.net" }],
+      "destination": "https://www.pfsfilters.com/:path*",
+      "permanent": true
+    }
+  ],
   "routes": [
     {
       "src": "/api/(.*)",
@@ -119,6 +133,7 @@
     { "src": "^/blogs(?:/.*)?$", "status": 301, "headers": { "Location": "/blog" } },
     { "src": "^/pages/about-us/?$", "status": 301, "headers": { "Location": "/why-choose-us" } },
     { "src": "^/guides/how-to-choose-booth-filters/?$", "status": 301, "headers": { "Location": "/blog/how-to-choose-booth-filters" } },
+    { "src": "^/blog/booth-filter-replacement-intervals/?$", "status": 301, "headers": { "Location": "/blog/how-often-change-paint-booth-filters" } },
     {
       "handle": "filesystem"
     },

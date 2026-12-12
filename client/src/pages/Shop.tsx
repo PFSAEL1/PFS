@@ -67,7 +67,7 @@ export default function Shop() {
               Shop Paint Booth Filters
             </h1>
             <p className="text-lg text-white/50 max-w-3xl mx-auto">
-              Browse <strong>spray booth filters</strong> and <strong>paint arrestors</strong> for intake, ceiling, prefilter, and exhaust stages. Confirm the booth position and exact dimensions before ordering.
+              Browse <strong>spray booth filters</strong> and <strong>paint arrestors</strong> for intake, ceiling, prefilter, and exhaust stages. The stage index is <Link href="/paint-booth-filters" className="text-blue-400 hover:text-blue-300">paint booth filters</Link>. Confirm the booth position and exact dimensions before ordering.
             </p>
           </div>
         </div>

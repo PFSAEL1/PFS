@@ -174,7 +174,7 @@ export default function OemPaintBoothFilters() {
             <div className="mb-8 max-w-3xl">
               <p className="section-label"><span>Browse by stage</span></p>
               <h2 className="mb-3 text-3xl font-bold">Review candidate PFS filter categories</h2>
-              <p className="text-white/55">These links narrow the catalog by function. The customer must still confirm construction, dimensions, and application details before ordering.</p>
+              <p className="text-white/55">These links narrow the catalog by function. The customer must still confirm construction, dimensions, and application details before ordering.{config.brandSlug === 'col-met' ? <> The recorded rows are on the <Link href="/guides/col-met-filter-cross-reference" className="text-blue-400 hover:text-blue-300">Col-Met filter cross reference</Link>.</> : null}{config.brandSlug === 'accudraft' ? <> The recorded rows are on the <Link href="/guides/accudraft-filter-cross-reference" className="text-blue-400 hover:text-blue-300">Accudraft filter cross reference</Link>.</> : null}</p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {FILTER_LINKS.map(({ href, label, description, icon: Icon }) => (

@@ -162,7 +162,6 @@ Answer: Volume pricing and payment terms are by phone at 855-496-7969. Payment t
 - [Fiberglass vs. Tacky Panel Filters](https://www.pfsfilters.com/blog/fiberglass-vs-tacky-panel-filters)
 - [Paint Booth Filter Maintenance Checklist](https://www.pfsfilters.com/blog/paint-booth-maintenance-checklist)
 - [EPA Method 319 for Aerospace Paint Booth Filters](https://www.pfsfilters.com/blog/aerospace-paint-booth-compliance-method-319)
-- [How Often to Change Booth Filters](https://www.pfsfilters.com/blog/booth-filter-replacement-intervals)
 - [What Clogged Booth Filters Do](https://www.pfsfilters.com/blog/clogged-paint-booth-filters)
 - [How to Choose Booth Filters](https://www.pfsfilters.com/blog/how-to-choose-booth-filters)
 - [Booth Filter Maintenance Checklist](https://www.pfsfilters.com/blog/booth-filter-maintenance-checklist)
@@ -645,7 +644,7 @@ For an exhaust filter wall, measure the bank where the pad or roll sits. A pad a
 
 Read whatever is still printed on the filter coming out: gram weight, an AF code, a SKU, or a brand. Compare that text with the variant titles. The part-number cross reference lists only codes that are already on catalog products. A code that is absent, including searches that do not appear in the snapshot, is a call to 855-496-7969 with a photo. It is not a guessed substitute.
 
-The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here.
+The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here. After the opening is written down, how to determine the size filter for a paint booth (/guides/paint-booth-filter-size) is the page that matches that measurement to a catalog variant.
 
 Holding grids are separate from the media. The 20 by 20 paint arrestor holding grid with tips is its own product. Measuring the pad does not tell you whether the grid is included. The cart line does.
 
@@ -693,7 +692,7 @@ For an exhaust filter wall, measure the bank where the pad or roll sits. A pad a
 
 Read whatever is still printed on the filter coming out: gram weight, an AF code, a SKU, or a brand. Compare that text with the variant titles. The part-number cross reference lists only codes that are already on catalog products. A code that is absent, including searches that do not appear in the snapshot, is a call to 855-496-7969 with a photo. It is not a guessed substitute.
 
-The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here.
+The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here. After the opening is written down, how to determine the size filter for a paint booth (/guides/paint-booth-filter-size) is the page that matches that measurement to a catalog variant.
 
 Holding grids are separate from the media. The 20 by 20 paint arrestor holding grid with tips is its own product. Measuring the pad does not tell you whether the grid is included. The cart line does.
 
@@ -1657,7 +1656,7 @@ This chart lists 42 booth brands that have published rows in the PFS directory. 
 
 The chart is not a guarantee that the filter in the booth matches the row. The build step that created the directory omitted rows flagged for owner verification. Published rows still say to measure the opening. Nothing on this page is labeled confirmed fitment.
 
-Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured. The 20x20 intake panels are 20x20 paint booth intake filters (/intake-filters#20x20-intake-options).
+Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured. The 20x20 intake panels are 20x20 paint booth intake filters (/intake-filters#20x20-intake-options). Choosing which listed size to order is how to determine the size filter for a paint booth (/guides/paint-booth-filter-size).
 
 Accudraft has 8 published rows. The shop-by-booth URL is /shop-by-booth/accudraft. Accudraft: Accudraft / Superkleen (old style) 37x45 Ceiling diffusion. Accudraft 2000/2001 (new style) 37x45. Accudraft 2000 Maxidraft 41.5x44.
 
@@ -1889,7 +1888,7 @@ For an exhaust filter wall, measure the bank where the pad or roll sits. A pad a
 
 Read whatever is still printed on the filter coming out: gram weight, an AF code, a SKU, or a brand. Compare that text with the variant titles. The part-number cross reference lists only codes that are already on catalog products. A code that is absent, including searches that do not appear in the snapshot, is a call to 855-496-7969 with a photo. It is not a guessed substitute.
 
-The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here.
+The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here. After the opening is written down, how to determine the size filter for a paint booth (/guides/paint-booth-filter-size) is the page that matches that measurement to a catalog variant.
 
 Holding grids are separate from the media. The 20 by 20 paint arrestor holding grid with tips is its own product. Measuring the pad does not tell you whether the grid is included. The cart line does.
 
@@ -1957,7 +1956,11 @@ Published: 2026-09-05
 
 There is no universal replacement interval. Use booth and filter manufacturer limits, filter-stage inspections, pressure readings, operating conditions, and documented trends to set a defensible schedule.
 
+There is no universal interval for how often to change the filter of a paint booth. On a booth that sprays most days, exhaust media is often planned for 30 to 90 days and intake or ceiling media for 3 to 6 months. Those are planning numbers, not a rule. The booth manual and the manometer or draft-gauge limit outrank the calendar, including when face velocity falls below the NFPA 33 minimum of 100 feet per minute.
+
 A calendar can help organize inspections, but it should not be the only basis for replacing a paint booth filter. Filter life changes with the booth design, filter stage, coating load, operating hours, media, airflow, and the limits in the equipment documentation.
+
+Write down the day a set goes in and the day it comes out. Exhaust media sees the paint and is the stage that most often lands in the 30 to 90 day range. Intake and ceiling media usually see dust, not a full load of overspray, so they often stay in service for those 3 to 6 months. Do not change every stage on the exhaust interval. If a stage is loading in days rather than weeks, look for a gun problem, a missing pre-stage, or a bank that is undersized for the work. A shorter calendar will not fix that. The filter rotation program can ship media on a cadence after the booth and spray load are reviewed. The gauge can still call for an early change.
 
 Start With the Applicable Instructions
 
@@ -2074,44 +2077,6 @@ The PFS Filters Boundary
 PFS Filters can provide current catalog information, dimensions, and product or custom-request pathways. PFS does not represent that a filter alone makes a booth or facility compliant. Request the supporting manufacturer or test documentation needed for any performance or regulatory claim before relying on it.
 
 Source: https://www3.epa.gov/ttnemc01/proposed/m-319.pdf Source: https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-63/subpart-GG Source: https://www.epa.gov/stationary-sources-air-pollution/aerospace-manufacturing-and-rework-facilities-national-emission
-
-## How Often to Change Booth Filters
-
-Published: 2026-10-30
-
-Exhaust filters are typically changed every 30 to 90 days, and intake filters every 3 to 6 months. Life depends on spray hours, coatings, and pressure.
-
-Exhaust filters on a booth that sprays most days are typically replaced every 30 to 90 days. Intake filters, including many ceiling banks, typically run 3 to 6 months. Both ranges move with the work. They are planning numbers, not a rule that replaces the booth manual.
-
-What moves the date
-
-Spray hours, the coatings in the gun, and the area of the bank decide how fast a filter loads. A week of high-build primer fills an exhaust pad faster than a week of light color. A larger intake bank lasts longer than a small one in the same shop. Humidity and waterborne coatings can change how a synthetic pad loads compared with a light fiberglass pad.
-
-Write down the day a set goes in and the day it comes out. After a few cycles, the shop's own interval is more useful than a chart copied from another booth.
-
-The reading that actually decides
-
-Use the manometer or draft gauge the way the booth manual describes. If that reading reaches the limit printed for the booth, change the loaded stage even if the calendar still has weeks left. If the face velocity in the booth falls below the NFPA 33 minimum of 100 feet per minute, the bank is already too loaded to keep spraying as if nothing changed.
-
-A clean-looking frame can still be packed in the center. Check the media, not only the edges.
-
-Exhaust and intake are different clocks
-
-Do not change every stage on the exhaust interval. Intake and ceiling media usually see dust, not a full load of overspray, so they often stay in service for those 3 to 6 months. Exhaust media sees the paint and is the stage that most often lands in the 30 to 90 day range.
-
-If a stage is loading in days rather than weeks, look for a gun problem, a missing pre-stage, or a bank that is undersized for the work. A shorter calendar will not fix that.
-
-If you do not want to track it by hand
-
-The PFS Filter Rotation Program sets a cadence from the booth and the spray load, then ships media before a normal cycle runs out. The gauge can still call for an early change. The program is there so a predictable cycle is not a rush order.
-
-Question: How often should exhaust filters be changed?
-
-On a booth that sprays most days, exhaust filters are typically changed every 30 to 90 days. Heavy primer weeks and a small bank shorten that. Light color work stretches it. The booth pressure limit outranks the calendar.
-
-Question: How often should intake filters be changed?
-
-Intake filters, including many ceiling banks, typically last 3 to 6 months. Change them sooner when the gauge climbs, the blanket looks matted, or dirt starts showing in the finish.
 
 ## What Clogged Booth Filters Do
 
