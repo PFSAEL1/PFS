@@ -324,13 +324,14 @@ export default function IntakeFilters() {
           <h2 className="text-xl md:text-2xl font-bold text-white mb-6">Related filter types</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { href: '/paint-booth-filters', label: 'All paint booth filters', sub: 'Intake, ceiling, prefilter & exhaust' },
+              { href: '/paint-booth-filters', label: 'paint booth filters', sub: 'Intake, ceiling, prefilter and exhaust' },
+              { href: '/guides/paint-booth-filter-size', label: 'How to determine the size filter for a paint booth', sub: 'Stage, then the measured opening' },
               { href: '/exhaust-filters', label: 'Paint booth exhaust filters', sub: 'Fiberglass, Paint Pockets & Andreae' },
               { href: '/category/tacky-panels', label: 'Tacky panel filters', sub: 'Adhesive-coated intake panels' },
               { href: '/ceiling-filters', label: 'Paint booth ceiling filters', sub: 'Downdraft diffusion media by size' },
               { href: '/category/merv-filters', label: 'MERV-rated filters', sub: 'Pleated panels for air-makeup units' },
               { href: '/prefilters', label: 'Pre-filters', sub: 'First-stage protection for ceiling media' },
-              { href: '/blog/booth-filter-replacement-intervals', label: 'Replacement intervals', sub: 'Intake media often lasts 3 to 6 months' },
+              { href: '/blog/how-often-change-paint-booth-filters', label: 'Replacement intervals', sub: 'Intake media often lasts 3 to 6 months' },
               { href: '/blog/how-to-choose-booth-filters', label: 'How to choose booth filters', sub: 'Stage, opening, then media family' },
               { href: '/filter-rotation-program', label: 'Filter rotation program', sub: 'Scheduled supply for intake and exhaust' },
             ].map((card) => (

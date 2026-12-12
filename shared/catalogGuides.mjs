@@ -236,7 +236,7 @@ export function sizeChartSections(products) {
     paragraphs: [
       `This chart lists ${guides.length} booth brands that have published rows in the PFS directory. Each line is model, position, filter type, recorded size, and quantity from that directory. Brands that were left out of the directory file are not given sizes here.`,
       'The chart is not a guarantee that the filter in the booth matches the row. The build step that created the directory omitted rows flagged for owner verification. Published rows still say to measure the opening. Nothing on this page is labeled confirmed fitment.',
-      'Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured. The 20x20 intake panels are [20x20 paint booth intake filters](/intake-filters#20x20-intake-options).',
+      'Where a recorded size also appears in a catalog variant title, the cross-reference guides link that variant and its price. This chart stays with the directory sizes. Order from the product page after you have measured. The 20x20 intake panels are [20x20 paint booth intake filters](/intake-filters#20x20-intake-options). Choosing which listed size to order is [how to determine the size filter for a paint booth](/guides/paint-booth-filter-size).',
     ],
   }];
   for (const guide of guides) {
@@ -318,7 +318,7 @@ export function measureSections() {
         'The PFS catalog and the booth directory both say to measure the installed filter opening before ordering. A nominal size such as 20 by 20 is a label. The frame in the booth can differ. Write down the booth make and model from the equipment tag, the stage you are changing, and the actual opening.',
         'For an exhaust filter wall, measure the bank where the pad or roll sits. A pad and a roll are different products even when the gram weight matches. For a ceiling, measure the grid or the blanket pocket the booth uses. For an intake door or wall, measure that opening. Do not use the ceiling measurement for the exhaust bank.',
         'Read whatever is still printed on the filter coming out: gram weight, an AF code, a SKU, or a brand. Compare that text with the variant titles. The part-number cross reference lists only codes that are already on catalog products. A code that is absent, including searches that do not appear in the snapshot, is a call to 855-496-7969 with a photo. It is not a guessed substitute.',
-        'The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here.',
+        'The booth directory rows are a second note, not a tape measure. If the row and the opening disagree, follow the opening and the label. This site does not publish a separate measuring formula, a conversion from nominal to actual, or a tolerance. Those numbers are not in the catalog, so they are not stated here. After the opening is written down, [how to determine the size filter for a paint booth](/guides/paint-booth-filter-size) is the page that matches that measurement to a catalog variant.',
         'Holding grids are separate from the media. The 20 by 20 paint arrestor holding grid with tips is its own product. Measuring the pad does not tell you whether the grid is included. The cart line does.',
       ],
     },
@@ -432,8 +432,8 @@ export function sizeChoiceSections() {
       heading: 'Start with the stage, then the opening',
       paragraphs: [
         'The right paint booth filter size is the size of the opening you are filling, on the stage you are changing. Intake, ceiling, and exhaust are different openings. A 20 by 20 exhaust pad does not become a ceiling blanket because both numbers start with 20. Write down the booth make and model from the equipment tag, the stage, and the width, height, and depth of the opening.',
-        'Nominal labels such as 20x20 are names used on product pages. The frame in the booth can differ from that name. Measure the installed opening and the filter coming out. Compare those numbers with the variant title. The measuring guide at /guides/how-to-measure-paint-booth-filters is the step-by-step version of that check. This page is about choosing which listed size to order after you have the measurement.',
-        'The size chart at /guides/filter-size-chart repeats recorded directory rows. A row is not confirmed fitment. If the directory size and the opening disagree, follow the opening and the label on the filter. This site does not publish a conversion from nominal size to actual size, and it does not publish a tolerance.',
+        'Nominal labels such as 20x20 are names used on product pages. The frame in the booth can differ from that name. Measure the installed opening and the filter coming out. Compare those numbers with the variant title. [How to measure a paint booth filter opening](/guides/how-to-measure-paint-booth-filters) is the step-by-step version of that check. This page is about choosing which listed size to order after you have the measurement.',
+        'The [filter size chart](/guides/filter-size-chart) repeats recorded directory rows. A row is not confirmed fitment. If the directory size and the opening disagree, follow the opening and the label on the filter. This site does not publish a conversion from nominal size to actual size, and it does not publish a tolerance.',
       ],
     },
     {

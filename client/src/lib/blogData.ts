@@ -24,8 +24,19 @@ export const blogPosts: BlogPost[] = [
     category: "Maintenance",
     image: "/images/blog-featured-pfs.jpg",
     keywords: ["paint booth filter replacement", "filter maintenance schedule", "spray booth maintenance"],
+    relatedLinks: [
+      { href: "/guides/paint-booth-filter-changeout", label: "Paint booth filter changeout" },
+      { href: "/exhaust-filters", label: "Exhaust filters" },
+      { href: "/intake-filters", label: "Intake filters" },
+      { href: "/ceiling-filters", label: "Ceiling filters" },
+      { href: "/filter-rotation-program", label: "Filter rotation program" },
+    ],
     content: `
+There is no universal interval for how often to change the filter of a paint booth. On a booth that sprays most days, exhaust media is often planned for 30 to 90 days and intake or ceiling media for 3 to 6 months. Those are planning numbers, not a rule. The booth manual and the manometer or draft-gauge limit outrank the calendar, including when face velocity falls below the NFPA 33 minimum of 100 feet per minute.
+
 A calendar can help organize inspections, but it should not be the only basis for replacing a paint booth filter. Filter life changes with the booth design, filter stage, coating load, operating hours, media, airflow, and the limits in the equipment documentation.
+
+Write down the day a set goes in and the day it comes out. Exhaust media sees the paint and is the stage that most often lands in the 30 to 90 day range. Intake and ceiling media usually see dust, not a full load of overspray, so they often stay in service for those 3 to 6 months. Do not change every stage on the exhaust interval. If a stage is loading in days rather than weeks, look for a gun problem, a missing pre-stage, or a bank that is undersized for the work. A shorter calendar will not fix that. The filter rotation program can ship media on a cadence after the booth and spray load are reviewed. The gauge can still call for an early change.
 
 ## Start With the Applicable Instructions
 
@@ -191,59 +202,6 @@ Source: https://www.epa.gov/stationary-sources-air-pollution/aerospace-manufactu
     `,
   },
   {
-    slug: "booth-filter-replacement-intervals",
-    title: "How Often to Change Booth Filters",
-    excerpt: "Exhaust filters are typically changed every 30 to 90 days, and intake filters every 3 to 6 months. Life depends on spray hours, coatings, and pressure.",
-    author: "PFS Filters Editorial Team",
-    date: "2026-10-30",
-    readTime: "6 min read",
-    category: "Maintenance",
-    image: "/images/blog-featured-pfs.jpg",
-    keywords: ["paint booth filter change interval", "exhaust filter replacement", "intake filter schedule"],
-    relatedLinks: [
-      { href: "/exhaust-filters", label: "Exhaust filters" },
-      { href: "/intake-filters", label: "Intake filters" },
-      { href: "/ceiling-filters", label: "Ceiling filters" },
-      { href: "/filter-rotation-program", label: "Filter rotation program" },
-      { href: "/blog/clogged-paint-booth-filters", label: "What clogged filters do" },
-    ],
-    faqs: [
-      {
-        question: "How often should exhaust filters be changed?",
-        answer: "On a booth that sprays most days, exhaust filters are typically changed every 30 to 90 days. Heavy primer weeks and a small bank shorten that. Light color work stretches it. The booth pressure limit outranks the calendar.",
-      },
-      {
-        question: "How often should intake filters be changed?",
-        answer: "Intake filters, including many ceiling banks, typically last 3 to 6 months. Change them sooner when the gauge climbs, the blanket looks matted, or dirt starts showing in the finish.",
-      },
-    ],
-    content: `
-Exhaust filters on a booth that sprays most days are typically replaced every 30 to 90 days. Intake filters, including many ceiling banks, typically run 3 to 6 months. Both ranges move with the work. They are planning numbers, not a rule that replaces the booth manual.
-
-## What moves the date
-
-Spray hours, the coatings in the gun, and the area of the bank decide how fast a filter loads. A week of high-build primer fills an exhaust pad faster than a week of light color. A larger intake bank lasts longer than a small one in the same shop. Humidity and waterborne coatings can change how a synthetic pad loads compared with a light fiberglass pad.
-
-Write down the day a set goes in and the day it comes out. After a few cycles, the shop's own interval is more useful than a chart copied from another booth.
-
-## The reading that actually decides
-
-Use the manometer or draft gauge the way the booth manual describes. If that reading reaches the limit printed for the booth, change the loaded stage even if the calendar still has weeks left. If the face velocity in the booth falls below the NFPA 33 minimum of 100 feet per minute, the bank is already too loaded to keep spraying as if nothing changed.
-
-A clean-looking frame can still be packed in the center. Check the media, not only the edges.
-
-## Exhaust and intake are different clocks
-
-Do not change every stage on the exhaust interval. Intake and ceiling media usually see dust, not a full load of overspray, so they often stay in service for those 3 to 6 months. Exhaust media sees the paint and is the stage that most often lands in the 30 to 90 day range.
-
-If a stage is loading in days rather than weeks, look for a gun problem, a missing pre-stage, or a bank that is undersized for the work. A shorter calendar will not fix that.
-
-## If you do not want to track it by hand
-
-The PFS Filter Rotation Program sets a cadence from the booth and the spray load, then ships media before a normal cycle runs out. The gauge can still call for an early change. The program is there so a predictable cycle is not a rush order.
-    `,
-  },
-  {
     slug: "clogged-paint-booth-filters",
     title: "What Clogged Booth Filters Do",
     excerpt: "Clogged booth filters cut airflow. Face velocity can drop below the NFPA 33 minimum of 100 feet per minute. Change the loaded stage before you keep spraying.",
@@ -256,7 +214,7 @@ The PFS Filter Rotation Program sets a cadence from the booth and the spray load
     relatedLinks: [
       { href: "/exhaust-filters", label: "Exhaust filters" },
       { href: "/intake-filters", label: "Intake filters" },
-      { href: "/blog/booth-filter-replacement-intervals", label: "Replacement intervals" },
+      { href: "/blog/how-often-change-paint-booth-filters", label: "Replacement intervals" },
       { href: "/blog/booth-filter-maintenance-checklist", label: "Maintenance checklist" },
       { href: "/contact", label: "Request a quote" },
     ],
@@ -305,6 +263,7 @@ Typical planning ranges are still 30 to 90 days on exhaust and 3 to 6 months on 
     image: "/images/blog-featured-pfs.jpg",
     keywords: ["choose paint booth filters", "exhaust vs intake media", "powder booth filters", "activated carbon booth media"],
     relatedLinks: [
+      { href: "/guides/paint-booth-filter-size", label: "How to determine the size filter for a paint booth" },
       { href: "/shop-by-filter-type", label: "Shop by filter type" },
       { href: "/category/polyester-media", label: "Polyester exhaust media" },
       { href: "/category/powder-booth-filters", label: "Powder booth filters" },
@@ -360,7 +319,7 @@ Color, thickness, and a similar photo do not prove a match. If the label is gone
     image: "/images/blog-featured-pfs.jpg",
     keywords: ["paint booth maintenance checklist", "manometer filter check", "spray booth filter care"],
     relatedLinks: [
-      { href: "/blog/booth-filter-replacement-intervals", label: "Replacement intervals" },
+      { href: "/blog/how-often-change-paint-booth-filters", label: "Replacement intervals" },
       { href: "/blog/clogged-paint-booth-filters", label: "Clogged filters" },
       { href: "/filter-rotation-program", label: "Filter rotation program" },
       { href: "/pfs-spray-booth-filters", label: "PFS booth filters" },

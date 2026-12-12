@@ -140,7 +140,7 @@ export default function ShopByType() {
             </h1>
             <p className="text-lg text-white/70 max-w-2xl">
               Shop pads, rolls, cubes, intake filters, and ceiling media by construction. For the full stage guide, start at the{' '}
-              <Link href="/paint-booth-filters" className="text-blue-400 hover:text-blue-300">paint booth filters hub</Link>.
+              <Link href="/paint-booth-filters" className="text-blue-400 hover:text-blue-300">paint booth filters</Link>.
             </p>
           </div>
         </div>

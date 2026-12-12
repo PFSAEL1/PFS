@@ -24,7 +24,7 @@ export default function IndustryLanding() {
       sections={page.sections}
       faqs={page.faqs}
       links={[
-        { href: '/paint-booth-filters', label: 'Paint booth filters' },
+        { href: '/paint-booth-filters', label: 'paint booth filters' },
         { href: '/exhaust-filters', label: 'Paint booth exhaust filters' },
         { href: '/shop-by-type', label: 'Shop filters by type' },
         { href: '/industries/automotive-paint-booth-filters', label: 'Automotive paint booth filters' },

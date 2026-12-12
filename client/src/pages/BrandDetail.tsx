@@ -361,10 +361,25 @@ export default function BrandDetail({ params }: BrandDetailProps) {
           <p className="text-sm text-white/55 mt-6 leading-relaxed text-center">
             Related:{' '}
             <Link href="/blog/how-to-choose-booth-filters" className="text-blue-400 hover:text-blue-300">how to choose filters</Link>,{' '}
-            <Link href="/blog/booth-filter-replacement-intervals" className="text-blue-400 hover:text-blue-300">change intervals</Link>,{' '}
+            <Link href="/blog/how-often-change-paint-booth-filters" className="text-blue-400 hover:text-blue-300">change intervals</Link>,{' '}
             <Link href="/blog/clogged-paint-booth-filters" className="text-blue-400 hover:text-blue-300">clogged filters</Link>,{' '}
             <Link href="/blog/booth-filter-maintenance-checklist" className="text-blue-400 hover:text-blue-300">maintenance checklist</Link>,{' '}
-            <Link href="/filter-rotation-program" className="text-blue-400 hover:text-blue-300">filter rotation</Link>.
+            <Link href="/filter-rotation-program" className="text-blue-400 hover:text-blue-300">filter rotation</Link>
+            {brand.slug === 'accudraft' ? (
+              <>
+                ,{' '}
+                <Link href="/guides/accudraft-filter-cross-reference" className="text-blue-400 hover:text-blue-300">Accudraft filter cross reference</Link>
+              </>
+            ) : null}
+            {brand.slug === 'col-met' ? (
+              <>
+                ,{' '}
+                <Link href="/guides/col-met-filter-cross-reference" className="text-blue-400 hover:text-blue-300">Col-Met filter cross reference</Link>
+                ,{' '}
+                <Link href="/col-met-paint-booth-filters" className="text-blue-400 hover:text-blue-300">Col-Met paint booth filters</Link>
+              </>
+            ) : null}
+            .
           </p>
         </div>
       </section>

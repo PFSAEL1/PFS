@@ -77,7 +77,6 @@ const BLOG_TITLES = {
   'fiberglass-vs-tacky-panel-filters': 'Fiberglass vs Tacky Panel Filters | PFS Filters',
   'paint-booth-maintenance-checklist': 'Paint Booth Filter Maintenance | PFS Filters',
   'aerospace-paint-booth-compliance-method-319': 'EPA Method 319 Filter Guide | PFS Filters',
-  'booth-filter-replacement-intervals': 'Booth Filter Change Intervals | PFS Filters',
   'clogged-paint-booth-filters': 'What Clogged Booth Filters Do | PFS Filters',
   'how-to-choose-booth-filters': 'How to Choose Booth Filters | PFS Filters',
   'booth-filter-maintenance-checklist': 'Booth Filter Maintenance List | PFS Filters',
@@ -147,16 +146,16 @@ export function breadcrumbNodes(path, leafName) {
 
 export const ROUTE_SEO = {
   '/': {
-    title: 'Paint Booth Filters for Every Booth Brand | PFS Filters',
-    description: 'Paint booth filters by category: exhaust, intake, ceiling, rolls, and pads. PFS Filters in Santa Rosa ships stocked media, typically in 1–2 business days.',
+    title: 'Filters for Every Booth Brand | PFS Filters',
+    description: 'Shop filters by category: exhaust, intake, ceiling, rolls, and pads. PFS Filters in Santa Rosa ships stocked media, typically in 1–2 business days.',
   },
   '/shop': {
     title: 'Paint Shop Filters & Booth Media | PFS Filters',
     description: 'Paint shop filters for intake, exhaust, ceiling, and rolls. Compare fiberglass, tacky panels, and ceiling media, then confirm the booth stage and size.',
   },
   '/paint-booth-filters': {
-    title: 'Paint Booth Filters & Filter Walls | PFS Filters',
-    description: 'Paint booth filter walls and spray booth filters: intake, exhaust, ceiling, rolls, and pads. Match the stage and the measured size before you order.',
+    title: 'Paint Booth Filters: Intake, Ceiling & Exhaust | PFS Filters',
+    description: 'Paint booth filters are intake, ceiling, and exhaust media. Paint booth filter walls are the exhaust bank. Match the stage and size before you order.',
   },
   '/spray-booth-filters': {
     title: 'Spray Booth Filters | PFS Filters',
@@ -259,8 +258,8 @@ export const ROUTE_SEO = {
     description: 'Shop filters by type: pads, rolls, cubes, intake filters, and ceiling media. For the full stage guide, use the paint booth filters hub first.',
   },
   '/shop-by-filter-type': {
-    title: 'Paint Booth Filters by Type | PFS Filters',
-    description: 'Shop paint booth filters and spray booth filters by type: fiberglass, ceiling media, tacky panels, pleats, and rolls. Confirm the stage and size.',
+    title: 'Shop Filters by Type | PFS Filters',
+    description: 'Shop filters by type: fiberglass arrestors, ceiling media, tacky panels, pleated filters, and rolls. Confirm the stage and the size before you order.',
   },
   '/shop-by-booth': {
     title: 'Paint Booth Filters by Brand | PFS Filters',
@@ -325,8 +324,12 @@ export const ROUTE_SEO = {
     description: 'How to choose a paint booth filter supplier in the US: catalog media, a booth-brand directory, shipping from Santa Rosa, and quotes by phone. Not a ranking.',
   },
   '/guides/paint-booth-filter-size': {
-    title: 'Right Paint Booth Filter Size | PFS Filters',
-    description: 'How to determine the right paint booth filter size: match the stage and the measured opening to a catalog variant. A nominal size is not a substitute.',
+    title: 'Determine the Paint Booth Filter Size | PFS',
+    description: 'How to determine the size filter for a paint booth: name the stage, measure the opening, and match a catalog variant. A nominal size is not a substitute.',
+  },
+  '/guides/how-to-measure-paint-booth-filters': {
+    title: 'How to Measure a Paint Booth Filter Opening | PFS',
+    description: 'How to measure a paint booth filter opening: width, height, and depth, then compare with the variant title. A nominal size is not the measurement.',
   },
   '/guides/paint-booth-filter-changeout': {
     title: 'Paint Booth Filter Changeout Guide | PFS',

@@ -39,8 +39,8 @@ export default function PaintBoothFilters() {
     <div className="min-h-screen bg-[#040404]">
       <Navigation />
       <SEO
-        title="Paint Booth Filters & Filter Walls | PFS Filters"
-        description="Paint booth filters and paint booth filter walls: intake, exhaust, ceiling, rolls, and pads. Match the stage and the measured size before you order."
+        title="Paint Booth Filters: Intake, Ceiling & Exhaust | PFS Filters"
+        description="Paint booth filters are intake, ceiling, and exhaust media. Paint booth filter walls are the exhaust bank. Match the stage and size before you order."
         canonical="https://www.pfsfilters.com/paint-booth-filters"
         structuredData={faqSchema}
       />
@@ -67,6 +67,9 @@ export default function PaintBoothFilters() {
 
           <p className="text-lg md:text-xl text-white/60 max-w-3xl mx-auto mb-8 leading-relaxed">
             Paint booth filters for intake, exhaust, ceiling, rolls, and pads, including media for an exhaust filter wall. Confirm the stage and the measured size before ordering.
+          </p>
+          <p className="text-base text-white/60 max-w-3xl mx-auto mb-8 leading-relaxed">
+            Paint booth filters are the media for three stages: intake panels where air enters, ceiling diffusion blankets on a downdraft grid, and exhaust pads or rolls on the filter wall. Compare filters <a href="/shop-by-filter-type" className="text-blue-400 hover:text-blue-300">by type</a>, <a href="/shop-by-size" className="text-blue-400 hover:text-blue-300">by size</a>, and <a href="/shop-by-booth" className="text-blue-400 hover:text-blue-300">by booth brand</a> before you order.
           </p>
 
           {/* Trust Badges */}

@@ -179,6 +179,9 @@ export default function ShopByBoothType() {
             <p className="text-base sm:text-lg md:text-xl text-white/80 max-w-2xl mx-auto leading-relaxed">
               Your booth's airflow pattern helps determine which filter stages are used. Select the configuration to review typical positions, then confirm the model and actual dimensions.
             </p>
+            <p className="mt-4 text-base text-white/70">
+              <Link href="/guides/paint-booth-filter-size" className="text-blue-400 hover:text-blue-300">How to determine the size filter for a paint booth</Link>
+            </p>
           </div>
         </div>
       </section>

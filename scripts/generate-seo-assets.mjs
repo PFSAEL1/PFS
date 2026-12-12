@@ -251,14 +251,14 @@ const categories = [
 ];
 
 const staticRoutes = [
-  { path: '/', title: 'Paint Booth Filters for Every Booth Brand | PFS Filters', description: 'Paint booth filters for every booth brand — exhaust, intake, ceiling, prefilter, and Andreae. Backed by 30+ years of PFS Spray Booths. In stock, ships fast.', h1: 'A Filter Program Built to Manage Your Entire Booth', priority: '1.0', changefreq: 'weekly' },
+  { path: '/', title: 'Filters for Every Booth Brand | PFS Filters', description: 'Paint booth filters for every booth brand — exhaust, intake, ceiling, prefilter, and Andreae. Backed by 30+ years of PFS Spray Booths. In stock, ships fast.', h1: 'A Filter Program Built to Manage Your Entire Booth', priority: '1.0', changefreq: 'weekly' },
   { path: '/auth', title: 'Sign In - PFS Filters Account', description: 'Sign in to your PFS Filters account to manage orders, track memberships, and access exclusive discounts.', noindex: true },
   { path: '/thank-you', title: 'Thank You - PFS Filters', description: 'Thanks for reaching out to PFS Filters. Our team has received your message and will get back to you shortly.', noindex: true },
   { path: '/submit-review', title: 'Submit a Review - PFS Filters', description: 'Share your experience with PFS Filters. Leave a review to help other shops find the right paint booth filters.', noindex: true },
   { path: '/dashboard', title: 'Dashboard - PFS Filters Account', description: 'Manage your PFS Filters account, memberships, and orders.', noindex: true },
   { path: '/filter-database', title: 'Filter Database | PFS Filters', description: 'Administrative filter database.', noindex: true },
   { path: '/shop', title: 'Shop Paint Booth Filters, Intake & Exhaust Media | PFS Filters', description: 'Shop fiberglass paint arrestors, tacky intake panels, ceiling media, MERV filters, roll media, and booth-specific replacements. Stocked items typically process in 1–2 business days.', h1: 'Shop Paint Booth Filters', priority: '1.0', changefreq: 'daily' },
-  { path: '/paint-booth-filters', title: 'Paint Booth Filters & Filter Walls | PFS Filters', description: 'Paint booth filters and paint booth filter walls: intake, exhaust, ceiling, rolls, and pads. Match the stage and the measured size before you order.', h1: 'Paint Booth Filters and Filter Walls for Intake, Exhaust, Ceiling, Rolls, and Pads', priority: '0.9', changefreq: 'monthly' },
+  { path: '/paint-booth-filters', title: 'Paint Booth Filters: Intake, Ceiling & Exhaust | PFS Filters', description: 'Paint booth filters are intake, ceiling, and exhaust media. Paint booth filter walls are the exhaust bank. Match the stage and size before you order.', h1: 'Paint Booth Filters and Filter Walls for Intake, Exhaust, Ceiling, Rolls, and Pads', priority: '0.9', changefreq: 'monthly' },
   { path: '/spray-booth-filters', title: 'Spray Booth Filters | PFS Filters', description: 'Spray booth filters from PFS Filters in Santa Rosa: intake, ceiling, exhaust arrestors, and rolls. Match the stage and the measured opening before you order.', h1: 'Spray Booth Filters', priority: '0.9', changefreq: 'monthly' },
   { path: '/georgia/spray-booth-filters', title: 'Georgia Spray Booth Filter Shipping | PFS', description: 'PFS Filters ships spray booth filters to Georgia from 1400 Airport Blvd, Santa Rosa, CA 95403. Same U.S. catalog. No Georgia storefront. Call 855-496-7969.', h1: 'Spray Booth Filters for Georgia Shops', priority: '0.7', changefreq: 'monthly' },
   { path: '/andreae-paint-booth-filters', title: 'Andreae Paint Booth Filters — AF Pad & Roll Variants | PFS Filters', description: 'Review current Andreae-style accordion paint arrestor variants, including AF213, AF223, AF413, AF423, AF813, AF923, AF113, and AF123.', h1: 'Andreae Filters and Andrea Paint Booth Filters', priority: '0.9', changefreq: 'monthly' },
@@ -284,7 +284,7 @@ const staticRoutes = [
   { path: '/filter-finder', title: 'Paint Booth Filter Finder by Booth, Stage & Size | PFS Filters', description: 'Narrow paint booth filter options by booth type, brand, model, filter stage, and size. Verify the product record and actual dimensions before ordering.', h1: 'What kind of booth do you have?', priority: '0.9', changefreq: 'monthly' },
   { path: '/shop-by-size', title: '20x20 Paint Booth Filters | PFS Filters', description: '20x20 paint booth filters and 20x20 spray booth filters, with 20x25 and 24x24 options, rolls, and blankets. Unlisted sizes call 855-496-7969.', h1: '20x20 Paint Booth Filters by Size', priority: '0.8', changefreq: 'weekly' },
   { path: '/shop-by-type', title: 'Shop by Type: Pads, Rolls & Cubes | PFS Filters', description: 'Shop filters by type: pads, rolls, cubes, intake filters, and ceiling media. For the full stage guide, use the paint booth filters hub first.', h1: 'Shop Filters by Type: Pads, Rolls, and Cubes', priority: '0.8', changefreq: 'weekly' },
-  { path: '/shop-by-filter-type', title: 'Paint Booth Filters by Type | PFS Filters', description: 'Browse paint booth filters by type: fiberglass paint arrestors, ceiling diffusion media, tacky intake panels, polyester pads, MERV-rated pleated filters, roll media, pre-filters, and aerospace HEPA media.', h1: 'Shop by Filter Type', priority: '0.8', changefreq: 'monthly' },
+  { path: '/shop-by-filter-type', title: 'Shop Filters by Type | PFS Filters', description: 'Shop filters by type: fiberglass arrestors, ceiling media, tacky panels, pleated filters, and rolls. Confirm the stage and the size before you order.', h1: 'Shop by Filter Type', priority: '0.8', changefreq: 'monthly' },
   { path: '/shop-by-booth', title: 'Paint Booth Filter Guidance by Booth Brand | PFS Filters', description: 'Review model and filter-stage guidance for major spray booth brands. Confirm the booth model, filter position, product record, and actual dimensions before ordering.', h1: 'Shop by Booth Brand', priority: '0.9', changefreq: 'monthly' },
   { path: '/shop-by-booth-type', title: 'Paint Booth Filter Guidance by Airflow Type | PFS Filters', description: 'Compare typical filter positions for downdraft, crossdraft, semi-downdraft, side-downdraft, open-face, and prep-station booths, then verify the model and dimensions.', h1: 'Choose Your Airflow', priority: '0.8', changefreq: 'monthly' },
   { path: '/brands', title: 'Paint Booth Filter Brands - PFS Filters, Koch, Permatron & More', description: 'Browse paint booth filter and media brands represented in the current PFS Filters catalog. Verify the product record, filter stage, and dimensions before ordering.', h1: 'Filter Brands We Carry', priority: '0.7', changefreq: 'monthly' },
@@ -489,12 +489,43 @@ const paintBoothFiltersRoute = staticRoutes.find((route) => route.path === '/pai
 if (paintBoothFiltersRoute) {
   paintBoothFiltersRoute.schema = {
     '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: paintBoothFilterFaqs.map((faq) => ({
-      '@type': 'Question',
-      name: faq.question,
-      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
-    })),
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: 'Paint Booth Filters',
+        description: paintBoothFiltersRoute.description,
+        url: absoluteUrl('/paint-booth-filters'),
+      },
+      {
+        '@type': 'ItemList',
+        name: 'Paint booth filter categories',
+        itemListElement: [
+          ['Intake filters', '/intake-filters'],
+          ['Ceiling filters', '/ceiling-filters'],
+          ['Exhaust filters', '/exhaust-filters'],
+          ['Fiberglass arrestor pads', '/category/fiberglass-arrestors'],
+          ['Tacky intake panels', '/category/tacky-panels'],
+          ['Ceiling diffusion media', '/category/ceiling-blankets'],
+          ['Exhaust filter rolls', '/category/roll-media'],
+          ['Filters by type', '/shop-by-filter-type'],
+          ['Filters by size', '/shop-by-size'],
+          ['Filters by booth brand', '/shop-by-booth'],
+        ].map(([name, href], index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name,
+          url: absoluteUrl(href),
+        })),
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: paintBoothFilterFaqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+        })),
+      },
+    ],
   };
 }
 
@@ -708,7 +739,7 @@ const extraGuideRoutes = [
   { path: '/guides/andreae-vs-fiberglass-vs-paint-pockets', h1: 'Andreae, Fiberglass, and Paint Pockets', sections: comparisonSections(products), faqs: comparisonFaqs(), description: 'Andreae accordion filters, fiberglass arrestors, and Paint Pockets compared using only variant titles and prices in the PFS catalog. No invented test numbers.' },
   { path: '/guides/shipping-and-freight', h1: 'Shipping and Freight for Paint Booth Filters', sections: shippingSections(products), faqs: shippingFaqs(), description: 'Shipping and freight for PFS Filters: checkout calculates the charge, roll media is typically LTL, and stocked orders process in 1–2 business days. No same-day claim.' },
   { path: '/guides/afc-booth-filters', h1: 'AFC Booth Filters Cross Reference', title: 'AFC Booth Filters Cross Reference | PFS', sections: afcCrossRefSections(products), faqs: afcCrossRefFaqs(), description: 'AFC booth filters in the PFS catalog: the 20x20x15 blue polyester cube, number C2PPEB202015-6. Other 20x20 media is listed by size only. Call if unsure.' },
-  { path: '/guides/paint-booth-filter-size', h1: 'How to Determine the Right Paint Booth Filter Size', title: 'Right Paint Booth Filter Size | PFS Filters', sections: sizeChoiceSections(), faqs: sizeChoiceFaqs(), steps: sizeChoiceSteps(), description: 'How to determine the right paint booth filter size: match the stage and the measured opening to a catalog variant. A nominal size is not a substitute.' },
+  { path: '/guides/paint-booth-filter-size', h1: 'How to Determine the Right Paint Booth Filter Size', title: 'Determine the Paint Booth Filter Size | PFS', sections: sizeChoiceSections(), faqs: sizeChoiceFaqs(), steps: sizeChoiceSteps(), description: 'How to determine the size filter for a paint booth: name the stage, measure the opening, and match a catalog variant. A nominal size is not a substitute.' },
   { path: '/guides/paint-booth-filter-changeout', h1: 'Paint Booth Filter Changeout Guide', title: 'Paint Booth Filter Changeout Guide | PFS', sections: changeoutSections(), faqs: changeoutFaqs(), steps: changeoutSteps(), description: 'Paint booth filter changeout: when to change intake, ceiling, and exhaust media, using pressure readings and the installed label. No universal interval.' },
   { path: SHOP_TYPE_PATH, h1: 'Paint Booth Filters by Shop Type: Auto Body vs. Industrial', title: 'Paint Booth Filters by Shop Type | PFS', sections: shopTypeSections(products), faqs: shopTypeFaqs(), article: true, description: 'Paint booth filters by shop type for auto body, truck and fleet, industrial, woodworking, and aerospace. Match stage and opening. No universal kit.' },
 ];
@@ -1380,7 +1411,7 @@ function sectionsHtml(sections, faqs = []) {
 function directoryGuideFallback(route) {
   const content = guideContent.get(route.guideKey);
   const heading = escapeHtml(routeHeading(route));
-  return `<main data-seo-fallback style="min-height:100vh;background:#040404;color:#fff;font-family:Arial,sans-serif;padding:48px 24px"><div style="max-width:880px;margin:0 auto"><p style="color:#60a5fa;font-weight:700">PFS FILTERS</p><h1 style="font-size:clamp(2rem,6vw,4rem);line-height:1.05">${heading}</h1>${content ? sectionsHtml(content.sections, content.faqs) : ''}<p><a href="/paint-booth-filters" style="color:#60a5fa">Paint booth filters</a> · <a href="/industries/automotive-paint-booth-filters" style="color:#60a5fa">Automotive paint booth filters</a> · <a href="/shop-by-booth" style="color:#60a5fa">Booth brand directory</a> · <a href="/guides/filter-size-chart" style="color:#60a5fa">Filter size chart</a> · <a href="/filter-part-numbers" style="color:#60a5fa">Part numbers</a> · <a href="/contact" style="color:#60a5fa">Contact PFS</a></p></div></main>`;
+  return `<main data-seo-fallback style="min-height:100vh;background:#040404;color:#fff;font-family:Arial,sans-serif;padding:48px 24px"><div style="max-width:880px;margin:0 auto"><p style="color:#60a5fa;font-weight:700">PFS FILTERS</p><h1 style="font-size:clamp(2rem,6vw,4rem);line-height:1.05">${heading}</h1>${content ? sectionsHtml(content.sections, content.faqs) : ''}<p><a href="/paint-booth-filters" style="color:#60a5fa">paint booth filters</a> · <a href="/industries/automotive-paint-booth-filters" style="color:#60a5fa">Automotive paint booth filters</a> · <a href="/shop-by-booth" style="color:#60a5fa">Booth brand directory</a> · <a href="/guides/filter-size-chart" style="color:#60a5fa">Filter size chart</a> · <a href="/filter-part-numbers" style="color:#60a5fa">Part numbers</a> · <a href="/contact" style="color:#60a5fa">Contact PFS</a></p></div></main>`;
 }
 
 function prosePageFallback(route) {
@@ -1420,7 +1451,7 @@ function homeFallback() {
         <p style="color:rgba(255,255,255,.7);line-height:1.6">Review the size and booth stage before ordering, or ask PFS for help with custom and hard-to-find items.</p>
         <h3 style="margin:20px 0 8px">Never run out again</h3>
         <p style="color:rgba(255,255,255,.7);line-height:1.6">Booth-specific tracking tells you when to change. Auto-reorder handles the rest before you run low. Replacement guidance covers Accudraft, Garmat, GFS, Blowtherm, Col-Met, and other major booth brands. Andreae accordion filters, fiberglass exhaust arrestors, ceiling diffusion media, and tacky intake panels are listed in the shop.</p>
-        <p style="margin-top:24px"><a href="/paint-booth-filters" style="color:#93c5fd;font-weight:700">Paint booth filters</a> · <a href="/exhaust-filters" style="color:#93c5fd;font-weight:700">Paint booth exhaust filters</a> · <a href="/category/aerospace-neshap-filters" style="color:#93c5fd;font-weight:700">NESHAP filters</a> · <a href="/shop-by-type" style="color:#93c5fd;font-weight:700">Shop filters by type</a> · <a href="/spray-booth-filters" style="color:#93c5fd;font-weight:700">Spray booth filters</a> · <a href="/guides/filter-size-chart" style="color:#93c5fd;font-weight:700">Filter size chart</a> · <a href="/guides/garmat-filter-cross-reference" style="color:#93c5fd;font-weight:700">Garmat filter cross reference</a> · <a href="/georgia/spray-booth-filters" style="color:#93c5fd;font-weight:700">Spray booth filters shipped to Georgia</a></p>
+        <p style="margin-top:24px"><a href="/paint-booth-filters" style="color:#93c5fd;font-weight:700">paint booth filters</a> · <a href="/exhaust-filters" style="color:#93c5fd;font-weight:700">Paint booth exhaust filters</a> · <a href="/category/aerospace-neshap-filters" style="color:#93c5fd;font-weight:700">NESHAP filters</a> · <a href="/shop-by-type" style="color:#93c5fd;font-weight:700">Shop filters by type</a> · <a href="/spray-booth-filters" style="color:#93c5fd;font-weight:700">Spray booth filters</a> · <a href="/guides/filter-size-chart" style="color:#93c5fd;font-weight:700">Filter size chart</a> · <a href="/guides/garmat-filter-cross-reference" style="color:#93c5fd;font-weight:700">Garmat filter cross reference</a> · <a href="/georgia/spray-booth-filters" style="color:#93c5fd;font-weight:700">Spray booth filters shipped to Georgia</a></p>
         <p style="margin-top:16px">Top category pages: <a href="/exhaust-filters" style="color:#93c5fd">paint booth exhaust filters</a> · <a href="/intake-filters" style="color:#93c5fd">paint booth intake filters</a> · <a href="/ceiling-filters" style="color:#93c5fd">ceiling diffusion media</a> · <a href="/category/fiberglass-arrestors" style="color:#93c5fd">paint arrestor pads</a> · <a href="/category/tacky-panels" style="color:#93c5fd">300 series tacky intake filters</a> · <a href="/category/roll-media" style="color:#93c5fd">exhaust filter rolls</a> · <a href="/category/ceiling-blankets" style="color:#93c5fd">ceiling diffusion media filters</a> · <a href="/shop-by-size" style="color:#93c5fd">20x20 paint booth filters by size</a> · <a href="/andreae-paint-booth-filters" style="color:#93c5fd">Andreae filters</a> · <a href="/garmat-paint-booth-filters" style="color:#93c5fd">Garmat paint booth filters</a> · <a href="/guides/afc-booth-filters" style="color:#93c5fd">AFC booth filters</a> · <a href="/paint-booth-filters" style="color:#93c5fd">paint booth filter</a></p>
         ${discoveredCrawlLinks()}
         ${industryCrawlLinks()}
@@ -1513,6 +1544,7 @@ function shopFallback(title, description) {
         <div style="text-align:center;margin:0 auto 16px;max-width:840px">
           <h1 style="margin:0 0 16px;font-size:clamp(3rem,12vw,4.25rem);line-height:.95;font-weight:800;letter-spacing:0;color:#fff">Shop Paint Booth Filters</h1>
           <p style="margin:0 auto;color:rgba(255,255,255,.62);font-size:18px;line-height:1.6">${description}</p>
+          <p style="margin:16px auto 0;color:rgba(255,255,255,.62);font-size:16px;line-height:1.6">Browse the stage index: <a href="/paint-booth-filters" style="color:#60a5fa">paint booth filters</a>.</p>
         </div>
       </div>
     </section>
@@ -1640,12 +1672,12 @@ function queryBoostHtml(route) {
   const blocks = {
     '/andreae-paint-booth-filters': 'Andreae filters and Andrea filters on this page are the accordion paint arrestors in the catalog: AF213, AF223, AF413, and AF423 pads, plus AF813, AF923, AF113, and AF123 rolls. The AF number guide is <a href="/guides/andreae-af-numbers" style="color:#60a5fa">Andreae AF numbers</a>. A code that is not on the product page is not assigned a substitute here. Call 855-496-7969.',
     '/garmat-paint-booth-filters': 'Garmat paint booth parts in this catalog means replacement intake and exhaust filter media, not booth hardware. The recorded rows are on the <a href="/guides/garmat-filter-cross-reference" style="color:#60a5fa">Garmat filter cross reference</a> and <a href="/shop-by-booth/garmat-usa" style="color:#60a5fa">Garmat booth guide</a>. A directory row is not confirmed fitment. Measure the opening.',
-    '/shop-by-size': '20x20 paint booth filters and 20x20 spray booth filters are the 20 by 20 variants on the product pages, including fiberglass pads, tacky panels, and the AFC 20x20x15 cube. Intake panels at that face are <a href="/intake-filters#20x20-intake-options" style="color:#60a5fa">20x20 paint booth intake filters</a>. A nominal 20x20 is still a measurement check. Unlisted sizes are not a custom product. Call 855-496-7969 or use <a href="/filter-finder" style="color:#60a5fa">the filter finder</a>.',
-    '/intake-filters': '300 Series tacky intake filters are the tacky panels at <a href="/product/300-series-tacky-filter-panel" style="color:#60a5fa">300 Series tacky filter panel</a>, including 20x20 and 20x25 cases. The category page is <a href="/category/tacky-panels" style="color:#60a5fa">300 Series tacky intake filters</a>. Link panels and single-frame panels are different.',
+    '/shop-by-size': '20x20 paint booth filters and 20x20 spray booth filters are the 20 by 20 variants on the product pages, including fiberglass pads, tacky panels, and the AFC 20x20x15 cube. Intake panels at that face are <a href="/intake-filters#20x20-intake-options" style="color:#60a5fa">20x20 paint booth intake filters</a>. A nominal 20x20 is still a measurement check. <a href="/guides/paint-booth-filter-size" style="color:#60a5fa">How to determine the size filter for a paint booth</a> is the sizing guide. Unlisted sizes are not a custom product. Call 855-496-7969 or use <a href="/filter-finder" style="color:#60a5fa">the filter finder</a>.',
+    '/intake-filters': '300 Series tacky intake filters are the tacky panels at <a href="/product/300-series-tacky-filter-panel" style="color:#60a5fa">300 Series tacky filter panel</a>, including 20x20 and 20x25 cases. The category page is <a href="/category/tacky-panels" style="color:#60a5fa">300 Series tacky intake filters</a>. Link panels and single-frame panels are different. <a href="/guides/paint-booth-filter-size" style="color:#60a5fa">How to determine the size filter for a paint booth</a> matches a measured opening to a listed size.',
     '/category/tacky-panels': '300 Series tacky intake filters on this category are the 300 Series panels, plus 5KR1 when that product is tagged here. Open <a href="/product/300-series-tacky-filter-panel" style="color:#60a5fa">the 300 Series product</a> and <a href="/intake-filters" style="color:#60a5fa">paint booth intake filters</a> before ordering. Confirm link or single-frame style.',
     '/category/fiberglass-arrestors': 'Paint arrestors, paint arrestor pads, and a paint arrestor filter on this page are the fiberglass pad variants. A customized paint-shop arrestor is not a catalog item. If the size is not listed, call 855-496-7969. Rolls are a different product at <a href="/category/roll-media" style="color:#60a5fa">exhaust filter rolls</a>.',
     '/paint-booth-filters': 'A paint booth filter is one stage of media: intake, ceiling, or exhaust. This hub is the index for that singular search and for paint booth filter walls. Continue to <a href="/exhaust-filters" style="color:#60a5fa">exhaust filters</a>, <a href="/intake-filters" style="color:#60a5fa">intake filters</a>, <a href="/ceiling-filters" style="color:#60a5fa">ceiling diffusion media</a>, and <a href="/shop-by-size" style="color:#60a5fa">20x20 paint booth filters by size</a>.',
-    '/exhaust-filters': 'Paint arrestors and paint arrestor pads are the fiberglass exhaust pads. Paint arrestor filters of another format, including the AFC polyester cube, stay on their own product pages. A customized paint-shop arrestor is not listed. See <a href="/category/fiberglass-arrestors" style="color:#60a5fa">paint arrestor pads</a> and <a href="/guides/afc-booth-filters" style="color:#60a5fa">AFC booth filters</a>.',
+    '/exhaust-filters': 'Paint arrestors and paint arrestor pads are the fiberglass exhaust pads. Paint arrestor filters of another format, including the AFC polyester cube, stay on their own product pages. A customized paint-shop arrestor is not listed. See <a href="/category/fiberglass-arrestors" style="color:#60a5fa">paint arrestor pads</a> and <a href="/guides/afc-booth-filters" style="color:#60a5fa">AFC booth filters</a>. <a href="/guides/paint-booth-filter-size" style="color:#60a5fa">How to determine the size filter for a paint booth</a> is the page for matching the measured opening.',
     '/product/swiss-flow-downdraft-ceiling-diffusion-media-600g-ultra-premium': 'Swiss Flow downdraft ceiling media is the 600G diffusion blanket on this page. Cut sizes and master rolls are the variant list. It is ceiling diffusion media, not an exhaust pad. Measure the grid. The stage page is <a href="/ceiling-filters" style="color:#60a5fa">ceiling diffusion media</a>.',
     '/product/20x20x2-22-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 paint booth filters on this product include the 20x20x2 22-gram pad case, plus the other sizes in the variant list. A 20x20 spray booth filter in 15-gram media is a different product. Confirm the exhaust stage.',
     '/product/20x20x2-15-gram-fiberglass-paint-arrestor-pads-50-cs': '20x20 spray booth filters on this product include the 20x20x2 15-gram pad case, plus the other sizes in the variant list. The 22-gram 20x20 paint booth filter pad is a different product. Confirm the exhaust stage.',
@@ -1734,6 +1766,7 @@ function paintBoothFiltersFallback(route) {
       <p style="color:#60a5fa;font-weight:700">PFS FILTERS</p>
       <h1 style="font-size:clamp(2rem,6vw,4rem);line-height:1.05">${heading}</h1>
       <p style="max-width:760px;color:#c4c8d0;font-size:1.1rem;line-height:1.7">${description}</p>
+      <p style="color:#c4c8d0;line-height:1.7">Paint booth filters are the media for three stages: intake panels where air enters, ceiling diffusion blankets on a downdraft grid, and exhaust pads or rolls on the filter wall. Compare filters <a href="/shop-by-filter-type" style="color:#60a5fa">by type</a>, <a href="/shop-by-size" style="color:#60a5fa">by size</a>, and <a href="/shop-by-booth" style="color:#60a5fa">by booth brand</a> before you order.</p>
       <h2 style="font-size:1.6rem;margin-top:32px">Paint booth filters, filter walls, rolls, and pads</h2>
       <p style="color:#c4c8d0;line-height:1.7">A paint booth filter wall, also called an exhaust filter wall or a paint arrestor wall, is the frame on the outlet side of a crossdraft or semi-downdraft booth. Fiberglass pads, fiberglass rolls, Paint Pockets, or accordion arrestors load into that bank. It is not the ceiling diffusion grid in a downdraft booth and it is not the intake door. Measure the opening before choosing a pad or a roll. A 20x20 holding grid is a separate accessory.</p>
       <p style="color:#c4c8d0;line-height:1.7">Paint booth filters are the intake, ceiling, and exhaust media for a finishing booth. Intake filters clean air before it reaches the finish. Ceiling filters spread that air across a downdraft plenum. Exhaust pads and rolls sit on the filter wall. Roll media and cut pads of the same gram weight are different products. The filter rotation program can schedule those stages for a shop that changes them on a set cadence.</p>
@@ -1760,7 +1793,7 @@ function shopByTypeFallback(route) {
       <p style="color:#60a5fa;font-weight:700">PFS FILTERS</p>
       <h1 style="font-size:clamp(2rem,6vw,4rem);line-height:1.05">${heading}</h1>
       <p style="max-width:760px;color:#c4c8d0;font-size:1.1rem;line-height:1.7">${description}</p>
-      <p style="color:#c4c8d0;line-height:1.7">Shop pads, rolls, cubes, intake filters, and ceiling media by construction. For the full stage guide, start at the <a href="/paint-booth-filters" style="color:#60a5fa">paint booth filters hub</a>.</p>
+      <p style="color:#c4c8d0;line-height:1.7">Shop pads, rolls, cubes, intake filters, and ceiling media by construction. For the full stage guide, start at <a href="/paint-booth-filters" style="color:#60a5fa">paint booth filters</a>.</p>
       <p><a href="/category/fiberglass-arrestors" style="color:#60a5fa">Pads</a> · <a href="/category/roll-media" style="color:#60a5fa">Rolls</a> · <a href="/category/polyester-media" style="color:#60a5fa">Cubes</a> · <a href="/intake-filters" style="color:#60a5fa">Intake</a> · <a href="/ceiling-filters" style="color:#60a5fa">Ceiling</a></p>
       ${strongPageLinks()}
     </div>
